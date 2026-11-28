@@ -1,0 +1,301 @@
+{
+ "titulo": "Voo atrasou: quais são seus direitos?",
+ "descricao": "Descubra o que a companhia aérea é obrigada a te dar quando seu voo atrasa no aeroporto. Entenda as regras da ANAC de forma simples e rápida.",
+ "hashtags": [
+  "vooatrasado",
+  "direitosdopassageiro",
+  "anac",
+  "viagem",
+  "aviacao",
+  "direitodoconsumidor"
+ ],
+ "fontes": [
+  {
+   "nome": "ANAC - Resolução nº 400/2016",
+   "url": "https://www.anac.gov.br"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Seu voo atrasou e você não sabe seus direitos?",
+   "ideia": "Mascote no aeroporto, irritado, segurando mala, com avião parado ao fundo",
+   "tela": "ATRASO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot grips a suitcase with one hand and shakes a clenched fist with the other, body tense, furious face. A large simple airplane sits behind. plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot grips a suitcase with one hand and shakes a clenched fist with the other, body tense, furious face. A large simple airplane sits behind. Bottom third of the image empty. No text, no numbers, no letters. plain light yellow background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está irritado, segurando uma mala, com avião ao fundo e atende a todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "A resposta é ajuda no aeroporto.",
+   "ideia": "Funcionário entrega água e mostra o celular ao mascote no balcão",
+   "tela": "AJUDA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot reaches for a bottle while leaning to look at a simple paper document the stick figure shows over a large simple service counter, relieved face. plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot reaches for a bottle while leaning to look at a phone the stick figure shows over a large simple service counter, annoyed-to-relieved face. Bottom third of the image empty. No text, no numbers, no letters. plain light blue background.",
+   "revisao": "Contém item proibido (celular) e não termina com 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "Representa o mascote no balcão com o funcionário mostrando a tela e a garrafa de água presente."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Só que tem um detalhe no relógio que quase ninguém lembra.",
+   "ideia": "Mascote aponta para um relógio grande, curioso, vendo os ponteiros girarem",
+   "tela": "RELÓGIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points up with one hand at a giant simple analog clock (blank face, two hands), leaning forward, intensely curious face. plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot points up with one hand at a giant simple analog clock (blank face, two hands), leaning forward, intensely curious face. Bottom third of the image empty. No text, no numbers, no letters. plain light green background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está com o visual correto e aponta curioso para o relógio grande, sem textos ou números."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Imagina você esperando e o avião simplesmente não sai.",
+   "ideia": "Mascote sentado na cadeira de espera, braços cruzados e mala no chão",
+   "tela": "ESPERA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot sits stiffly on a large simple waiting chair, arms crossed, suitcase on the floor, deeply frustrated face. plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot sits stiffly on a large simple waiting chair, arms crossed, suitcase on the floor, deeply frustrated face. Bottom third of the image empty. No text, no numbers, no letters. plain pink background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras e mostra claramente o mascote esperando de braços cruzados com a mala ao lado."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Passou 1 hora, a empresa deve dar comunicação, tipo internet ou ligações.",
+   "ideia": "Mascote usa o celular sorrindo; ondas de sinal aparecem; balcão ao lado",
+   "tela": "1 HORA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large simple telephone handset with both hands, signal waves radiating, cheerful satisfied face; a simple counter stands to the side. plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot holds a big smartphone with both hands, signal waves radiating, cheerful satisfied face; a simple counter stands to the side. Bottom third of the image empty. No text, no numbers, no letters. plain white background.",
+   "revisao": "Contém item proibido (smartphone/celular) e não termina com 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "Mostra o mascote com telefone em vez de celular, mas transmite bem a ideia de comunicação/ligação."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Com 2 horas, ela tem que garantir comida e bebida.",
+   "ideia": "Mascote come um sanduíche grande e bebe suco na mesa",
+   "tela": "2 HORAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot hunches over a table, chomping a giant sandwich with one hand while lifting a cup of juice with the other, delighted hungry face. plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot hunches over a table, chomping a giant sandwich with one hand while lifting a cup of juice with the other, delighted hungry face. Bottom third of the image empty. No text, no numbers, no letters. plain light yellow background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente o mascote com o sanduíche e o copo de suco na mesa, seguindo todas as regras de visual do personagem e sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "E com 4 horas, precisa de hotel e transporte, se for pernoite.",
+   "ideia": "Mascote deita em cama macia; uma van de traslado aparece ao lado",
+   "tela": "4 HORAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lies on a big soft bed, arms stretched in relaxation, sleepy relieved face; a small simple shuttle van sits to the side. plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot lies on a big soft bed, arms stretched in relaxation, sleepy relieved face; a small simple shuttle van sits to the side. Bottom third of the image empty. No text, no numbers, no letters. plain light blue background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote deitado na cama com um veículo ao lado, representando o pernoite e o transporte sem descumprir regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Pra entender, pensa numa pizza que demora além da conta.",
+   "ideia": "Mascote à mesa com prato vazio, olhando um relógio na parede",
+   "tela": "PIZZA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot sits at a table, slumped, staring anxiously at a simple wall clock (blank face, two hands), empty plate large in front, impatient face. plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot sits at a table, slumped, staring anxiously at a simple wall clock (blank face, two hands), empty plate large in front, impatient face. Bottom third of the image empty. No text, no numbers, no letters. plain light green background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote correto está à mesa com um prato vazio e olhando impaciente para o relógio na parede."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O restaurante manda uma cortesia porque você esperou demais.",
+   "ideia": "Entregador adiciona uma bebida extra junto da pizza para o mascote",
+   "tela": "CORTESIA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot reaches happily toward a large pizza box while the stick figure adds an extra drink, grateful excited face. plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot reaches happily toward a large pizza box while the stick figure adds an extra drink, grateful excited face. Bottom third of the image empty. No text, no numbers, no letters. plain pink background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem mostra claramente o entregador colocando a bebida extra junto da pizza para o mascote, cumprindo as regras e representando bem a ideia."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Agora vem a parte surpreendente.",
+   "ideia": "Mascote em alerta, olhos arregalados, mãos na cabeça",
+   "tela": "SURPRESA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stands with hands on head, body arched back in shock, eyes wide, startled face; a large simple alarm bell beside. plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot stands with hands on head, body arched back in shock, eyes wide, startled face; a large simple alarm bell beside. Bottom third of the image empty. No text, no numbers, no letters. plain white background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, olhos arregalados e mãos na cabeça em tom de alerta/surpresa."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Atraso passou de 4 horas? Você pode cancelar e receber tudo de volta.",
+   "ideia": "Mascote faz gesto de parar ao avião e recebe carteira com dinheiro",
+   "tela": "REEMBOLSO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises one hand in a firm stop toward a simple airplane and accepts a large cloth money bag with the other, assertive triumphant face. plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot raises one hand in a firm stop toward a simple airplane and accepts a large cloth money bag with the other, assertive triumphant face. Bottom third of the image empty. No text, no numbers, no letters. plain light yellow background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "O mascote faz o sinal de pare ao avião e segura dinheiro, mas traz um saco de dinheiro em vez de uma carteira."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Ou seguir em outro voo sem pagar nada a mais.",
+   "ideia": "Mascote embarca em outro avião, mostrando joinha",
+   "tela": "OUTRO VOO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot strides up a simple boarding step, giving a big thumbs-up toward a large airplane, confident hopeful face. plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot strides up a simple boarding step, giving a big thumbs-up toward a large airplane, confident hopeful face. Bottom third of the image empty. No text, no numbers, no letters. plain light blue background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "O mascote segue todas as regras, faz o sinal de joinha e aparece caminhando/embarcando com um avião ao fundo."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Também dá pra ir por outra companhia, se houver lugar.",
+   "ideia": "Mascote escolhe entre dois aviões, apontando para o alternativo",
+   "tela": "OUTRA COMPANHIA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot weighs options with one hand to each side, pointing decisively to an alternative among two simple airplanes, determined choosing face. plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot weighs options with one hand to each side, pointing decisively to an alternative among two simple airplanes, determined choosing face. Bottom third of the image empty. No text, no numbers, no letters. plain light green background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente o mascote apontando entre dois aviões de cores diferentes, representando a escolha por outra companhia de forma simples e precisa."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O nome chique disso é assistência material.",
+   "ideia": "Mascote de cartola e monóculo posa ao lado da mala",
+   "tela": "ASSISTÊNCIA MATERIAL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot poses proudly with one hand on a large suitcase, wearing a top hat and monocle, smug classy face. plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot poses proudly with one hand on a large suitcase, wearing a top hat and monocle, smug classy face. Bottom third of the image empty. No text, no numbers, no letters. plain pink background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras, mostrando o mascote com cartola, monóculo e posando ao lado da mala perfeitamente."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Então guarda a regra: quanto mais o relógio roda, mais direitos.",
+   "ideia": "Mascote segura um relógio gigante e mostra o polegar",
+   "tela": "REGRA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot hugs a giant simple analog clock (blank face, two hands) with one arm and shows a big thumbs-up with the other, confident encouraging face. plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot hugs a giant simple analog clock (blank face, two hands) with one arm and shows a big thumbs-up with the other, confident encouraging face. Bottom third of the image empty. No text, no numbers, no letters. plain white background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem ilustra com precisão o mascote com o relógio gigante e o polegar para cima, respeitando todas as regras visuais."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Se seu voo já atrasou, comenta VOO aqui embaixo.",
+   "ideia": "Mascote aponta para baixo com as duas mãos e pisca",
+   "tela": "COMENTA VOO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, pointing down with both hands, one eye winking, playful inviting face; a large simple downward arrow below the hands. plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot leans forward, pointing down with both hands, one eye winking, playful inviting face; a large simple downward arrow below the hands. Bottom third of the image empty. No text, no numbers, no letters. plain light yellow background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "A imagem cumpre perfeitamente a ideia, com o mascote piscando e apontando para baixo com ambas as mãos, sem violação de regras."
+   },
+   "notas": {
+    "a": 6,
+    "b": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote acena suavemente com uma mão em fundo simples",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot waves gently with one hand, relaxed welcoming face; a large simple plain suitcase rests beside. plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot waves gently with one hand, relaxed welcoming face; a large simple plain suitcase rests beside. Bottom third of the image empty. No text, no numbers, no letters. plain light blue background.",
+   "revisao": "O prompt não termina com a frase 'No text, no numbers, no letters.'",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote acena suavemente em um fundo simples, seguindo todas as regras perfeitamente."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Deixei a linguagem mais simples e conectada, com transições naturais.",
+  "Confirmei regras da ANAC: 1h comunicação; 2h alimentação; 4h hotel/transporte se pernoite.",
+  "Incluí opção de reacomodação em outra companhia, se houver lugar.",
+  "Ajustei ideias das cenas para mostrar ações claras, sem depender de texto.",
+  "Corrigi telas para repetir palavras-chave e números da fala.",
+  "Mantive 17 cenas, 158 palavras e cada fala com até 20 palavras."
+ ]
+}
