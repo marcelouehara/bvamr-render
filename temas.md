@@ -31,7 +31,7 @@ Reavaliar depois de 10 a 14 vídeos comparando views e % assistido por tipo de p
 | 31 | Direitos | Black Friday: como saber se o desconto é de verdade? | a "metade do dobro": preço sobe antes para "cair" na sexta; propaganda enganosa é proibida | CDC, art. 37; Procon | feito 26/11 |
 | 15 | Ciência | Por que a cebola faz chorar? | a cebola solta um "gás de defesa" quando é cortada | Divulgação científica de química | feito 27/11 |
 | 21 | Direitos | Voo atrasou: quais são seus direitos? | 1h comunicação, 2h comida, 4h hotel ou reembolso | ANAC, Resolução 400 | feito 28/11 |
-| 20 | Dinheiro | Por que o Pix é grátis para você? | quem paga a rede são os bancos, centavos por operação | Banco Central (Pix) | fila |
+| 20 | Dinheiro | Por que o Pix é grátis para você? | quem paga a rede são os bancos, centavos por operação | Banco Central (Pix) | feito 29/11 |
 | 19 | Ciência | Por que dá sono depois do almoço? | o relógio do corpo tem um "vale" no começo da tarde | Divulgação científica (medicina do sono) | fila |
 | 13 | Direitos | Quanto tempo o nome fica sujo? | 5 anos no cadastro, mesmo que a dívida continue | CDC, art. 43 | fila |
 | 29 | Dinheiro | Ligaram do "seu banco" pedindo código: é golpe? | o banco nunca pede senha nem código por telefone | Banco Central, Febraban | fila |

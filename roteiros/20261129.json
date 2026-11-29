@@ -1,0 +1,262 @@
+{
+ "titulo": "Por que o Pix é grátis para você?",
+ "descricao": "Descubra como o Pix funciona sem cobrar nada de você e de onde vem o dinheiro que mantém todo o sistema rodando no Brasil. Entenda as regras do Banco Central de forma simples e rápida.",
+ "hashtags": [
+  "pix",
+  "bancocentral",
+  "dinheiro",
+  "financas",
+  "educacaofinanceira",
+  "economia"
+ ],
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil - Resolução BCB nº 19/2020",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=19"
+  },
+  {
+   "nome": "Banco Central do Brasil - Regras de Tarifação do Pix",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que o Pix é de graça quando você manda dinheiro?",
+   "ideia": "Mascote adulto careca com gravata vermelha e curativo na testa, feliz, segurando uma moeda dourada brilhante com as duas mãos",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lifts both hands to present a large shiny gold coin, body leaning forward. Exaggerated delighted grin and sparkling eyes. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote possui todos os elementos descritos e a moeda brilhante, porém está segurando a moeda com apenas uma das mãos."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "A resposta tem nome: regra do Banco Central.",
+   "ideia": "Mascote apontando o dedo indicador para cima com cara de especialista",
+   "tela": "BANCO CENTRAL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises one index finger upward like a lecturer, chest slightly puffed. Confident expert smirk with narrowed eyes. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre perfeitamente a ideia solicitada, mostrando o mascote com expressão de especialista e apontando o indicador para cima."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que tem um detalhe que quase ninguém percebe.",
+   "ideia": "Mascote levando a mão ao queixo com olhar misterioso",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot brings one hand to the chin and hunches slightly, the other hand tucked behind back. Wide mysterious eyes and a sly half-smile. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote cumpre todas as regras, está com a mão no queixo e expressão pensativa/misteriosa."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Imagina que você compra um lanche na padaria da sua rua.",
+   "ideia": "Mascote segurando um pão ao lado de um amigo boneco-palito sem rosto",
+   "tela": "COMPRA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot holds a big simple bread loaf with both hands beside the stick-figure friend. Joyful friendly smile. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre exatamente a ideia com o mascote e o boneco-palito sem rosto segurando o pão."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Você digita a chave e envia no aplicativo sem pagar taxa.",
+   "ideia": "Mascote sorrindo, segurando o celular, saindo da padaria com o lanche",
+   "tela": "SEM TAXA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot steps forward mid-walk, smiling, holding a large bread loaf with both hands in a satisfied way. Cheerful satisfied grin. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot steps forward mid-walk, smiling, holding a big simple smartphone in one hand and a large bread loaf in the other. Cheerful satisfied grin. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Presença de elemento proibido (celular/smartphone).",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 4,
+    "motivo": "O mascote está com o pão, mas faltam o celular e o cenário de padaria."
+   },
+   "notas": {
+    "a": 4,
+    "b": 4,
+    "c": 4
+   }
+  },
+  {
+   "fala": "É tipo um parque: para você é de graça, alguém bancou a estrutura.",
+   "ideia": "Mascote num balanço de parque enquanto um prédio de banco com cara sorridente limpa o brinquedo",
+   "tela": "PARQUE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot sits on a large swing, gripping the ropes. Delighted open-mouthed laugh. Next to the swing, a big smiling bank building holds a cleaning brush to the seat. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem retrata o mascote corretamente no balanço e o prédio com rosto sorridente acompanhado da vassoura, ilustrando bem a ideia e respeitando as regras."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Os bancos pagam ao Banco Central um valor bem pequeno por operação para manter a rede.",
+   "ideia": "Prédio de banco com cara sorridente entregando moedinhas para um prédio alto com colunas",
+   "tela": "TARIFA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot crouches and gestures with both hands toward a large smiling bank building handing several gold coins to a tall columned building. Surprised raised eyebrows. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem ilustra os elementos solicitados (prédio com cara sorridente, moedinhas e prédio com colunas) com o mascote interagindo para representar o pagamento."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "E aí vem a dúvida: como o banco recupera esse dinheiro?",
+   "ideia": "Mascote coçando a cabeça careca com olhar de dúvida",
+   "tela": "?",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot scratches the top of the head with one hand, the other hand on hip. Big puzzled eyes and crooked mouth. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem retrata com precisão o mascote coçando a cabeça com olhar de dúvida, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Agora vem a parte surpreendente.",
+   "ideia": "Mascote em alerta com olhos bem abertos apontando para a frente",
+   "tela": "SURPRESA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot jolts forward with wide stance, one hand pointing straight ahead, the other raised. Shocked wide eyes and gasping mouth. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está em alerta, com olhos bem abertos e apontando para a frente, refletindo perfeitamente a fala sobre algo surpreendente."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "A regra proíbe cobrar de você e permite cobrar de empresas.",
+   "ideia": "Mascote protegido por um grande escudo verde enquanto o prédio de banco estende a mão para uma loja",
+   "tela": "EMPRESAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot crouches behind a large green shield held with both hands. Intense determined eyes. A big smiling bank building stretches a hand toward a large simple shop icon shape at the side. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "A imagem ilustra perfeitamente o mascote com o escudo verde e o prédio do banco estendendo a mão para a loja, sem conter textos."
+   },
+   "notas": {
+    "a": 4,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Quando a padaria recebe seu Pix, o banco dela pode cobrar uma tarifa.",
+   "ideia": "Amigo boneco-palito vendedor entregando uma moedinha dourada para o prédio de banco com cara sorridente",
+   "tela": "TARIFA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The stick-figure vendor reaches out a big gold coin toward a large smiling bank building. The mascot points at the coin with both hands, astonished face. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: apresenta o mascote correto, o boneco-palito sem rosto entregando a moeda dourada para o prédio de banco com carinha sorridente e sem nenhum texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O valor varia por banco e plano; às vezes é porcentagem, às vezes valor fixo.",
+   "ideia": "Prédio de banco sorridente mostrando duas pilhas de moedas: uma alta e outra baixa",
+   "tela": "VARIA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot kneels and gestures to a big smiling bank building displaying two coin stacks: one tall, one short. Curious raised eyebrows and attentive look. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem retrata perfeitamente a ideia com o prédio de banco sorridente e asduas pilhas de moedas (uma alta e uma baixa), seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O nome chique disso é subsídio cruzado.",
+   "ideia": "Mascote de cartola e monóculo fazendo pose chique com os braços cruzados",
+   "tela": "SUBSÍDIO CRUZADO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot wears a tall top hat and a monocle, arms crossed in a fancy pose. Snobbish proud smirk with lifted chin. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras e mostra perfeitamente o mascote de cartola, monóculo e braços cruzados em pose chique."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Então guarda: nada é de graça; o custo só muda de bolso.",
+   "ideia": "Mascote mostrando o bolso da calça vazio e apontando para o bolso de outro personagem",
+   "tela": "CUSTO NO BOLSO",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot pulls out an empty trouser pocket with one hand and points to the stick figure’s pocket with the other. Worried grimace with big eyes. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mostra o bolso do mascote puxado para fora (vazio) e ele apontando para o bolso do boneco-palito."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Se você não sabia disso, comenta PIX aqui embaixo.",
+   "ideia": "Mascote apontando com os dois polegares para baixo e piscando um olho",
+   "tela": "COMENTA PIX",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points both thumbs downward at the bottom of the frame while winking one eye. Playful inviting grin. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote atende às regras visuais, pisca o olho e aponta para baixo, ilustrando bem a fala."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote cansado acenando com uma mão, fundo branco",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gives a tired wave with one hand, shoulders slumped. Exhausted droopy eyes and small weary smile. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot gives a tired wave with one hand, shoulders slumped. Exhausted droopy eyes and small weary smile. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Cor de fundo diverge da ideia (pedia fundo branco).",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, cansado, acenando com uma mão e fundo branco."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Simplifiquei a linguagem e conectei as falas para fluxo de conversa.",
+  "Retirei valores específicos e porcentagens incertas; usei explicações sem números duvidosos.",
+  "Troquei textos e telas com valores por palavras-chave curtas.",
+  "Ajustei ideias das cenas para mostrar ações concretas e desenháveis.",
+  "Mantive o termo técnico só no fim e CTA conforme regra do canal."
+ ]
+}
