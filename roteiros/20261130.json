@@ -1,0 +1,264 @@
+{
+ "titulo": "Por que dá sono depois do almoço?",
+ "descricao": "Entenda por que aquela preguiça gigante aparece no meio da tarde e por que a culpa não é só da comida. Descubra como o relógio do seu corpo e a digestão trabalham juntos nesse momento.",
+ "hashtags": [
+  "sono",
+  "saude",
+  "corpo",
+  "curiosidades",
+  "ciencia",
+  "bemvindoaomundoreal"
+ ],
+ "fontes": [
+  {
+   "nome": "Tua Saúde - 4 motivos para sentir sono logo depois do almoço",
+   "url": "https://www.tuasaude.com/sono-depois-do-almoco/"
+  },
+  {
+   "nome": "SciELO - Aspectos dos efeitos do sono no aparelho digestório",
+   "url": "https://www.scielo.br/j/ramb/a/79yQj9yvWyC3G7Z6X6Lz6jF/"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que dá um sono gigante logo depois do almoço?",
+   "ideia": "Mascote careca de gravata vermelha sentado em uma cadeira, bocejando com a cabeça caindo",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot sits on a big simple chair, slumped and yawning, head dropping, hands loose on lap. A large plain chair fills a third of the frame. Exaggerated sleepy face with droopy eyelids. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote de gravata vermelha sentado na cadeira e bocejando de sono."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Porque o corpo precisa escolher onde gastar energia.",
+   "ideia": "Mascote apontando com o indicador para uma lâmpada gigante acesa ao lado dele",
+   "tela": "ENERGIA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stands with arm extended, index finger pointing upward. A giant lit lightbulb glows beside him, taking at least a third of the image. Confident, explaining expression with raised brows. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A ilustração cumpre todos os requisitos visuais, mostrando o mascote correto apontando para a lâmpada acesa sem conter texto."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Só que o relógio interno derruba a energia no começo da tarde.",
+   "ideia": "Mascote olhando curioso para um relógio de parede gigante com ponteiros",
+   "tela": "RELÓGIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward with one hand on chin, the other hand slightly raised. A huge wall clock with hands dominates next to him. Curious, focused expression with wide attentive eyes. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote tem os atributos corretos, está curioso e olha para um relógio gigante com ponteiros, sem textos ou números."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Pensa numa pilha: você acorda com ela bem cheia.",
+   "ideia": "Mascote sorrindo de pé segurando uma pilha grande totalmente cheia",
+   "tela": "PILHA CHEIA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stands upright holding a massive battery with both hands against the body. The big battery looks fully filled with solid color. Big cheerful smile, energized eyes. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote possui todas as características exigidas e segura uma pilha grande totalmente cheia com indicador verde."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "De manhã, você gasta bastante estudando, trabalhando, resolvendo pepinos.",
+   "ideia": "Mascote suando e limpando a testa enquanto escreve com uma caneta gigante",
+   "tela": "GASTO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot hunches, wiping forehead with one hand while writing with the other. A giant simple pen spans at least a third of the frame. Strained, hardworking face with sweat drops. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote suando, limpando a testa e segurando uma caneta gigante para escrever."
+   },
+   "notas": {
+    "a": 6,
+    "b": 10
+   }
+  },
+  {
+   "fala": "E depois do almoço, o sangue ajuda a digestão e você desacelera.",
+   "ideia": "Um estômago boneco com braços puxando uma corda conectada à pilha do mascote",
+   "tela": "DIGESTÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot grips a large battery while being tugged by a rope. A big cartoon stomach with arms yanks the rope tied to the battery. Surprised, slowed expression with droopy eyes. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 2,
+    "motivo": "A imagem não possui o estômago boneco e mostra apenas o mascote segurando a pilha/lata, sem transmitir a ideia da digestão."
+   },
+   "notas": {
+    "a": 2,
+    "b": 3,
+    "c": 2
+   }
+  },
+  {
+   "fala": "É como o celular no modo economia: a tela apaga um pouco.",
+   "ideia": "Mascote deitado ao lado de um celular gigante com a tela escurecendo",
+   "tela": "BATERIA FRACA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lies on his side, one arm under head, the other resting on the floor. A giant battery beside him shows a dimming power level indicator. Drowsy half-closed eyes and soft sighing mouth. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot lies on his side, one arm under head, the other resting on the floor. A giant smartphone beside him shows a dimming screen. Drowsy half-closed eyes and soft sighing mouth. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Uso de celular (smartphone), que é um item proibido pela Regra 6.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem mostra o mascote ao lado de uma bateria gigante, e não de um celular com tela escurecendo."
+   },
+   "notas": {
+    "a": 3,
+    "b": 2,
+    "c": 3
+   }
+  },
+  {
+   "fala": "Agora vem a parte surpreendente.",
+   "ideia": "Mascote em alerta com olhos arregalados e gota de suor na testa",
+   "tela": "SURPRESA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot snaps upright with tense shoulders, hands lifted near chest. No additional objects. Eyes wide open, single sweat drop on forehead, startled look. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote correto possui olhos arregalados, gota de suor e atitude de alerta."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Mesmo sem comer, existe um vale natural de energia à tarde.",
+   "ideia": "Mascote diante de uma mesa sem prato nenhum, bocejando bastante",
+   "tela": "VALE TARDE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans over a surface with both hands on the edge, mid-yawn. A giant empty table occupies at least a third of the image. Exaggerated sleepy face with mouth wide open. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem retrata com precisão o mascote bocejando bastante diante de uma mesa vazia, sem descumprir nenhuma regra."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Esse vale vem do ciclo de luz e sono controlado pelo cérebro.",
+   "ideia": "Mascote abrindo uma cortina; de um lado sol, do outro lua",
+   "tela": "CICLO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pulls a huge curtain open with both hands. A big sun on one side and a big moon on the other are revealed behind the curtain. Thoughtful, explaining expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre perfeitamente a ideia solicitada e respeita todas as regras do mascote e de ausência de texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Almoço pesado soma com esse vale e o sono bate forte.",
+   "ideia": "Mascote segurando uma balança com comida de um lado e um relógio do outro",
+   "tela": "COMIDA + RELÓGIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large balance scale with both hands. One pan has an oversized pile of food, the other a big wall clock. Concerned, weighed-down face. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem representa perfeitamente a ideia do mascote segurando a balança com comida e um relógio, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Movimento leve ajuda a espantar essa preguiça.",
+   "ideia": "Mascote caminhando devagar e alongando os braços",
+   "tela": "MEXER O CORPO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot walks slowly, one arm stretching overhead while the other reaches forward. No additional objects. Calm, determined face shaking off grogginess. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote aparece caminhando com os braços estendidos, representando o movimento leve e o alongamento."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "O nome chique do sono após comer é sonolência pós-prandial.",
+   "ideia": "Mascote de cartola e monóculo, fazendo pose chique com a mão no peito",
+   "tela": "SONOLÊNCIA PÓS-PRANDIAL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot poses with one hand on chest and the other slightly raised. A huge top hat and an oversized monocle accentuate the scene. Exaggerated posh expression with smug smile. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está com cartola, monóculo e mão no peito como pedido, sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Resumo rápido: relógio interno mais digestão deixam você mais sonolento à tarde.",
+   "ideia": "Relógio e estômago com setas apontando para o mascote com olhos pesados e Zzz",
+   "tela": "RESUMO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot slumps with heavy eyelids, arms hanging. A huge wall clock and a big cartoon stomach flank him, bold arrows pointing toward the mascot. Overwhelmed, sleepy expression. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o relógio e o estômago com setas apontando para o mascote sonolento, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Se esse sono já te pegou, comenta SONO.",
+   "ideia": "Mascote apontando para baixo com as duas mãos e piscando um olho",
+   "tela": "COMENTA SONO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward pointing down with both hands, one eye winking. No additional objects. Playful, inviting expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "O mascote cumpre exatamente a ideia: pisca o olho e aponta para baixo com ambas as mãos."
+   },
+   "notas": {
+    "a": 4,
+    "b": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote cansado acenando suavemente com uma mão em um fundo branco",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stands slightly slouched, gently waving with one hand while the other rests by the side. No additional objects. Tired but friendly face. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote possui todas as características corretas, está com expressão cansada acenando e se conecta bem com a fala."
+   },
+   "notas": {
+    "a": 9
+   }
+  }
+ ],
+ "ajustes": [
+  "Simplifiquei a linguagem e conectei as falas para soar como conversa.",
+  "Removi números inventados e horários exatos; usei metáforas visuais de energia.",
+  "Centralizei a surpresa no meio e mantive a primeira fala curta.",
+  "Coloquei o termo técnico apenas perto do final, com explicação simples.",
+  "Ajustei telas para 0 a 3 palavras e ideias desenháveis sem depender de texto.",
+  "Mantive 16 cenas e 150 palavras no total, com cada fala até 20 palavras."
+ ]
+}
