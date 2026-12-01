@@ -37,6 +37,18 @@ def limpa(txt):
     return txt.replace("—", ",").strip()
 
 
+# Fala nunca pode citar fonte/busca/roteiro nem dizer que faltou informação (incidente do Futebol Raiz, 01/12/2026).
+# Fontes oficiais vão só na DESCRIÇÃO do vídeo, nunca na fala.
+META = re.compile(r"wikip[eé]dia|segundo (o|a) (site|p[aá]gina|pesquisa|busca)|de acordo com (o site|a pesquisa|a busca)|"
+                  r"n[aã]o (encontrei|achei|consegui (achar|confirmar|encontrar))|pesquisei|na (minha )?(busca|pesquisa)|"
+                  r"\blink\b|https?://|\bwww\.|\[\d+\]|como (uma )?ia\b|n[aã]o (tenho|posso) (acesso|confirmar)|"
+                  r"\broteiro\b|storyboard|\brevis(ão|ei|ar)\b", re.I)
+
+
+def meta_na_fala(r: dict) -> list[str]:
+    return [m.group(0) for m in META.finditer(" ".join([str(r.get("titulo") or "")] + [c.get("fala", "") for c in r["cenas"]]))]
+
+
 def main(pasta):
     os.makedirs(pasta, exist_ok=True)
     tema = proximo_tema()
@@ -57,6 +69,22 @@ def main(pasta):
     r = so_json("".join(c.get("text", "") for o in d["output"] if o["type"] == "message" for c in o["content"]))
     for c in r["cenas"]:
         c["fala"] = limpa(c["fala"])
+    achou = meta_na_fala(r)
+    if achou:  # revisa de novo uma vez, com a proibição explícita; se insistir, não gera o vídeo
+        print("fala com meta, revisando de novo:", achou, flush=True)
+        d = http("https://api.openai.com/v1/responses",
+                 {"model": "gpt-5", "reasoning": {"effort": "medium"},
+                  "input": open(os.path.join(AQUI, "prompts", "revisao.md")).read() +
+                  "\n\nATENCAO: a versao anterior falou de fonte, busca, site, link ou roteiro, ou disse que faltou informacao (" +
+                  ", ".join(achou) + "). Isso e PROIBIDO na fala: so explique o assunto. Fontes vao so na descricao." +
+                  "\n\nSTORYBOARD:\n" + json.dumps(r, ensure_ascii=False)},
+                 {"Authorization": "Bearer " + os.environ["OPENAI_API_KEY"], "Content-Type": "application/json"}, 900)
+        r = so_json("".join(c.get("text", "") for o in d["output"] if o["type"] == "message" for c in o["content"]))
+        for c in r["cenas"]:
+            c["fala"] = limpa(c["fala"])
+        achou = meta_na_fala(r)
+        if achou:
+            raise SystemExit("Roteiro com meta na fala mesmo revisado; video NAO gerado: " + ", ".join(achou))
     r["titulo"] = r.get("titulo") or tema["titulo"]
     json.dump(r, open(os.path.join(pasta, "roteiro.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(tema, open(os.path.join(pasta, "tema.json"), "w"), ensure_ascii=False)
