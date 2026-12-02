@@ -1,0 +1,246 @@
+{
+ "titulo": "Por que o trovão vem depois do raio?",
+ "descricao": "Entenda por que você enxerga a luz do raio na hora e só escuta o barulho do trovão depois. Veja a conta simples para saber a distância de uma tempestade.",
+ "hashtags": [
+  "fisica",
+  "curiosidades",
+  "ciencia",
+  "trovao",
+  "raio",
+  "tempestade"
+ ],
+ "fontes": [
+  {
+   "nome": "Brasil Escola - Trovão: o que é, como se forma, curiosidades",
+   "url": "https://brasilescola.uol.com.br/fisica/trovao.htm"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que você sempre escuta o trovão depois de ver o raio?",
+   "ideia": "Mascote assustado cobre as orelhas enquanto um clarão corta o céu escuro",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot crouches and covers both ears while a huge zigzag lightning bolt slashes across the scene. Panicked wide-eyed expression. Plain dark navy background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot crouches and covers both ears while a huge zigzag lightning bolt slashes across the scene. Panicked wide-eyed expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "O fundo amarelo claro contradiz o céu escuro da ideia.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "Ilustra com precisão o mascote cobrindo as orelhas com o raio ao fundo, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Porque a luz corre muito mais rápido que o som no ar.",
+   "ideia": "Mascote observa uma seta luminosa disparando e ondas sonoras ficando para trás",
+   "tela": "LUZ MAIS RÁPIDA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, tracking a huge glowing arrow racing ahead while simple sound wave ripples lag behind. Focused amazed expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 9.5,
+    "motivo": "O mascote cumpre todas as regras visuais, a seta luminosa à frente e as ondas sonoras para trás representam com clareza a luz sendo mais rápida que o som."
+   },
+   "notas": {
+    "a": 4,
+    "b": 3,
+    "c": 9.5
+   }
+  },
+  {
+   "fala": "Só que tem um detalhe que quase ninguém percebe.",
+   "ideia": "Mascote olha para os lados com a mão na boca em tom de segredo",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot glances side to side with one oversized hand covering the mouth in a hush gesture. Secretive exaggerated shhh expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende a todos os requisitos, mostrando o mascote com a mão na boca e olhando de lado, transmitindo perfeitamente a ideia de um segredo."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Imagina uma tempestade a 1 km de distância, ali longe.",
+   "ideia": "Mascote segura um guarda-chuva gigante sob uma nuvem carregada",
+   "tela": "1 KM",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot grips and raises a giant umbrella under a single heavy cloud overhead. Determined bracing expression. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote está correto e segura um guarda-chuva gigante sob uma nuvem carregada, sem textos."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "O clarão e o barulho nascem no mesmo instante.",
+   "ideia": "Nuvem solta um brilho e ondas sonoras ao mesmo tempo",
+   "tela": "MESMO INSTANTE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot flinches as a big cloud emits a bright flash and simple concentric sound waves at the same moment. Startled expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem representa bem a nuvem emitindo o clarão (brilho central) e as ondas sonoras (linhas em volta) ao mesmo tempo."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "A luz chega no seu olho praticamente na hora, sem demora.",
+   "ideia": "Mascote de óculos escuros recebe um feixe de luz brilhante no rosto",
+   "tela": "NA HORA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tilts head back in dark sunglasses while a wide bright beam of light hits the face. Relaxed confident grin. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras e representa com precisão o mascote de óculos escuros recebendo o feixe de luz."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "É como um carro de corrida disparando reto, voando na pista.",
+   "ideia": "Mascote pilota um carrinho de corrida vermelho com a gravata voando",
+   "tela": "CARRO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot drives a big simple red racing car, one hand on the wheel, tie whipping backward. Thrilled intense expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem retrata com precisão o mascote pilotando o carro vermelho com a gravata voando ao vento, perfeitamente alinhada à ideia e à fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que o som caminha bem mais devagar e precisa empurrar o ar.",
+   "ideia": "Mascote caminha devagar com mochila pesada, bufando",
+   "tela": "SOM",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot trudges forward, knees bent, hauling an oversized heavy backpack and puffing. Strained tired expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote está correto, carrega uma mochila pesada, parece cansado/bufando e caminha devagar."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Agora vem a parte surpreendente.",
+   "ideia": "Mascote com as mãos nas bochechas e olhos bem arregalados de surpresa",
+   "tela": "SURPRESA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans back with both oversized hands pressed to the cheeks. Shocked wide-eyed expression. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote está com as mãos nas bochechas, olhos arregalados de surpresa e sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O som leva cerca de 3 segundos para andar 1 km.",
+   "ideia": "Mascote dá três passos largos ao lado de uma trilha",
+   "tela": "3 SEGUNDOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot takes three big exaggerated strides beside a large simple winding trail. Concentrated counting-like expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot takes big exaggerated strides beside a large simple winding trail. Concentrated counting-like expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Faltava especificar o número exato de três passos da ideia.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 7,
+    "motivo": "Mostra o mascote ao lado da trilha amarela, mas não explicita os três passos."
+   },
+   "notas": {
+    "a": 5,
+    "b": 6,
+    "c": 7
+   }
+  },
+  {
+   "fala": "Contou 6 segundos? A tempestade está a 2 km de você.",
+   "ideia": "Mascote olha para um relógio grande e conta nos dedos",
+   "tela": "6 SEGUNDOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot looks at a large simple round clock face without numbers while counting on fingers. Thoughtful calculating expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está correto, contando nos dedos ao lado do relógio e sem texto ou números."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O nome chique disso é velocidade de propagação.",
+   "ideia": "Mascote de cartola e monóculo fazendo pose elegante",
+   "tela": "VELOCIDADE DE PROPAGAÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot strikes an elegant pose with an oversized top hat and a monocle held to one eye. Proud fancy expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem mostra o mascote com cartola, monóculo e pose elegante, ilustrando bem o conceito de algo chique."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Então guarda assim: a luz voa e o som caminha, na cabeça.",
+   "ideia": "Mascote guardando um caderninho no bolso com sorriso no rosto",
+   "tela": "LUZ E SOM",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tucks a large simple notebook into a pocket with a big smile. Satisfied confident expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote atende a todos os requisitos visuais, está sorrindo e guardando o caderninho no bolso."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Se essa conta já te ajudou num temporal, comenta TROVÃO.",
+   "ideia": "Mascote apontando com os dois polegares para baixo e piscando um olho",
+   "tela": "COMENTA TROVÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points both oversized thumbs downward while winking. Playful cheeky expression. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote segue as regras visuais, pisca um olho e aponta os polegares para baixo, remetendo ao ato de comentar."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote cansado acenando com uma mão em fundo branco",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gives a tired wave with one oversized hand, shoulders drooping. Weary but friendly expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote único com os traços corretos, cansado, acenando em fundo branco e sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Simplifiquei a linguagem e tirei termo técnico do começo.",
+  "Melhorei a fluidez com conectores e frases mais conversadas.",
+  "Confirmei as contas: 3 s ≈ 1 km; 6 s ≈ 2 km.",
+  "Ajustei telas para até 3 palavras com números-chave.",
+  "Alinhei ideias com ações concretas, sem depender de texto na imagem.",
+  "Mantive título, descrição, hashtags e fonte."
+ ]
+}

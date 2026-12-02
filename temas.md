@@ -39,7 +39,7 @@ automação só pega `fila`). Trabalho (rescisão) fica como 1 teste. Reavaliar 
 | 21 | Direitos | Voo atrasou: quais são seus direitos? | 1h comunicação, 2h comida, 4h hotel ou reembolso | ANAC, Resolução 400 | feito 28/11 |
 | 20 | Dinheiro | Por que o Pix é grátis para você? | quem paga a rede são os bancos, centavos por operação | Banco Central (Pix) | feito 29/11 |
 | 19 | Ciência | Por que dá sono depois do almoço? | o relógio do corpo tem um "vale" no começo da tarde | Divulgação científica (medicina do sono) | feito 30/11 |
-| 23 | Ciência | Por que o trovão vem depois do raio? | luz chega na hora, som anda 1 km a cada 3 segundos | Material didático de física | fila |
+| 23 | Ciência | Por que o trovão vem depois do raio? | luz chega na hora, som anda 1 km a cada 3 segundos | Material didático de física | feito 02/12 |
 | 47 | Direitos | Preço da prateleira diferente do caixa: qual vale? | vale o menor preço anunciado | Lei 10.962/2004, art. 5º; Decreto 5.903/2006; Procon | fila |
 | 36 | Ciência | Por que os dedos enrugam na água? | o corpo cria um "pneu de chuva" para agarrar melhor coisas molhadas | Divulgação científica (neurologia) | fila |
 | 38 | Ciência | Por que a pimenta arde? | a capsaicina engana o sensor de calor da língua: o cérebro acha que é fogo | Divulgação científica de química | fila |
