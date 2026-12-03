@@ -1,0 +1,245 @@
+{
+ "titulo": "Preço da prateleira diferente do caixa: qual vale?",
+ "descricao": "Descubra qual valor você deve pagar quando o preço do produto na prateleira é diferente do cobrado no caixa. Conheça o seu direito garantido pela legislação brasileira de forma simples e rápida.",
+ "hashtags": [
+  "direitodoconsumidor",
+  "supermercado",
+  "direitos",
+  "economia",
+  "procon",
+  "educacaofinanceira"
+ ],
+ "fontes": [
+  {
+   "nome": "Lei nº 10.962/2004, Artigo 5º - Presidência da República",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm"
+  },
+  {
+   "nome": "Decreto nº 5.903/2006, Artigo 9º - Presidência da República",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/d5903.htm"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Preço da prateleira diferente do caixa: qual valor você tem que pagar?",
+   "ideia": "Mascote confuso no mercado segurando biscoito e olhando para a caixa registradora",
+   "tela": "QUAL VALOR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot hunched, clutching a cookie pack in one hand while turning head toward a large simple cash register. Wide worried eyes, mouth twisted in confusion. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está correto, segurando o produto e olhando para a caixa registradora com expressão confusa, sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Calma, isso acontece o tempo todo nos mercados do Brasil.",
+   "ideia": "Mascote respirando fundo ao lado de um carrinho de compras",
+   "tela": "CALMA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot inhales deeply with hands on chest beside a large simple shopping cart. Calm but strained face, cheeks puffed, eyebrows easing. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote cumpre todas as regras visuais, está ao lado do carrinho de compras e com a pose de respirar fundo."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Você pega um biscoito vendo R$ 10 na prateleira.",
+   "ideia": "Mascote pegando o pacote de biscoito na gôndola",
+   "tela": "R$ 10",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stretching an arm to grab a cookie pack from a large simple store shelf. Focused, eager eyes and a small determined smile. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote segue o padrão visual exigido e aparece pegando o pacote de biscoito na prateleira conforme a ideia."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "No caixa, aparece R$ 20 e você leva um susto.",
+   "ideia": "Mascote assustado olhando o visor do caixa",
+   "tela": "R$ 20",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot recoiling with raised shoulders, hands up, staring at a large simple checkout display. Eyes wide, mouth open in shock. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote segue todas as regras, está assustado e olhando para o caixa de forma clara e sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Erro de sistema acontece, só que não é você quem paga.",
+   "ideia": "Mascote afastando uma engrenagem travada de uma carteira aberta",
+   "tela": "NÃO PAGA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pushing away a jammed gear from a large simple open wallet (no bills visible). Confident, reassuring smile with furrowed brow. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, sem textos, com a engrenagem sendo afastada da carteira aberta, ilustrando perfeitamente a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Chama um funcionário e mostra onde viu o preço na gôndola.",
+   "ideia": "Mascote levantando a mão e apontando para a prateleira",
+   "tela": "CHAMA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raising one hand to call while the other points clearly at a large simple store shelf. Hopeful, assertive expression with raised brows. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote está correto, levanta uma mão e aponta para a prateleira com a outra, sem nenhum texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Foto da etiqueta ajuda muito a resolver rápido.",
+   "ideia": "Mascote fotografando a prateleira com o celular",
+   "tela": "FOTO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holding a large simple photo camera toward a store shelf, taking a photo. Focused squint and slight tongue-out concentration. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot holding a large simple smartphone toward a store shelf, snapping a photo. Focused squint and slight tongue-out concentration. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Uso de 'smartphone' viola a Regra 6 (celular é um item proibido). Substituído por câmera fotográfica.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote está correto e a cena ilustra perfeitamente o ato de tirar foto da prateleira, apesar de usar uma câmera em vez de um celular."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Agora vem a surpresa boa.",
+   "ideia": "Mascote abrindo uma caixa de presente brilhando",
+   "tela": "SURPRESA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot kneeling and opening a large glowing gift box with both hands. Delighted eyes sparkling, huge grin. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra perfeitamente o mascote abrindo uma caixa brilhando com expressão de alegria, ilustrando a surpresa boa."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Com dois preços pro mesmo produto, vale sempre o menor.",
+   "ideia": "Mascote comparando dois cartões de preço e escolhendo o menor com o polegar",
+   "tela": "MENOR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holding two large simple blank price tags side by side, giving a thumbs-up to the lower one. Triumphant smirk and raised eyebrow. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote segue todas as regras visuais, segura duas etiquetas de preço sem texto e faz sinal positivo com o polegar em uma delas."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Anunciou um preço, a loja cumpre o mais vantajoso pro cliente.",
+   "ideia": "Aperto de mão entre o mascote e a fachada da loja sorridente",
+   "tela": "CUMPRE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot extending a hand to shake a large simple smiling store facade. Warm, satisfied smile and relaxed eyes. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "Ilustra perfeitamente o aperto de mão entre o mascote e a fachada da loja sorridente, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Confere o recibo antes de sair, pra não levar prejuízo escondido.",
+   "ideia": "Mascote analisando um comprovante perto da saída do mercado",
+   "tela": "CONFERE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bending forward, holding a long simple receipt close to the face with both hands. Careful, scrutinizing eyes and pursed lips. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote está analisando o recibo perfeitamente e sem texto, mas falta o cenário da saída do mercado."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "O nome chique disso é divergência de preços.",
+   "ideia": "Mascote de cartola e monóculo fazendo pose elegante",
+   "tela": "DIVERGÊNCIA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot striking a classy pose, one hand lifting a large top hat, the other touching a monocle. Proud, aristocratic smirk with raised chin. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote possui cartola, segura um monóculo e faz uma pose elegante, ilustrando perfeitamente a fala sobre algo 'chique'."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Se negarem, insiste com educação e chama o responsável do setor.",
+   "ideia": "Mascote conversando com um gerente usando crachá grande",
+   "tela": "RESPONSÁVEL",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot gesturing politely with one hand while the other points to a large badge hanging on the stick figure (the manager). Firm yet courteous expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote interage com o boneco sem rosto que possui um elemento circular representando o crachá do gerente."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Se isso já te pegou, comenta PREÇO aqui embaixo.",
+   "ideia": "Mascote apontando para a câmera com expressão cúmplice",
+   "tela": "COMENTA PREÇO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leaning toward a large simple camera lens, pointing straight at it. Conspiratorial wink and half-smile. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote apresenta a expressão cúmplice esperada e aponta para a câmera, respeitando os elementos visuais exigidos."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote acenando levemente em fundo branco",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gently waving with a large raised open hand. Soft friendly smile, relaxed eyes. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras do mascote e mostra claramente o aceno de boas-vindas em fundo branco."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Reorganizei a revelação do menor preço para o meio do vídeo.",
+  "Simplifiquei a linguagem, mantendo termos técnicos só no final.",
+  "Confirmei a regra do menor preço conforme o Decreto 5.903/2006.",
+  "Ajustei as cenas para 15 e as falas para 141 palavras.",
+  "Alinhei cada ideia a uma ação concreta, sem texto dentro da imagem.",
+  "Refinei as telas com palavras-chave curtas e coerentes.",
+  "Troquei a chamada final para comentar por 'comenta PREÇO'."
+ ]
+}
