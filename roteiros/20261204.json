@@ -1,0 +1,278 @@
+{
+ "titulo": "Por que os dedos enrugam na água?",
+ "descricao": "Descubra por que a sua mão cria rugas quando fica muito tempo molhada. Entenda como o seu sistema nervoso transforma seus dedos em pneus de chuva para evitar acidentes.",
+ "hashtags": [
+  "corpo humano",
+  "curiosidades",
+  "ciencia",
+  "biologia",
+  "saude",
+  "mundo real"
+ ],
+ "fontes": [
+  {
+   "nome": "CNN Brasil - Por que os dedos enrugam na água? Ciência explica a reação do corpo",
+   "url": "https://www.cnnbrasil.com.br/saude/por-que-os-dedos-enrugam-na-agua-ciencia-explica-a-reacao-do-corpo/"
+  },
+  {
+   "nome": "Ciência Hoje das Crianças - Por que o dedo enruga na água?",
+   "url": "http://chc.org.br/acervo/por-que-o-dedo-enruga-na-agua/"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que os seus dedos enrugam quando você fica na água?",
+   "ideia": "Mascote na piscina com água até a cintura, olhando assustado para a própria mão",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stands waist-deep, raising one hand from a simple flat blue pool surface and recoiling. Terrified wide eyes and open mouth. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote está na água, com expressão assustada e olhando para a própria mão levantada, representando bem a ideia."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "A resposta é simples: pneu de chuva.",
+   "ideia": "Mascote apontando para um pneu grande de carro molhado ao lado dele",
+   "tela": "PNEU DE CHUVA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points with one hand at a huge wet car tire beside him. Determined, eyebrows down, mouth declaring. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, sem texto, apontando para um pneu grande e molhado ao seu lado."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que tem um detalhe que quase ninguém percebe.",
+   "ideia": "Mascote com a mão no queixo, olhando para cima com cara de pensativo",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot rests an oversized hand on his chin and tilts head up, elbow tucked. Exaggerated pondering face with furrowed brow and squint. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote está correto, com a mão no queixo e cara de pensativo."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Imagina segurar um sabonete liso com a mão bem molhada.",
+   "ideia": "Mascote tentando segurar uma barra de sabonete que escorrega das mãos dele",
+   "tela": "SABONETE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot clutches at a giant smooth soap bar slipping through both hands. Panicked eyes and clenched teeth. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "O mascote segue o padrão visual correto e está tentando segurar uma barra de sabonete com expressão de dificuldade."
+   },
+   "notas": {
+    "a": 3,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Sem rugas, a água fica presa e o sabonete escorrega fácil.",
+   "ideia": "O sabonete voando da mão do mascote enquanto ele tenta pegar no ar",
+   "tela": "ESCORREGA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lunges forward with outstretched hands toward a big soap bar flying away. Shocked, mouth agape, eyes tracking the soap. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o sabonete escorregando e voando no ar enquanto o mascote tenta pegá-lo, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Muita gente acha que a pele encharca igual uma esponja.",
+   "ideia": "Mascote segurando uma esponja amarela gigante escorrendo água",
+   "tela": "ESPONJA?",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot grips a giant yellow sponge above waist level as water drips. Confident explaining look with raised eyebrow and half-smile. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote cumpre todos os requisitos visuais e segura a esponja amarela escorrendo água de forma clara e sem textos."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Só que não é nada disso.",
+   "ideia": "Mascote fazendo sinal de não com o dedo indicador e balançando a cabeça",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises an oversized index finger in a 'no' gesture and shakes head side to side. Stern frown and narrowed eyes. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot raises an oversized index finger in a “no” gesture and shakes head side to side. Stern frown and narrowed eyes. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra perfeitamente o mascote fazendo o sinal de não com o indicador e balançando a cabeça."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Depois de alguns minutos de molho, seu cérebro nota a água.",
+   "ideia": "Mascote ao lado de um relógio de parede redondo com ponteiros indicando o tempo",
+   "tela": "ALGUNS MINUTOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points one hand toward a large simple round wall clock with only hands, no numerals. Curious, alert eyes and slight smile. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot stands beside a large simple round wall clock with only hands, no numerals. Curious, alert eyes and slight smile. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Falta ação clara do mascote com corpo/mãos (estava apenas 'stands beside').",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, relógio redondo com ponteiros ao lado e nenhum texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "E aí ele murcha os vasinhos de sangue da sua mão.",
+   "ideia": "Mascote olhando para a própria mão enquanto pequenos canos dentro do braço encolhem",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot studies his raised hand while a simple cutaway of small pipes inside his forearm visibly shrinks. Worried, focused eyes. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 7,
+    "motivo": "O mascote cumpre as regras visuais e retrata claramente os canos/vasos no braço ao olhar para a mão."
+   },
+   "notas": {
+    "a": 3,
+    "b": 7
+   }
+  },
+  {
+   "fala": "A pele de cima sobra e cria vários sulcos fundos.",
+   "ideia": "Mascote mostrando a palma da mão cheia de ranhuras parecidas com um pneu",
+   "tela": "RUGAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot thrusts forward an enlarged palm covered in deep tread-like grooves. Proud grin and raised brow. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "O mascote segue todas as regras e mostra claramente a palma da mão cheia de ranhuras/sulcos."
+   },
+   "notas": {
+    "a": 6,
+    "b": 10
+   }
+  },
+  {
+   "fala": "Esses canais jogam a água para fora e aumentam a aderência, igual pneu na chuva.",
+   "ideia": "Mascote segurando um sabonete com firmeza e sorrindo ao lado de um pneu",
+   "tela": "ADERÊNCIA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot firmly grips a large soap bar while standing beside a big car tire. Big victorious smile and shining eyes. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, sorrindo, segurando o sabonete e ao lado do pneu."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Agora, o detalhe bizarro.",
+   "ideia": "Mascote em alerta, olhos arregalados, com um sinal de perigo triangular amarelo ao lado",
+   "tela": "BIZARRO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot throws both hands up, startled, next to a large yellow triangular warning sign with no symbols. Eyes wide open, jaw dropped. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote está em alerta com olhos arregalados e há o sinal triangular amarelo ao lado, cumprindo todos os requisitos."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Se o nervo que comanda a mão falha, o dedo não enruga.",
+   "ideia": "Mascote triste com um curativo no braço e a mão lisa dentro de um balde de água",
+   "tela": "NERVOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot droops sadly with a bandage on the arm as his smooth hand rests inside a big bucket of water. Teary eyes and downturned mouth. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "Ilustra perfeitamente o mascote triste, com curativo no braço e a mão mergulhada no balde de água."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "O nome chique disso é vasoconstrição.",
+   "ideia": "Mascote de cartola e monóculo, fazendo pose chique e esnobe",
+   "tela": "VASOCONSTRIÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot poses with chest out, one hand on lapel, wearing an oversized top hat and monocle. Snobbish smirk and raised chin. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem atende a todas as regras visuais, mostrando o mascote com cartola, monóculo e expressão esnobe adequada."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Então guarda a regra: seu corpo cria garras antiderrapantes para te proteger.",
+   "ideia": "Mascote vestindo luvas de borracha com ranhuras e dando um joinha",
+   "tela": "ANTIDERRAPANTE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot wears large grooved rubber gloves and gives a big thumbs-up. Confident beaming smile. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está com luvas de borracha amareladas com ranhuras, dando um joinha, exatamente como pedido na ideia."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Se a sua mão já virou pneu, comenta ÁGUA aqui embaixo.",
+   "ideia": "Mascote apontando para baixo com as duas mãos e piscando um olho",
+   "tela": "COMENTA ÁGUA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, both oversized hands pointing straight down while winking. Playful grin. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra com precisão o mascote piscando um olho e apontando para baixo com as duas mãos, cumprindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote cansado acenando com uma mão, fundo branco",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot slumps tiredly and waves weakly with one hand. Exhausted half-closed eyes and weary mouth. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre perfeitamente todas as regras: o mascote está cansado, acenando com uma mão em fundo branco e sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Tirei tempo exato e usei \"alguns minutos\" para evitar erro.",
+  "Removi \"1 segundo\" e simplifiquei o exemplo do sabonete.",
+  "Corrigi \"córte\" e deixei o nervo descrito de forma clara e geral.",
+  "Aperfeiçoei a fluidez com conectivos e frases conversadas.",
+  "Ajustei telas para refletir palavras-chave: SABONETE, ESCORREGA, ALGUNS MINUTOS, NERVOS.",
+  "Mantive termo técnico só no fim e reforcei a metáfora do pneu.",
+  "Ajustei tamanho: 17 cenas, 162 palavras, falas com até 20 palavras."
+ ]
+}
