@@ -1,0 +1,260 @@
+{
+ "titulo": "Por que a pimenta arde?",
+ "descricao": "Descubra por que a pimenta parece colocar fogo na sua boca sem aumentar a temperatura de verdade. Entenda como essa substância engana o cérebro e por que água não resolve.",
+ "hashtags": [
+  "pimenta",
+  "curiosidades",
+  "ciencia",
+  "quimica",
+  "biologia"
+ ],
+ "fontes": [
+  {
+   "nome": "LabCoccina - A ciência por trás da capsaicina",
+   "url": "https://labcoccina.com.br/por-que-a-pimenta-arde-a-ciencia-por-tras-da-capsaicina/"
+  },
+  {
+   "nome": "Canaltech - Por que a pimenta faz a língua arder",
+   "url": "https://canaltech.com.br/ciencia/por-que-a-pimenta-faz-a-lingua-arder-229712/"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que a pimenta parece colocar fogo na sua boca?",
+   "ideia": "Mascote abanando a boca com leque, saindo fumacinha divertida",
+   "tela": "PIMENTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot frantically fanning their open mouth with one hand, other hand waving air. A giant simple handheld fan dominates the scene; playful little puffs of smoke leave the mouth. Exaggerated burning panic face. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras do mascote, exibe o leque e a fumaça de forma legível e representa perfeitamente a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Tem um truque do alimento por trás desse susto todo.",
+   "ideia": "Mascote levantando tampa de panela com pimentas e arregalando os olhos",
+   "tela": "TRUQUE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lifts a large pot lid with one hand and leans back. A giant simple cooking pot full of visible chili peppers fills the frame. Eyes wide in shocked curiosity. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a ideia: o mascote está com os olhos arregalados, levantando a tampa de uma panela cheia de pimentas, sem texto e com os elementos corretos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Imagina sua língua cheia de alarmes contra calor, espalhados por tudo.",
+   "ideia": "Mascote olhando para uma língua gigante com pequenos alarmes vermelhos",
+   "tela": "ALARMES",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points with both hands toward a huge tongue placed in front of them. A giant simple tongue covered with many small red alarm icons dominates the scene. Amazed, fascinated expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote aparece conforme as regras observando a língua gigante coberta por alertas vermelhos, comunicando bem a fala."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Eles disparam lá pelos 43 graus, mais ou menos.",
+   "ideia": "Mascote segurando termômetro grande com coluna vermelha no alto",
+   "tela": "43 GRAUS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds upright a giant simple thermometer with a high red column. Mouth agape, eyebrows up in surprise. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, termômetro grande com coluna vermelha alta e sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que a pimenta tem uma gotinha travessa, que adora confusão.",
+   "ideia": "Mascote encarando gotinha vermelha travessa escondida atrás de uma pimenta",
+   "tela": "GOTINHA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans in, hands on cheeks, staring. A giant mischievous red droplet peeks from behind a big chili pepper in front. Suspicious, startled expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "O mascote encara a gotinha/pimenta travessa com expressão brava, transmitindo a ideia da fala de forma clara."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Ela aperta o alarme sem calor de verdade, tipo um esbarrão.",
+   "ideia": "Gotinha vermelha apertando um botão de alarme na parede",
+   "tela": "ALARME",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points forward with urgency. A giant wall alarm button is being pressed by a small red droplet in front. Alarmed, accusing expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem mostra o mascote principal apertando o botão de alarme, e não a gotinha vermelha como solicitado."
+   },
+   "notas": {
+    "a": 4,
+    "b": 3,
+    "c": 3
+   }
+  },
+  {
+   "fala": "Sua boca segue perto de 37 graus, normal, vida que segue.",
+   "ideia": "Mascote ao lado de termômetro azul no meio, tranquilo",
+   "tela": "37 GRAUS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stands relaxed with one hand casually gesturing. A giant simple blue thermometer showing a mid level sits beside them. Calm, relieved smile. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, sem texto, com o termômetro azul ao lado e expressão tranquila."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "E aí o cérebro entende: queimou, corre, acende sirenes internas.",
+   "ideia": "Cérebro desenhado sobre a cabeça do mascote acendendo luzes e sirene imaginária",
+   "tela": "CÉREBRO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot clutches the sides of their head and looks up. A giant simple pink brain hovers above, lighting a red siren and small lights. Overwhelmed, alarmed expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem segue todas as regras do mascote e ilustra perfeitamente o cérebro com a sirene acesa sobre a cabeça dele."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Aí você sua, lacrimeja e fica vermelho, tentando apagar um incêndio imaginário, sem necessidade.",
+   "ideia": "Mascote suando, lacrimejando e abanando com as mãos",
+   "tela": "SUOR E LÁGRIMAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot fans the face with both hands, sweating and tearing up. A giant simple blue sweat drop splashes prominently in front. Desperate overheated grimace. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está perfeitamente desenhado, suando, lacrimejando e abanando as mãos com marcas de movimento, atendendo a todos os requisitos da ideia e regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Agora vem a pegadinha, presta atenção.",
+   "ideia": "Mascote empurrando um copo de água para longe, fazendo careta",
+   "tela": "PEGADINHA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pushes a glass away with one hand while making a disgusted face. A giant simple glass of water slides forward as the main object. Strong rejecting grimace. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9.5,
+    "motivo": "O mascote cumpre todos os requisitos visuais, fazendo careta e empurrando o copo de água sem conter textos."
+   },
+   "notas": {
+    "a": 9.5
+   }
+  },
+  {
+   "fala": "Se beber água, a ardência espalha e piora na hora.",
+   "ideia": "Mascote bebe água e o vermelho se espalha pela boca",
+   "tela": "ÁGUA PIORA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tilts back a large glass to drink. A giant simple glass of water dominates; bright red color spreads across the open mouth. Shocked, pained expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote bebe água e o vermelho se espalha pela boca/copo, cumprindo todas as regras com clareza."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Coisa oleosa resolve melhor: leite, iogurte ou um pouco de óleo na língua.",
+   "ideia": "Mascote bebendo um copo de leite, aliviado",
+   "tela": "GORDURA AJUDA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot drinks eagerly. A giant simple glass of milk fills the frame. Eyes soft, shoulders relaxing in visible relief. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "O mascote está bebendo um grande copo de leite e segue todas as regras do personagem."
+   },
+   "notas": {
+    "a": 3,
+    "b": 10
+   }
+  },
+  {
+   "fala": "Gruda no que arde e carrega embora, feito ímã de gordura.",
+   "ideia": "Gotinha vermelha grudada numa gota branca sendo puxada para fora da boca",
+   "tela": "GRUDA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot opens the mouth wide, head tilted. A giant simple white droplet pulls a stuck red droplet outward from the tongue. Relieved, hopeful expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem mostra a gota vermelha grudada na gota branca saindo da boca do mascote, atendendo bem às regras e à ideia."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "O nome chique dessa gotinha é capsaicina, guarda isso.",
+   "ideia": "Mascote de cartola e monóculo exibindo uma pimenta pequena",
+   "tela": "CAPSAICINA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot poses fancy, one hand up presenting. A giant top hat and monocle on the mascot catch the eye; a small chili pepper is held up delicately. Proud, posh smirk. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote possui cartola, monóculo e segura a pimenta pequena exatamente como solicitado na ideia."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Se isso já te pegou, comenta PIMENTA.",
+   "ideia": "Mascote apontando para baixo com as duas mãos e piscando",
+   "tela": "COMENTA PIMENTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, winking, with both arms extended and index fingers pointing straight down. Both oversized pointing hands dominate the lower mid-frame. Playful, inviting expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote está piscando e apontando para baixo com ambas as mãos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote acenando cansado, fundo branco",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gives a slow tired wave with one hand, shoulders drooped. A large blue fatigue sweat drop near the head emphasizes exhaustion. Weary but friendly face. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, acenando de forma cansada em fundo branco."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Simplifiquei a linguagem e conectei falas para conversa fluida.",
+  "Corrigi o limiar de calor para cerca de 43 graus e 37 na boca.",
+  "Removi número arbitrário de 200 ml e o tom de perigo.",
+  "Incluí dica correta: água piora, gordura ajuda (leite, iogurte, óleo).",
+  "Deixei capsaicina apenas perto do fim, como termo técnico.",
+  "Ajustei ideias para ações desenháveis sem depender de símbolos escritos.",
+  "Padronizei telas com até três palavras e mantive 16 cenas, 157 palavras.",
+  "Penúltima cena convida a comentar PIMENTA e última mantém a frase final."
+ ]
+}

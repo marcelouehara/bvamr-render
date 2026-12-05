@@ -42,7 +42,7 @@ automação só pega `fila`). Trabalho (rescisão) fica como 1 teste. Reavaliar 
 | 23 | Ciência | Por que o trovão vem depois do raio? | luz chega na hora, som anda 1 km a cada 3 segundos | Material didático de física | feito 02/12 |
 | 47 | Direitos | Preço da prateleira diferente do caixa: qual vale? | vale o menor preço anunciado | Lei 10.962/2004, art. 5º; Decreto 5.903/2006; Procon | feito 03/12 |
 | 36 | Ciência | Por que os dedos enrugam na água? | o corpo cria um "pneu de chuva" para agarrar melhor coisas molhadas | Divulgação científica (neurologia) | feito 04/12 |
-| 38 | Ciência | Por que a pimenta arde? | a capsaicina engana o sensor de calor da língua: o cérebro acha que é fogo | Divulgação científica de química | fila |
+| 38 | Ciência | Por que a pimenta arde? | a capsaicina engana o sensor de calor da língua: o cérebro acha que é fogo | Divulgação científica de química | feito 05/12 |
 | 13 | Direitos | Quanto tempo o nome fica sujo? | 5 anos no cadastro, mesmo que a dívida continue | CDC, art. 43 | fila |
 | 30 | Ciência | Por que o mar é salgado? | os rios levam sal das pedras e a água evapora, o sal fica | Material didático de geografia e química | fila |
 | 27 | Ciência | Por que o micro-ondas não esquenta o prato? | ele agita a água da comida, não o vidro | Material didático de física | fila |
