@@ -1,0 +1,242 @@
+{
+ "titulo": "Quanto tempo o nome fica sujo?",
+ "descricao": "Entenda quanto tempo o seu nome pode continuar negativado nos órgãos de proteção ao crédito segundo a lei. Descubra a diferença entre a remoção do cadastro e a quitação real da sua dívida.",
+ "hashtags": [
+  "nome sujo",
+  "direitodoconsumidor",
+  "educacaofinanceira",
+  "dividas",
+  "serasa",
+  "spc"
+ ],
+ "fontes": [
+  {
+   "nome": "Código de Defesa do Consumidor (Lei 8.078/1990), Artigo 43, Parágrafo 1º",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Seu nome ficou sujo porque você não pagou uma conta?",
+   "ideia": "Mascote preocupado segurando envelope de cobrança e carteira vazia aberta",
+   "tela": "NOME SUJO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot grips a giant billing envelope with one hand while spreading an open empty wallet with the other, shoulders hunched. Worried, panicked face. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra o mascote preocupado segurando um envelope de cobrança e a carteira vazia aberta, seguindo todas as regras com precisão."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Existe um prazo máximo para essa marca: cinco anos.",
+   "ideia": "Mascote aponta para um calendário gigante com cinco folhas caindo",
+   "tela": "5 ANOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot extends one arm, pointing upward. A giant tear-off calendar fills the scene, with five blank pages falling. Confident, explanatory face. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "O mascote não aponta para um calendário gigante com folhas caindo, apresentando apenas papéis soltos flutuando."
+   },
+   "notas": {
+    "a": 6,
+    "b": 4,
+    "c": 3
+   }
+  },
+  {
+   "fala": "Só que tem um detalhe que quase ninguém repara.",
+   "ideia": "Mascote curioso usa lupa para examinar um detalhe minúsculo no calendário",
+   "tela": "DETALHE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans in, holding a magnifying glass close to a huge blank calendar corner, scrutinizing a tiny detail. Intensely curious, raised-brow face. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "Atende perfeitamente a todas as regras: mascote correto, usa a lupa para examinar o calendário sem textos e transmite claramente a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Imagina um tênis de 100 reais que você não pagou.",
+   "ideia": "Mascote segura caixa de tênis e moedas contadas na outra mão",
+   "tela": "R$ 100",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lifts a large shoebox in one hand and pinches a small stack of gold coins in the other, counting. Focused yet slightly guilty face. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está correto e segura a caixa de tênis em uma mão e as moedas empilhadas na outra perfeitamente."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O credor te coloca nos cadastros de devedores, o tal nome sujo.",
+   "ideia": "Mão grande adiciona a ficha do mascote a uma pilha de fichas",
+   "tela": "CADASTRO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot recoils slightly as a giant hand lowers a large file card onto a tall stack of file cards. Startled, anxious face. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a mão grande adicionando um papel à pilha ao lado do mascote preocupado, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "É tipo um cartão amarelo no futebol: um aviso público de risco.",
+   "ideia": "Árbitro boneco-palito levanta cartão amarelo diante do mascote assustado",
+   "tela": "CARTÃO AMARELO",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot flinches back, hands up. A faceless stick-figure referee raises a big yellow card. Shocked, scared face. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra com clareza o boneco-palito levantando um cartão amarelo para o mascote assustado, seguindo todas as regras descritas."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Enquanto isso estiver ativo, empréstimo, carnê e compra parcelada ficam bem difíceis.",
+   "ideia": "Mascote tenta abrir porta de banco travada por corrente grossa",
+   "tela": "CRÉDITO DIFÍCIL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pulls hard with both hands on handles, trying to open a huge plain door bound by a thick chain and padlock. Frustrated, strained face. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem ilustra com clareza o mascote tentando puxar a corrente que tranca a porta com cadeado, respeitando todas as regras visuais."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Agora vem a parte surpreendente de verdade.",
+   "ideia": "Mascote com olhos arregalados ao lado de um grande ponto de exclamação",
+   "tela": "ATENÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot jumps slightly with hands to cheeks beside a giant exclamation mark. Wide-eyed, amazed face. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra o mascote com olhos arregalados, expressão de surpresa e um grande ponto de exclamação, atendendo perfeitamente a todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Passados cinco anos, seu nome sai do cadastro, por lei.",
+   "ideia": "Corrente do cadastro se desfaz e a porta se abre para o mascote",
+   "tela": "SAI DO CADASTRO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot steps forward as a massive chain snaps off a large plain door that swings open. Relieved, hopeful face. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote, a porta aberta e as correntes se quebrando, sem qualquer texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que a dívida não some; ela continua existindo.",
+   "ideia": "Mascote caminha, mas bola de ferro presa ao tornozelo o puxa",
+   "tela": "DÍVIDA CONTINUA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot walks forward, arms pumping, but a huge iron ball chained to the ankle yanks back. Strained, resigned face. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a ideia do mascote caminhando preso a uma bola de ferro no tornozelo e cumpre todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Depois desse prazo, não podem te processar por ela no Judiciário.",
+   "ideia": "Martelo de juiz parado com cadeado fechado à frente; mascote respira aliviado",
+   "tela": "SEM PROCESSO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot exhales with a hand on chest. A giant judge’s gavel is halted by a closed padlock in front of it. Calm, relieved face. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 2,
+    "motivo": "A imagem não apresenta o cadeado fechado nem o martelo parado; em vez disso, o mascote está segurando um martelo."
+   },
+   "notas": {
+    "a": 6,
+    "b": 3,
+    "c": 2
+   }
+  },
+  {
+   "fala": "Mas podem cobrar amigavelmente e oferecer desconto para você pagar.",
+   "ideia": "Mascote atende telefone e aperta a mão de um cobrador sorridente",
+   "tela": "NEGOCIAÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot holds a large phone handset to ear with one hand and shakes the stick figure’s hand with the other. Polite, optimistic face. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem ilustra claramente o mascote atendendo ao telefone e apertando a mão do personagem palito, representando o acordo amigável."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "O nome chique disso é prescrição da dívida, não da sua existência.",
+   "ideia": "Mascote de cartola e monóculo faz reverência exagerada",
+   "tela": "PRESCRIÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot wears a tall top hat and monocle and bows deeply with one arm extended. Overly fancy, proud face. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote possui cartola, monóculo e está inclinado fazendo uma reverência chique, seguindo a ideia e todas as regras."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Comenta NEGATIVAÇÃO.",
+   "ideia": "Mascote aponta para baixo com as duas mãos, sorrindo",
+   "tela": "COMENTA NEGATIVAÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bends elbows and points both index fingers straight down. Big cheerful grin. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote atende aos critérios visuais, está sorrindo e aponta para baixo com ambas as mãos de forma compreensível."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote acena de leve, fundo simples",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gives a gentle side wave with one hand, relaxed posture. Warm, welcoming smile. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote acena de leve com um fundo simples, cumprindo todas as regras e transmitindo a ideia de boas-vindas."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Corrigimos o fato: após 5 anos, o cadastro sai e a cobrança judicial prescreve; a dívida permanece.",
+  "Simplificamos a linguagem e ligamos as frases para soar como conversa.",
+  "Ajustamos ideias visuais para não depender de texto; palavras-chave foram para a tela.",
+  "Mantivemos 15 cenas e 140 palavras no total; cada fala até 20.",
+  "Colocamos o termo técnico só no fim: prescrição da dívida.",
+  "Penúltima fala virou convite direto: comenta NEGATIVAÇÃO."
+ ]
+}
