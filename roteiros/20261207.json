@@ -1,0 +1,259 @@
+{
+ "titulo": "Por que o mar é salgado?",
+ "descricao": "Descubra de onde vem o sal do oceano e por que a água dos rios não é salgada da mesma forma. Uma explicação simples e direta sobre a química do nosso planeta.",
+ "hashtags": [
+  "curiosidades",
+  "ciencia",
+  "geografia",
+  "mar",
+  "natureza",
+  "bemvindoaomundoreal"
+ ],
+ "fontes": [
+  {
+   "nome": "Espaço Ciência Viva",
+   "url": "https://cienciaviva.org.br"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que o mar é salgado e o rio, não?",
+   "ideia": "Mascote na praia, confuso, provando uma gota de água do mar e fazendo careta de nojo",
+   "tela": "MAR E RIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, touching a fingertip droplet to the tongue with the other hand pinching nose. A huge simple sea wave with an oversized droplet fills the scene. Disgusted, tongue out, eyes squinting. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote está na praia provando uma gota de água do mar e fazendo careta de nojo, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Porque o sal vem das pedras, só que tem um truque.",
+   "ideia": "Mascote apontando para uma rocha grande na base de uma montanha",
+   "tela": "SAL DAS PEDRAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stands sideways, one arm stretched pointing at a huge boulder set at the base of a simple large mountain shape. Confident, raised brow and half-smile. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote correto está apontando para uma rocha grande na base da montanha e sem nenhum texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Imagina 10 litros de água num balde com uma pitada de sal.",
+   "ideia": "Mascote ao lado de um balde grande de água, jogando um punhado de sal",
+   "tela": "10 L",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tosses a big pinch of salt with one hand toward a huge simple bucket full of water, the other hand steadying the rim. Focused, tongue peeking out. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote jogando sal em um balde de água, sem texto e cumprindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "No começo, quase não dá para sentir.",
+   "ideia": "Mascote provando a água do balde com colher e expressão neutra",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bends over, sipping from a large spoon taken from a huge water bucket. Mild, neutral face with slight eyebrow lift. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra o mascote provando a água do balde com uma colher e expressão neutra, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O Sol esquenta, a água vira vapor, e o sal fica.",
+   "ideia": "Sol forte; vapor subindo do balde; grãos de sal visíveis no fundo",
+   "tela": "VAPOR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot shields eyes with one hand and points to steam with the other above a huge bucket; a big simple sun overhead; visible salt grains at the bucket bottom. Overheated, sweating, wide eyes. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente o sol forte, o vapor subindo do balde e os grãos de sal, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Você coloca mais água e mais um tiquinho de sal.",
+   "ideia": "Mascote despejando outro jarro de água e outro punhado de sal",
+   "tela": "MAIS SAL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tilts a huge jar to pour water into a big bucket while sprinkling another pinch of salt with the other hand. Determined, mouth in a firm line. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote despejando água e jogando uma pitada de sal, sem descumprir nenhuma regra."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Isso acontece na Terra há milhões de anos sem parar.",
+   "ideia": "Globo terrestre ao lado de um relógio de areia gigante correndo",
+   "tela": "MILHÕES",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot spreads arms toward a huge simple Earth globe beside a giant running hourglass with sand falling. Awestruck, mouth open, sparkling eyes. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a fala com o globo terrestre e a ampulheta gigante correndo, seguindo todas as regras do mascote."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Chuva bate na rocha e solta pedacinhos de minerais.",
+   "ideia": "Nuvem chovendo sobre rochas; água escorrendo e levando grãozinhos",
+   "tela": "ROCHA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot crouches and points at a flow of water carrying tiny grains from a large rock pile under a big raining cloud. Intense, furrowed brows. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a nuvem chovendo nas rochas e a água escorrendo com os grãos de minerais, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Os rios carregam esses sais e despejam tudo no oceano.",
+   "ideia": "Rio sinuoso levando grãos brilhantes e desaguando num oceano amplo",
+   "tela": "RIO MAR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot traces a path with one hand along a huge winding river full of shiny grains flowing into a broad simple ocean shape. Excited, big grin and wide eyes. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "Ilustra bem o rio sinuoso levando os grãos ao oceano e respeita todas as regras do mascote e de texto."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Surpresa: o sal também sai do mar, virando rochas e cristais.",
+   "ideia": "Conchas empilhadas virando pedra e poça salgada secando com crosta branca",
+   "tela": "SURPRESA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises one finger in a eureka pose beside a big stack of shells morphing into stone and a large salty puddle drying with a white crust. Surprised, eyebrows high. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente as conchas virando pedras e a poça de água com crosta branca, além de respeitar todas as regras do mascote."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Mesmo assim, entra mais do que sai, então o mar fica salgado.",
+   "ideia": "Balança com muitas bolinhas de sal de um lado e poucas do outro",
+   "tela": "MAIS ENTRA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points firmly at a huge balance scale loaded with many salt pellets on one side and few on the other, clearly tilted. Resolute, serious brow. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "A imagem atende a todas as regras, com o mascote correto e a balança contendo muitas bolinhas de um lado e poucas do outro."
+   },
+   "notas": {
+    "a": 6,
+    "b": 10
+   }
+  },
+  {
+   "fala": "A água evapora e volta em nuvens doces; o sal, não.",
+   "ideia": "Mar soltando vapor que forma nuvens; grãos de sal afundados",
+   "tela": "SAL FICA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot wafts upward with one hand at vapor rising from a huge ocean shape forming big simple clouds, while pointing down at sinking salt grains. Calm, knowing smile. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "Ilustra perfeitamente o mar, o vapor subindo para as nuvens e o sal acumulado na água, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O nome chique disso é intemperismo químico e evaporação.",
+   "ideia": "Mascote com cartola e monóculo fazendo pose elegante",
+   "tela": "INTEMPERISMO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tips an oversized top hat with one hand and holds a large monocle at one eye with the other, striking an elegant pose. Pompous, smug grin. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está de cartola e monóculo em pose elegante, ilustrando perfeitamente a ideia de 'chique' da fala e seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Guarda a regra: a água vai e volta, o sal fica.",
+   "ideia": "Cofrinho em forma de gota guardando grãos brilhantes de sal",
+   "tela": "REGRA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot drops shiny salt grains with one hand into a huge drop-shaped piggy bank while the other hand steadies it. Satisfied, soft smile and relaxed eyes. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 4,
+    "motivo": "O cofrinho mostrado é em formato tradicional de porco, não em forma de gota."
+   },
+   "notas": {
+    "a": 4,
+    "b": 4,
+    "c": 4
+   }
+  },
+  {
+   "fala": "Se curtiu, comenta SAL.",
+   "ideia": "Mascote apontando para baixo com as duas mãos e piscando um olho",
+   "tela": "COMENTA SAL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points straight down with both hands and winks exaggeratedly, leaning forward. The lower area is a large empty space. Playful, one eye closed, cheeky grin. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "O mascote está piscando, mas segura dois bastões em vez de apontar para baixo com as mãos."
+   },
+   "notas": {
+    "a": 3,
+    "b": 3,
+    "c": 3
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote cansado acenando com uma mão, fundo branco",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot slouches slightly and waves weakly with one hand, the other hand on hip. Exhausted, droopy eyes and small weary smile. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot slouches slightly and waves weakly with one hand, the other hand on hip. Exhausted, droopy eyes and small weary smile. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Cor do fundo incorreta: a ideia pede 'fundo branco', mas o prompt colocou 'Plain light yellow background'.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras, mostrando o mascote cansado acenando em fundo branco."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Simplifiquei a linguagem e deixei termos técnicos só no fim.",
+  "Melhorei a fluidez com conectores e uma surpresa no meio.",
+  "Incluí remoção de sal por rochas/cristais para equilíbrio correto.",
+  "Ajustei telas para 0-3 palavras e alinhei ideias com falas.",
+  "Reduzi a primeira fala e mantive 16 cenas, 153 palavras.",
+  "Padronizei convite: 'comenta SAL' e mantive a última fala exigida."
+ ]
+}
