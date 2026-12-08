@@ -1,0 +1,281 @@
+{
+ "titulo": "Por que o micro-ondas não esquenta o prato?",
+ "descricao": "Descubra por que o micro-ondas esquenta a sua refeição mas deixa a louça fria. Entenda o papel da água e como o calor passa para o prato de forma simples.",
+ "hashtags": [
+  "microondas",
+  "ciencia",
+  "fisica",
+  "curiosidades",
+  "aprendizado"
+ ],
+ "fontes": [
+  {
+   "nome": "Khan Academy Brasil - O funcionamento do micro-ondas",
+   "url": "https://pt.khanacademy.org/science/fisica-ensino-medio/x4614138622f6d7eb:ondas-e-optica/x4614138622f6d7eb:ondas-e-suas-aplicacoes/a/o-funcionamento-do-micro-ondas"
+  },
+  {
+   "nome": "UFJF Projeto Física e Cidadania - Entendendo o forno de microondas",
+   "url": "http://www.ufjf.br/fisicaecidadania/conteudo/se-quiser-saber-mais-sobre-o-forno-microondas-e-seu-funcionamento/"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que o micro-ondas esquenta a sua comida, mas o prato não?",
+   "ideia": "Mascote surpreso segurando uma tigela fumegante e tocando um prato frio com a outra mão",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large steaming bowl with one hand while tapping a separate plate with the other, shocked face and wide eyes. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote correto segura uma tigela fumegante em uma mão e o prato na outra com expressão intrigada, sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "A resposta tem nome: água.",
+   "ideia": "Mascote apontando para uma gota de água gigante ao lado",
+   "tela": "ÁGUA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points with one hand to a giant water droplet beside them, confident grin and bright eyes. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre perfeitamente todas as regras: o mascote está com o visual correto, apontando para a gota de água de forma clara e sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que tem um detalhe que quase ninguém percebe.",
+   "ideia": "Mascote curvado, mão na boca, fazendo gesto de segredo",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bends forward, one hand cupped to the mouth in a shushing pose, sneaky whisper expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote atende a todos os requisitos visuais e faz perfeitamente o gesto de segredo curvado, conectando-se muito bem com a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Imagina sua comida com dezenas de gotinhas de água escondidas.",
+   "ideia": "Mascote observando um prato; várias gotinhas brilham dentro do alimento",
+   "tela": "GOTAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans over a large plate of food where many bright water droplets sparkle inside, focused curious face. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote está correto e observa um prato de comida repleto de gotinhas de água brilhantes."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O micro-ondas é como uma música que só elas ouvem.",
+   "ideia": "Forno emitindo linhas onduladas atingindo uma gota de água",
+   "tela": "MÚSICA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gestures toward a big simple microwave emitting wavy lines that hit a giant water droplet, excited explaining face. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra o forno micro-ondas emitindo linhas onduladas atingindo a gota de água e cumpre todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Quando liga, as gotinhas dançam sem parar.",
+   "ideia": "Gotinhas balançando de um lado para o outro, animadas",
+   "tela": "DANÇA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot claps and sways while a group of large water droplets dance side to side, joyful thrilled face. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem apresenta o mascote dentro das regras e mostra gotinhas de água ao redor transmitindo a ideia de movimento e animação."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Esse vai e vem vira calor dentro da comida.",
+   "ideia": "Mascote esfregando as mãos rapidamente; surge vapor de calor",
+   "tela": "CALOR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot rubs hands rapidly as big simple heat vapor swirls rise between them, determined intense face. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote correto aparece esfregando as mãos com movimento e vapor de calor visível."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Já o prato de vidro quase não tem água livre.",
+   "ideia": "Mascote mostrando prato de vidro seco sob uma lupa",
+   "tela": "POUCA ÁGUA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot presents a large dry glass plate under a giant magnifying glass, assured teaching smile. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "O mascote possui todas as características corretas e segura o prato e a lupa de forma clara e sem texto."
+   },
+   "notas": {
+    "a": 3,
+    "b": 10
+   }
+  },
+  {
+   "fala": "Sem o que sacudir, as ondas passam por ele quase sem efeito.",
+   "ideia": "Linhas de ondas atravessando um prato sem mudar nada",
+   "tela": "PASSA DIRETO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points as bold wavy lines pass straight through a large plate without change, calm explanatory face. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 2,
+    "motivo": "A imagem não mostra o prato nem as ondas atravessando-o, apenas rabiscos sobre o mascote."
+   },
+   "notas": {
+    "a": 3,
+    "b": 3,
+    "c": 2
+   }
+  },
+  {
+   "fala": "A parte surpreendente vem agora.",
+   "ideia": "Mascote com olhos bem abertos, expressão de surpresa",
+   "tela": "SURPRESA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot throws arms up with eyes bulging in shock and mouth wide open, surprised expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot throws arms up, eyes bulging in shock, mouth wide open; a big simple empty plate beside. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Adicionou um prato extra que não estava na ideia (violando a regra 1: nada a mais).",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote segue todas as regras visuais e transmite com clareza a expressão de surpresa com olhos arregalados e boca aberta."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Você já pegou o prato e queimou a mão?",
+   "ideia": "Mascote segurando o prato e fazendo cara de dor",
+   "tela": "QUEIMOU",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot grips a large plate with both hands and winces in pain, teary squint and clenched teeth. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote é o correto, está segurando um prato e fazendo cara de dor de forma clara e sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Não foi o forno que esquentou a louça.",
+   "ideia": "Mascote faz sinal de não ao lado de um micro-ondas desligado",
+   "tela": "NÃO FOI",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot waves a firm no with one hand beside a big switched-off microwave, serious dismissive face. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende a todas as regras: o mascote está correto, faz um gesto de 'não/pare' ao lado de um micro-ondas desligado e sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "A comida quente passou calor para o prato por encostar nele.",
+   "ideia": "Sopa fumegante tocando o prato; setas mostram calor descendo",
+   "tela": "CONTATO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points to a large steaming bowl touching a plate; bold arrows show heat moving down, focused explaining face. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem mostra o mascote correto, a sopa fumegante no prato e a seta vermelha indicando o calor descendo, sem texto."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "O nome chique disso é condução térmica.",
+   "ideia": "Mascote de cartola e monóculo fazendo pose elegante",
+   "tela": "CONDUÇÃO TÉRMICA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot poses elegantly wearing a big top hat and monocle, smug refined smile. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot poses elegantly wearing a big top hat and monocle, smug refined smile; a large simple bow tie shape emphasized. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Adicionou elemento extra (gravata borboleta) não pedido na ideia (violando a regra 1).",
+   "checagem": {
+    "escolha": "C",
+    "nota": 8,
+    "motivo": "O mascote está de cartola e pose elegante, mas usa óculos comuns em vez de um monóculo."
+   },
+   "notas": {
+    "a": 6,
+    "b": 5,
+    "c": 8
+   }
+  },
+  {
+   "fala": "Lembra assim: o micro-ondas agita a água, e a comida aquece o prato.",
+   "ideia": "Mascote aponta para uma gota sorridente e depois para um prato aquecido",
+   "tela": "REGRA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points first to a giant smiling water droplet, then to a big warmed plate, confident teaching grin. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote traz a gota sorridente e o prato com comida aquecida de forma clara, sem texto e seguindo as regras do personagem."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Se o prato já queimou sua mão, comenta ÁGUA.",
+   "ideia": "Mascote apontando para baixo com as duas mãos, piscando",
+   "tela": "COMENTA ÁGUA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points down with both hands while winking one eye, playful inviting posture. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot points down with both hands, one eye winking; a large simple blank comment area rectangle below. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Adicionou elemento de caixa de comentário extra não contido na ideia (violando a regra 1).",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está perfeitamente caracterizado, piscando o olho e apontando para baixo com as duas mãos para indicar os comentários."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote cansado acenando em fundo branco simples",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gives a tired wave with droopy eyes and small smile, relaxed slouch. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende a todas as regras, mostrando o mascote cansado acenando num fundo branco, combinando perfeitamente com a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Simplifiquei a linguagem e conectei as frases para tom de conversa.",
+  "Corrigi o fato: vidro quase não absorve micro-ondas; evitei dizer “zero água”.",
+  "Removi número exato das gotinhas; mantive analogia sem valores.",
+  "Mantive 17 cenas, 151 palavras; todas as falas até 20 palavras.",
+  "Troquei “atrito” por explicação de calor por agitação das moléculas.",
+  "Ajustei ideias para serem desenháveis; palavras-chave ficaram no campo tela.",
+  "Coloquei a surpresa no meio e o CTA na penúltima fala."
+ ]
+}

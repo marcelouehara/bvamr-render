@@ -45,7 +45,7 @@ automação só pega `fila`). Trabalho (rescisão) fica como 1 teste. Reavaliar 
 | 38 | Ciência | Por que a pimenta arde? | a capsaicina engana o sensor de calor da língua: o cérebro acha que é fogo | Divulgação científica de química | feito 05/12 |
 | 13 | Direitos | Quanto tempo o nome fica sujo? | 5 anos no cadastro, mesmo que a dívida continue | CDC, art. 43 | feito 06/12 |
 | 30 | Ciência | Por que o mar é salgado? | os rios levam sal das pedras e a água evapora, o sal fica | Material didático de geografia e química | feito 07/12 |
-| 27 | Ciência | Por que o micro-ondas não esquenta o prato? | ele agita a água da comida, não o vidro | Material didático de física | fila |
+| 27 | Ciência | Por que o micro-ondas não esquenta o prato? | ele agita a água da comida, não o vidro | Material didático de física | feito 08/12 |
 | 49 | Direitos | Comprou na loja física e se arrependeu: dá para devolver? | os 7 dias de arrependimento valem só para compra fora da loja | CDC, art. 49; Procon | fila |
 | 35 | Ciência | Por que a gente soluça? | o diafragma dá um "tranco" e a garganta fecha na hora: o "hic" | Divulgação científica (fisiologia) | fila |
 | 32 | Ciência | Por que o pão amanhece duro? | o amido "cristaliza" de novo e expulsa a água | Divulgação científica de química de alimentos | fila |
