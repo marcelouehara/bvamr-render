@@ -77,9 +77,16 @@ def kie(metodo, url, body=None):
 
 def sobe_referencia():
     b64 = base64.b64encode(open(REF_MASCOTE, "rb").read()).decode()
-    d = http("https://kieai.redpandaai.co/api/file-base64-upload",
-             {"base64Data": "data:image/jpeg;base64," + b64, "uploadPath": "bvamr", "fileName": "ref_mascote.jpg"}, KIE)
-    return d["data"]["downloadUrl"]
+    try:
+        d = http("https://kieai.redpandaai.co/api/file-base64-upload",
+                 {"base64Data": "data:image/jpeg;base64," + b64, "uploadPath": "bvamr", "fileName": "ref_mascote.jpg"}, KIE)
+    except Exception as e:  # noqa: BLE001
+        d = {"erro": str(e)}
+    if ((d or {}).get("data") or {}).get("downloadUrl"):
+        return d["data"]["downloadUrl"]
+    # Upload da kie fora do ar (08/12/2026: 401/530): usa a copia publica do repo
+    print("upload kie falhou, usando referencia do GitHub:", str(d)[:200])
+    return "https://raw.githubusercontent.com/marcelouehara/bvamr-render/main/assets/mascote_ref.jpg"
 
 
 def corpo_imagem(modelo, cena, ref):
