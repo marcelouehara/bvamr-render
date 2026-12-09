@@ -1,0 +1,271 @@
+{
+ "titulo": "Comprou na loja física e se arrependeu: dá para devolver?",
+ "descricao": "Entenda o que a lei realmente diz sobre a devolução de produtos comprados em lojas físicas. Descubra a diferença entre o direito de arrependimento nas compras online e presenciais.",
+ "hashtags": [
+  "direitodoconsumidor",
+  "cdc",
+  "loja-fisica",
+  "compras",
+  "procon",
+  "devolucao"
+ ],
+ "fontes": [
+  {
+   "nome": "Código de Defesa do Consumidor - Artigo 49 (Lei nº 8.078/1990)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  },
+  {
+   "nome": "Procon-SP - Orientação sobre Direito de Arrependimento e Trocas",
+   "url": "https://www.procon.sp.gov.br"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Comprou na loja física e se arrependeu no dia seguinte?",
+   "ideia": "Mascote careca com curativo e gravata vermelha olhando triste para uma sacola de compras",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward and reaches for a large simple shopping bag on the floor. Exaggerated sad, regretful face. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote tem o curativo, gravata vermelha, expressão triste e está com a sacola de compras, ilustrando perfeitamente o arrependimento da fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Calma: depende de onde você comprou.",
+   "ideia": "Mascote careca diante de duas setas: uma para uma casa com caixa, outra para uma loja",
+   "tela": "DEPENDE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points with both hands at two big arrows: one to a simple house with a box, the other to a simple storefront. Curious, cautious expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote respeita todas as regras visuais e aponta com setas para a casa e a loja, ilustrando bem a ideia e a fala."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Pela internet, entregue em casa, a história é outra.",
+   "ideia": "Mascote careca recebendo um pacote de um entregador na porta de casa",
+   "tela": "ONLINE",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot reaches out to accept a big package as the stick figure delivery hands it over at a large simple house door. Grateful, relieved face. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, entregador boneco-palito, porta e pacote bem identificáveis, sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Custou R$ 100 e não era bem isso.",
+   "ideia": "Mascote careca abrindo a caixa e fazendo cara de desapontado",
+   "tela": "R$ 100",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot kneels and opens a large simple box, pulling flaps wide. Exaggerated disappointed grimace. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote possui todas as características exigidas, está abrindo a caixa com expressão de desapontamento e sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Você tem 7 dias, contados da entrega, para devolver.",
+   "ideia": "Mascote careca empurrando a caixa de volta enquanto folhinhas de calendário caem",
+   "tela": "7 DIAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pushes a large box away with both hands as small calendar pages flutter down. Determined yet anxious face. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende perfeitamente a todos os requisitos, mostrando o mascote correto empurrando a caixa enquanto folhas de calendário caem, sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "E recebe tudo que pagou, sem explicar o motivo.",
+   "ideia": "Mascote careca recebendo dinheiro de volta em carteira aberta, sorrindo aliviado",
+   "tela": "DINHEIRO DE VOLTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds open a large wallet while shiny gold coins pour in. Big relieved smile. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende a todas as regras perfeitamente, mostrando o mascote correto com dinheiro caindo em sua carteira aberta e expressão de alívio/alegria."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "É como experimentar antes de fechar o negócio.",
+   "ideia": "Mascote careca provando um casaco diante de espelho de corpo inteiro",
+   "tela": "EXPERIMENTAR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot slips arms into a coat while facing a large full-length mirror, adjusting the fit. Focused, evaluating look. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre perfeitamente todas as regras: o mascote aparece provando um casaco em frente a um espelho de corpo inteiro, sem textos e com todos os elementos visuais corretos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Agora vem a parte surpreendente.",
+   "ideia": "Mascote careca com olhos arregalados e lâmpada piscando acima da cabeça",
+   "tela": "SURPRESA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot snaps upright with hands raised as a large lightbulb blinks above the head. Wide, astonished eyes. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está com olhos arregalados, expressão de surpresa e a lâmpada acesa sobre a cabeça, cumprindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Na loja física, a regra muda bastante.",
+   "ideia": "Mascote careca parado diante de uma fachada de loja com vitrine",
+   "tela": "LOJA FÍSICA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward with hands on hips facing a large simple store facade with a display window. Concerned, wary face. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está correto e parado em frente a uma vitrine de loja física, sem nenhum texto presente."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "A loja não precisa devolver por simples arrependimento.",
+   "ideia": "Vendedor sinalizando não com a mão enquanto o mascote mostra a sacola",
+   "tela": "SEM DEVOLUÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot holds up a large shopping bag while the stick figure salesperson raises a hand signaling no. Frustrated, pleading face on the mascot. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "Ilustra perfeitamente o mascote triste com a sacola e o vendedor boneco-palito sinalizando recusa com a mão, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Porque ali você pôde ver, tocar e testar.",
+   "ideia": "Mascote careca manuseando o produto na loja, apertando botões e olhando de perto",
+   "tela": "TESTAR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot hunches over a large simple gadget, pressing buttons and peering closely. Concentrated, testing expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está olhando de perto e apertando botões do produto, ilustrando perfeitamente a ideia de ver, tocar e testar."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Sem defeito, troca só se a loja prometer.",
+   "ideia": "Mascote careca pergunta apontando produto intacto; vendedor dá de ombros com expressão neutra",
+   "tela": "POLÍTICA DA LOJA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot points at a large intact product while the stick figure clerk shrugs neutrally. Questioning, doubtful face on the mascot. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote aponta para o produto e o vendedor palito dá de ombros."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Se der defeito, aí sim a lei obriga solução.",
+   "ideia": "Mascote careca mostrando rachadura no produto; atendente recolhe o item para resolver",
+   "tela": "COM DEFEITO",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot presents a large cracked product forward while the attendant stick figure reaches to take it. Worried yet hopeful face on the mascot. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "Mostra o mascote entregando o produto rachado ao atendente boneco-palito, sem textos e seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O nome chique disso é direito de arrependimento, artigo 49 do Código do Consumidor.",
+   "ideia": "Mascote careca de cartola ao lado de um livro grande com símbolo de justiça",
+   "tela": "ARTIGO 49",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tips a top hat with one hand and gestures toward a large book bearing a scales-of-justice symbol. Proud, knowing smile. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote está de cartola, segurando um livro com o símbolo da justiça, sem textos e perfeitamente alinhado com a ideia e a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Guarda a regra: 7 dias valem só fora da loja.",
+   "ideia": "Balança com caixa de entrega de um lado e fachada de loja com X do outro",
+   "tela": "FORA DA LOJA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points to a large balance scale: a delivery box on one side and a simple store facade with a big X on the other. Clear, explanatory expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem segue perfeitamente a ideia e as regras, mostrando o mascote correto e a balança com a caixa e a loja com X."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Se isso já te pegou, comenta ARREPENDIMENTO.",
+   "ideia": "Mascote careca apontando para baixo com as duas mãos e piscando",
+   "tela": "COMENTA ARREPENDIMENTO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points down with both hands over a large simple downward arrow shape. Big playful wink. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem cumpre as regras e a ideia proposta, mostrando o mascote com os atributos corretos, piscando e apontando para baixo."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote careca acenando suavemente em fundo limpo",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot waves gently with one hand, other hand relaxed at side. Calm, welcoming smile. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende perfeitamente a todas as regras: o mascote possui todos os traços exigidos, está acenando em um fundo limpo e o gesto representa a fala de boas-vindas."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Simplifiquei a linguagem e deixei o termo técnico só no final.",
+  "Tornei o roteiro conversado e coloquei a surpresa no meio.",
+  "Ajustei fatos: 7 dias só fora da loja; loja física sem obrigação por arrependimento; defeito tem solução prevista.",
+  "Evitei números desnecessários; mantive 7 dias e R$ 100 como exemplo.",
+  "Reforcei ações visuais sem depender de texto; palavras-chave foram para a tela.",
+  "Ajustei tamanho: 17 cenas, 141 palavras, falas com até 20 palavras.",
+  "Penúltima fala convida a comentar ARREPENDIMENTO; última fala mantida."
+ ]
+}
