@@ -24,6 +24,7 @@ jobs:
     timeout-minutes: 60
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
       WAVESPEED_API_KEY: ${{ secrets.WAVESPEED_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
@@ -48,7 +49,7 @@ jobs:
       - name: Roteiro (Gemini escreve, gpt-5 revisa)
         run: python3 escrever_roteiro.py out
 
-      - name: Imagens (Flux 3 Klein na WaveSpeed + checagem Gemini) e voz
+      - name: Imagens (Flux 3 Klein na kie, reserva WaveSpeed + checagem Gemini) e voz
         run: python3 gerar_cenas.py out flux
 
       - name: Montar o video

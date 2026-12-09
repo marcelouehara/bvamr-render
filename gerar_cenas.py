@@ -3,11 +3,12 @@
 Uso: python3 gerar_cenas.py PASTA [zimage|flux]
 1. gpt-5 traduz cada IDEIA em prompt de imagem (prompts/imagens.md)
 2. Gemini revisa e corrige os prompts (prompts/validar_prompt.md)
-3. Gera 1 imagem por cena na WaveSpeed (Flux 3 Klein com o mascote de referência; z-image turbo só texto).
-   Até 08/12/2026 era na kie.ai, que saiu do ar (domínio suspenso); por um instante foi fal.ai, sem saldo.
+3. Gera 1 imagem por cena na kie.ai (principal) e, se a kie falhar, na WaveSpeed (reserva).
+   Flux 3 Klein com o mascote de referência; z-image só texto. A kie ficou fora do ar de 08 a 09/12/2026
+   (domínio suspenso) e voltou; desde então ela é a principal e a WaveSpeed a reserva.
 4. Gemini confere se a imagem mostra a IDEIA; as reprovadas são refeitas até 2 vezes
 5. Voz do Fish frase por frase, um pouco mais devagar
-Ambiente: OPENAI_API_KEY, WAVESPEED_API_KEY, GEMINI_API_KEY, FISH_API_KEY, FISH_VOICE.
+Ambiente: OPENAI_API_KEY, KIE_API_KEY, WAVESPEED_API_KEY, GEMINI_API_KEY, FISH_API_KEY, FISH_VOICE.
 """
 import base64
 import io
@@ -23,6 +24,7 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+KIE = {"Authorization": "Bearer " + os.environ.get("KIE_API_KEY", ""), "Content-Type": "application/json"}
 WS = {"Authorization": "Bearer " + os.environ["WAVESPEED_API_KEY"], "Content-Type": "application/json"}
 WS_API = "https://api.wavespeed.ai/api/v3/"
 GEMINI = "gemini-3.5-flash"
@@ -31,7 +33,8 @@ ESTILO = "Crude MS Paint mouse drawing, thick wobbly black outlines, flat bright
 MASCOTE = ("The mascot: perfectly round white bald head, beige band-aid on the upper left of the forehead, big round eyes "
            "with tired grey bags, white short-sleeve t-shirt, loose red necktie, blue jeans, thin stick-figure arms, black shoes.")
 VELOCIDADE = 0.92   # fala um pouco mais devagar que o normal
-custo = {"openai": 0.0, "imagens": 0, "gemini_chamadas": 0}
+custo = {"openai": 0.0, "imagens_kie": 0, "imagens_wavespeed": 0, "gemini_chamadas": 0}
+kie_fora = not os.environ.get("KIE_API_KEY")  # vira True na 1a falha da kie: o resto da execucao vai direto na WaveSpeed
 
 
 def http(url, body=None, headers=None, timeout=300):
@@ -82,12 +85,31 @@ def ws(metodo, url, body=None):
     raise RuntimeError("wavespeed falhou: " + url)
 
 
+def kie(metodo, url, body=None):
+    """Poucas tentativas: se a kie estiver fora, a imagem vai logo para a WaveSpeed."""
+    erro = None
+    for t in range(3):
+        try:
+            req = urllib.request.Request(url, json.dumps(body).encode() if body is not None else None, KIE, method=metodo)
+            d = json.load(urllib.request.urlopen(req, timeout=60))
+            if d.get("code") == 200:
+                return d
+            erro = f"kie code {d.get('code')}: {d.get('msg')}"
+            if d.get("code") != 429:
+                break
+        except Exception as e:  # noqa: BLE001
+            erro = str(e)[:200]
+        time.sleep(3 + 3 * t)
+    raise RuntimeError("kie falhou: " + str(erro))
+
+
 def sobe_referencia():
     # A WaveSpeed aceita qualquer URL pública: a foto do mascote fica no próprio repo (público)
     return "https://raw.githubusercontent.com/marcelouehara/bvamr-render/main/assets/mascote_ref.jpg"
 
 
 def corpo_imagem(modelo, cena, ref):
+    """WaveSpeed: (endpoint, corpo)."""
     if modelo == "flux":
         return "wavespeed-ai/flux-3-klein-image-distilled/edit", {
             "prompt": f"{ESTILO} {cena} Use the mascot from the reference image exactly (round bald head, band-aid, red necktie).",
@@ -96,31 +118,81 @@ def corpo_imagem(modelo, cena, ref):
     return "wavespeed-ai/z-image/turbo", {"prompt": f"{ESTILO} {cena[:cab]} {MASCOTE}", "size": "768*1344", "output_format": "png"}
 
 
+def corpo_kie(modelo, cena, ref):
+    if modelo == "flux":
+        return {"model": "flux-3/klein-edit-image", "input": {
+            "prompt": f"{ESTILO} {cena} Use the mascot from the reference image exactly (round bald head, band-aid, red necktie).",
+            "image_urls": [ref], "aspect_ratio": "9:16"}}
+    cab = 999 - len(ESTILO) - len(MASCOTE) - 2
+    return {"model": "z-image", "input": {"prompt": f"{ESTILO} {cena[:cab]} {MASCOTE}", "aspect_ratio": "9:16"}}
+
+
+def envia(modelo, cena, ref):
+    """Tenta a kie (principal); se falhar, a WaveSpeed (reserva). Devolve ("kie"|"ws", id) ou None."""
+    global kie_fora
+    if not kie_fora:
+        try:
+            tid = kie("POST", "https://api.kie.ai/api/v1/jobs/createTask", corpo_kie(modelo, cena, ref))["data"]["taskId"]
+            custo["imagens_kie"] += 1
+            return ("kie", tid)
+        except RuntimeError as e:
+            print("kie falhou, usando a WaveSpeed:", e)
+            kie_fora = True
+    endpoint, corpo = corpo_imagem(modelo, cena, ref)
+    try:
+        tid = ws("POST", WS_API + endpoint, corpo)["data"]["id"]
+        custo["imagens_wavespeed"] += 1
+        return ("ws", tid)
+    except RuntimeError as e:
+        print("WaveSpeed tambem falhou:", e)
+        return None
+
+
 def gera_imagens(pasta, cenas, modelo, ref, quais, versoes):
     os.makedirs(os.path.join(pasta, "cand"), exist_ok=True)
-    tarefas = {}
+    tarefas, reserva_usada = {}, set()
     for i in quais:
         for v in versoes:
-            endpoint, corpo = corpo_imagem(modelo, cenas[i]["prompt"], ref)
-            try:
-                tarefas[(i, v)] = ws("POST", WS_API + endpoint, corpo)["data"]["id"]
-                custo["imagens"] += 1
-            except RuntimeError as e:
-                print("imagem nao enviada", i, v, e)
+            t = envia(modelo, cenas[i]["prompt"], ref)
+            if t:
+                tarefas[(i, v)] = t
+            else:
+                print("imagem nao enviada", i, v)
             time.sleep(1)
     inicio = time.time()
     while tarefas and time.time() - inicio < 900:
-        for k, t in list(tarefas.items()):
-            d = ws("GET", f"{WS_API}predictions/{t}/result")["data"]
-            if d["status"] == "completed":
+        for k, (prov, t) in list(tarefas.items()):
+            destino = os.path.join(pasta, "cand", f"{k[0]:02d}{k[1]}.png")
+            try:
+                if prov == "kie":
+                    d = kie("GET", f"https://api.kie.ai/api/v1/jobs/recordInfo?taskId={t}")["data"]
+                    estado, url, motivo = d.get("state"), None, d.get("failMsg")
+                    if estado == "success":
+                        url = json.loads(d["resultJson"])["resultUrls"][0]
+                else:
+                    d = ws("GET", f"{WS_API}predictions/{t}/result")["data"]
+                    estado = {"completed": "success", "failed": "fail"}.get(d["status"], "waiting")
+                    url, motivo = (d.get("outputs") or [None])[0], d.get("error")
+            except RuntimeError as e:
+                print("consulta falhou", k, prov, e)
+                estado, motivo = ("fail", str(e)) if prov == "kie" else ("waiting", None)
+            if estado == "success":
                 try:
-                    urllib.request.urlretrieve(d["outputs"][0], os.path.join(pasta, "cand", f"{k[0]:02d}{k[1]}.png"))
+                    urllib.request.urlretrieve(url, destino)
                 except Exception as e:  # noqa: BLE001
                     print("download falhou", k, str(e)[:200])
                 del tarefas[k]
-            elif d["status"] == "failed":
-                print("imagem falhou", k, d.get("error"))
+            elif estado == "fail":
+                print("imagem falhou", k, prov, motivo)
                 del tarefas[k]
+                if prov == "kie" and k not in reserva_usada:  # a imagem que a kie nao fez vai para a WaveSpeed
+                    reserva_usada.add(k)
+                    endpoint, corpo = corpo_imagem(modelo, cenas[k[0]]["prompt"], ref)
+                    try:
+                        tarefas[k] = ("ws", ws("POST", WS_API + endpoint, corpo)["data"]["id"])
+                        custo["imagens_wavespeed"] += 1
+                    except RuntimeError as e:
+                        print("WaveSpeed tambem falhou", k, e)
         time.sleep(3)
     for k in tarefas:
         print("imagem nao ficou pronta em 15 min", k)
@@ -214,7 +286,7 @@ def main(pasta, modelo):
     os.makedirs(os.path.join(pasta, "audio"), exist_ok=True)
     with ThreadPoolExecutor(4) as ex:
         list(ex.map(lambda i: voz(pasta, i, cenas[i]["fala"]), range(len(cenas))))
-    print(json.dumps({"openai_usd": round(custo["openai"], 3), "imagens_wavespeed": custo["imagens"],
+    print(json.dumps({"openai_usd": round(custo["openai"], 3), "imagens_kie": custo["imagens_kie"], "imagens_wavespeed": custo["imagens_wavespeed"],
                       "chamadas_gemini": custo["gemini_chamadas"]}))
 
 
