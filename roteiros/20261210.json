@@ -1,0 +1,271 @@
+{
+ "titulo": "Por que a gente soluça?",
+ "descricao": "Entenda por que o seu diafragma leva um tranco e a sua garganta fecha na hora de soluçar. Descubra o que realmente acontece no seu corpo durante o soluço.",
+ "hashtags": [
+  "soluço",
+  "corpo humano",
+  "fisiologia",
+  "curiosidades",
+  "saude"
+ ],
+ "fontes": [
+  {
+   "nome": "Brasil Escola - UOL",
+   "url": "https://brasilescola.uol.com.br/saude-na-escola/o-que-causa-soluco.htm"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que você começa a soluçar do nada depois de comer?",
+   "ideia": "Mascote com a mão no peito, leva um pequeno susto após a garfada",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot clutches chest with one hand and jerks back mid-bite, the other hand holding a big fork near the mouth. Startled wide-eyed flinch. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 7,
+    "motivo": "O mascote demonstra o susto ao comer, mas não está com a mão no peito."
+   },
+   "notas": {
+    "a": 5,
+    "b": 7
+   }
+  },
+  {
+   "fala": "Tem um músculo que puxa o ar, lá embaixo da costela.",
+   "ideia": "Mascote aponta a barriga e desenha um músculo grande em guarda-chuva",
+   "tela": "MÚSCULO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points to belly with one hand while sketching a big umbrella-shaped muscle with the other. Focused, explanatory face. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente o mascote desenhando o músculo em formato de guarda-chuva na barriga, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que tem um truque da garganta que faz o som do hic.",
+   "ideia": "Mascote leva as mãos ao pescoço, boca aberta, pronto para hic",
+   "tela": "HIC",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot grabs the neck with both hands, mouth gaping, ready to hic. A big open mouth shape dominates. Anxious, tensed expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras, mostrando o mascote com as mãos no pescoço e a boca aberta de forma clara."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Imagina que você engole duas fatias rápido, quase sem mastigar.",
+   "ideia": "Mascote devora duas fatias de pizza com pressa, olhos arregalados",
+   "tela": "RÁPIDO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot shovels two big pizza slices into the mouth with both hands at high speed. Manic, bulging-eyed rush. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende a todas as regras, representando perfeitamente o mascote devorando duas fatias de pizza com pressa e olhos arregalados."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Você puxa muito ar junto com a comida e estufa o estômago.",
+   "ideia": "Estômago do mascote incha como uma bexiga redonda",
+   "tela": "AR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot spreads hands out from the belly as it pops forward. A huge round balloon-like stomach dominates. Shocked discomfort on face. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote apresenta o estômago bastante inflado e redondo, comunicando bem a ideia de estufamento."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Esse inchaço empurra o músculo e ele dá um tranco involuntário.",
+   "ideia": "Músculo abaixo dos pulmões dá um salto brusco para cima",
+   "tela": "TRANCO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot throws hands up as if jolted. A big umbrella-shaped diaphragm leaps upward with motion lines. Startled, jolted face. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 0,
+    "motivo": "A imagem mostra o mascote com um guarda-chuva e não ilustra os pulmões ou o músculo dando um salto."
+   },
+   "notas": {
+    "a": 3,
+    "b": 3,
+    "c": 0
+   }
+  },
+  {
+   "fala": "Aí o ar entra de uma vez no peito.",
+   "ideia": "Setas grandes de vento entram direto pela boca do mascote",
+   "tela": "AR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans back, arms spread, mouth wide open. Huge arrows of wind rush straight into the mouth. Overwhelmed expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente as setas de vento entrando pela boca do mascote, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Surpresa: um fio nervoso dispara como curto e puxa esse músculo.",
+   "ideia": "Fio brilhando do pescoço até o músculo, com faísca rápida",
+   "tela": "SURPRESA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot touches the neck with one hand and points downward with the other. A big glowing wire runs from neck to the umbrella-shaped muscle with a sharp spark. Startled realization. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "Ilustra perfeitamente o mascote e o fio brilhante saindo do pescoço até o músculo com faísca."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "É como tentar entrar e a porta bate na sua cara.",
+   "ideia": "Mascote tenta passar por uma porta que bate forte na cara",
+   "tela": "PORTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lunges forward and gets hit as a big simple door slams into the face. Eyes squeezed, pained surprise. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente a porta batendo no rosto do mascote, retratando com precisão a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Pra segurar o vento, a garganta fecha num estalo. Daí sai o hic.",
+   "ideia": "Duas portinhas na garganta se fecham rápido com um estalo",
+   "tela": "HIC",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot grips the throat with both hands. Two big hinged doors inside a throat shape snap shut abruptly. Startled, constricted look. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote segue os requisitos visuais e ilustra de forma clara as portas se fechando na garganta."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Agora o alerta: soluço comum passa em minutos.",
+   "ideia": "Relógio girando rápido enquanto o mascote relaxa e sorri",
+   "tela": "ALERTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot reclines slightly with hands behind head, at ease. A big clock spins fast in the air. Relaxed, relieved smile. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "Atende perfeitamente a todas as regras: mascote correto, sem texto, relógio com indicação de movimento e mascote relaxado e sorrindo."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Se durar mais de 48 horas, é hora de procurar ajuda.",
+   "ideia": "Mascote olha preocupado para um relógio marcando dois dias seguidos",
+   "tela": "48 HORAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans in worried, one hand to cheek, staring at time. A big clock is encircled by two simple sun-and-moon icons to show two days. Concerned expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "Mascote correto, sem texto, e transmite a ideia de preocupação com o tempo através do relógio e dos ícones de dia/noite."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O nome chique: singulto.",
+   "ideia": "Mascote de cartola e monóculo faz pose elegante",
+   "tela": "SINGULTO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lifts a large top hat with one hand and pinches a monocle pose with the other. Overly fancy, smug expression. A big top hat dominates. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote cumpre todos os requisitos de design, usa cartola, monóculo e faz uma pose elegante."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "E o músculo é o diafragma; quem puxa o gatilho: nervos frênico e vago.",
+   "ideia": "Dois fios saem do pescoço e se ligam ao músculo em guarda-chuva",
+   "tela": "DIAFRAGMA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gestures between neck and torso with open hands. Two big wires run from the neck to a large umbrella-shaped muscle. Confident teaching look. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "A imagem cumpre as regras, representando o músculo em formato de guarda-chuva e os fios conectando o pescoço a ele."
+   },
+   "notas": {
+    "a": 2,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Resumindo: é seu corpo tentando ajeitar a respiração.",
+   "ideia": "Mascote acena positivo com uma lâmpada acesa sobre a cabeça",
+   "tela": "RESPIRAÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gives a big thumbs-up and tilts head up. A large glowing lightbulb pops above. Satisfied aha expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras do mascote e ilustra perfeitamente a ideia com o gesto positivo e a lâmpada acesa."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Se isso já te pegou, comenta SOLUÇO.",
+   "ideia": "Mascote aponta para baixo com as duas mãos, piscando um olho",
+   "tela": "COMENTA SOLUÇO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points straight down with both hands while winking. Two oversized pointing hands dominate the scene. Playful, inviting look. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote cumpre os requisitos visuais, piscando o olho e apontando para baixo, em conformidade com a ideia e a fala."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote cansado acena levemente, fundo branco limpo",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gives a tired, small wave with one hand, shoulders slightly slumped. A large raised waving hand fills the upper area. Weary but friendly face. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot gives a tired, small wave with one hand, shoulders slightly slumped. A large raised waving hand fills the upper area. Weary but friendly face. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "A ideia pediu fundo branco limpo, mas o prompt colocou fundo azul claro.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, cansado, acenando em fundo branco limpo."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Simplifiquei termos no início; revelei nomes técnicos só perto do fim.",
+  "Troquei tempo específico por exemplo sem número e mantive 48 horas correto.",
+  "Criei surpresa no meio com o papel dos nervos.",
+  "Ajustei falas para fluxo conversado e 169 palavras totais.",
+  "Garantei alinhamento entre fala, ação desenhável e tela com palavras-chave.",
+  "Penúltima fala chama para comentar uma palavra do tema."
+ ]
+}
