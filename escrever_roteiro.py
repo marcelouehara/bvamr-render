@@ -1,4 +1,4 @@
-"""Escreve o storyboard do próximo Short: Gemini escreve (com busca no Google), gpt-5 revisa e ajusta.
+"""Escreve o storyboard do próximo Short: Gemini escreve (com busca no Google), gpt-6.1-sol revisa e ajusta.
 
 Uso: python3 escrever_roteiro.py PASTA
 Pega o primeiro tema com status "fila" do temas.md e grava PASTA/roteiro.json e PASTA/tema.json.
@@ -59,9 +59,9 @@ def main(pasta):
              {"contents": [{"parts": [{"text": p}]}], "tools": [{"google_search": {}}]},
              {"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"})
     rascunho = so_json("".join(x.get("text", "") for x in d["candidates"][0]["content"]["parts"]))
-    # 2. gpt-5 revisa e ajusta
+    # 2. gpt-6.1-sol revisa e ajusta
     d = http("https://api.openai.com/v1/responses",
-             {"model": "gpt-5", "reasoning": {"effort": "medium"},
+             {"model": "gpt-6.1-sol", "reasoning": {"effort": "medium"},
               "input": open(os.path.join(AQUI, "prompts", "revisao.md")).read() + "\n\nSTORYBOARD:\n" +
               json.dumps(rascunho, ensure_ascii=False)},
              {"Authorization": "Bearer " + os.environ["OPENAI_API_KEY"], "Content-Type": "application/json"}, 900)
@@ -73,7 +73,7 @@ def main(pasta):
     if achou:  # revisa de novo uma vez, com a proibição explícita; se insistir, não gera o vídeo
         print("fala com meta, revisando de novo:", achou, flush=True)
         d = http("https://api.openai.com/v1/responses",
-                 {"model": "gpt-5", "reasoning": {"effort": "medium"},
+                 {"model": "gpt-6.1-sol", "reasoning": {"effort": "medium"},
                   "input": open(os.path.join(AQUI, "prompts", "revisao.md")).read() +
                   "\n\nATENCAO: a versao anterior falou de fonte, busca, site, link ou roteiro, ou disse que faltou informacao (" +
                   ", ".join(achou) + "). Isso e PROIBIDO na fala: so explique o assunto. Fontes vao so na descricao." +

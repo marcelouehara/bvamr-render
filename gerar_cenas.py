@@ -1,7 +1,7 @@
 """Gera imagens e voz de um Short a partir do storyboard (roteiro.json com fala, ideia, tela).
 
 Uso: python3 gerar_cenas.py PASTA [zimage|flux]
-1. gpt-5 traduz cada IDEIA em prompt de imagem (prompts/imagens.md)
+1. gpt-6.1-sol traduz cada IDEIA em prompt de imagem (prompts/imagens.md)
 2. Gemini revisa e corrige os prompts (prompts/validar_prompt.md)
 3. Gera 1 imagem por cena na kie.ai (principal) e, se a kie falhar, na WaveSpeed (reserva).
    Flux 3 Klein com o mascote de referência; z-image só texto. A kie ficou fora do ar de 08 a 09/12/2026
@@ -47,7 +47,7 @@ def so_json(txt, abre="{", fecha="}"):
 
 
 def gpt(prompt, esforco="low"):
-    d = http("https://api.openai.com/v1/responses", {"model": "gpt-5", "reasoning": {"effort": esforco}, "input": prompt},
+    d = http("https://api.openai.com/v1/responses", {"model": "gpt-6.1-sol", "reasoning": {"effort": esforco}, "input": prompt},
              {"Authorization": "Bearer " + os.environ["OPENAI_API_KEY"], "Content-Type": "application/json"}, 900)
     u = d["usage"]
     custo["openai"] += u["input_tokens"] * 1.25e-6 + u["output_tokens"] * 10e-6

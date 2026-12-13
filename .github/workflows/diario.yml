@@ -46,7 +46,7 @@ jobs:
           echo "/tmp/ff/bin" >> "$GITHUB_PATH"
           for i in 1 2 3; do timeout 300 pip install -q --retries 5 --timeout 30 faster-whisper pillow numpy && break; sleep 15; done
 
-      - name: Roteiro (Gemini escreve, gpt-5 revisa)
+      - name: Roteiro (Gemini escreve, gpt-6.1-sol revisa)
         run: python3 escrever_roteiro.py out
 
       - name: Imagens (Flux 3 Klein na kie, reserva WaveSpeed + checagem Gemini) e voz
