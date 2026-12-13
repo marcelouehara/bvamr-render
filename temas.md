@@ -49,7 +49,7 @@ automação só pega `fila`). Trabalho (rescisão) fica como 1 teste. Reavaliar 
 | 49 | Direitos | Comprou na loja física e se arrependeu: dá para devolver? | os 7 dias de arrependimento valem só para compra fora da loja | CDC, art. 49; Procon | feito 09/12 |
 | 35 | Ciência | Por que a gente soluça? | o diafragma dá um "tranco" e a garganta fecha na hora: o "hic" | Divulgação científica (fisiologia) | feito 10/12 |
 | 32 | Ciência | Por que o pão amanhece duro? | o amido "cristaliza" de novo e expulsa a água | Divulgação científica de química de alimentos | feito 13/12 |
-| 29 | Dinheiro | Ligaram do "seu banco" pedindo código: é golpe? | o banco nunca pede senha nem código por telefone | Banco Central, Febraban | fila |
+| 29 | Dinheiro | Ligaram do "seu banco" pedindo código: é golpe? | o banco nunca pede senha nem código por telefone | Banco Central, Febraban | feito 13/12 |
 | 33 | Ciência | Por que você não consegue fazer cócegas em si mesmo? | o cérebro prevê o próprio toque e "desliga" a surpresa | Divulgação científica de neurociência | fila |
 | 37 | Ciência | Por que o arco-íris é curvo? | cada gota de chuva funciona como um prisma redondo | Material didático de física | fila |
 | 28 | Direitos | Plano de saúde: em quanto tempo tem que te atender? | prazos máximos por tipo de consulta | ANS | fila |
