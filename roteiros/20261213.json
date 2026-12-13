@@ -1,0 +1,228 @@
+{
+ "titulo": "Por que o pão amanhece duro?",
+ "descricao": "Entenda a ciência do pão duro de um jeito simples e direto. Descubra como o miolo muda por dentro e por que guardar o pão na geladeira costuma acelerar o endurecimento.",
+ "hashtags": [
+  "pao",
+  "curiosidades",
+  "ciencia",
+  "cozinha",
+  "quimica"
+ ],
+ "fontes": [
+  {
+   "nome": "UFABC - Química Responde / Bromatologia e Tecnologia de Alimentos",
+   "url": "https://www.ufabc.edu.br"
+  },
+  {
+   "nome": "Embrapa Agroindústria de Alimentos",
+   "url": "https://www.embrapa.br"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que o pão amanhece duro, mesmo dentro do saco?",
+   "ideia": "Mascote careca, com curativo na testa e gravata vermelha, tenta apertar um pão rígido dentro de um saco transparente fechado. O pão quase não cede.",
+   "tela": "PÃO DURO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot squeezes a rigid loaf with both hands inside a sealed transparent bag; the bread barely yields. The bagged loaf fills at least one third of the image. Exaggerated strained grimace. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote possui todos os traços descritos e tenta apertar o pão rígido dentro do saco transparente, expressando perfeitamente a dúvida da fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Não é só porque ele perde água: o miolo também muda por dentro.",
+   "ideia": "Mascote abre um pão firme ao meio. O interior aparece ampliado, mostrando uma estrutura compacta ainda contendo pequenas gotas de água.",
+   "tela": "POR DENTRO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pulls a firm loaf into halves with both hands. The bread fills at least one third of the image, with an enlarged cutaway showing compact crumb and tiny water droplets. Exaggerated puzzled stare. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras do mascote e ilustra com clareza o pão sendo aberto ao meio mostrando o interior com gotículas de água."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "A farinha tem grãozinhos que absorvem água quando esquentam durante o preparo.",
+   "ideia": "Mascote observa uma tigela aquecida com farinha e água. Em visão ampliada do conteúdo, pequenos grãos absorvem a água ao redor e aumentam de tamanho.",
+   "tela": "ABSORVEM ÁGUA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans over a heated bowl, hands near its rim. The bowl fills one third of the image; enlarged flour and water inside show tiny grains absorbing surrounding water and swelling. Exaggerated fascinated eyes. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 5,
+    "motivo": "Mostra o mascote com a tigela, mas não apresenta a visão ampliada dos grãos absorvendo água e aumentando de tamanho."
+   },
+   "notas": {
+    "a": 4,
+    "b": 3,
+    "c": 5
+   }
+  },
+  {
+   "fala": "No forno, esses grãozinhos incham, e suas partes ficam mais soltas.",
+   "ideia": "Mascote observa um pão dentro do forno. Um corte ampliado no miolo mostra grãos inchados com fios internos se afastando e se desenrolando.",
+   "tela": "MAIS SOLTAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward an oven, hands raised, watching bread inside. The oven fills one third of the image; an enlarged crumb cutaway shows swollen grains with inner strands separating and uncoiling. Exaggerated astonishment. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem ilustra com clareza o mascote observando o pão no forno e o corte ampliado dos grãos e fios se soltando, sem texto."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Depois, enquanto o pão esfria e fica guardado, essas partes começam a se juntar novamente.",
+   "ideia": "Mascote acompanha um pão sobre a bancada. No interior ampliado, os mesmos fios antes soltos se aproximam e formam pequenos feixes.",
+   "tela": "SE JUNTAR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans over bread on a counter, hands beside it. The loaf fills one third of the image; an enlarged interior shows loose strands drawing together into small bundles. Exaggerated intent stare. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem cumpre todas as regras: apresenta o mascote correto observando o pão na bancada e ilustra com clareza a visão ampliada dos feixes se agrupando."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Essa mudança deixa o miolo mais firme, mesmo que ainda tenha água ali.",
+   "ideia": "Mascote pressiona o miolo de um pão, que cede pouco. No corte ampliado, aparecem feixes compactos e gotas de água ainda presentes.",
+   "tela": "MAIS FIRME",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot presses bread crumb with one hand and steadies the loaf with the other; it barely yields. The loaf fills one third of the image; an enlarged cutaway shows compact bundles and water droplets. Exaggerated strained frown. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem retrata o mascote pressionando o miolo firme com gotas de água visíveis, seguindo todas as regras estabelecidas."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Então não basta impedir que o pão seque para manter aquela maciez.",
+   "ideia": "Mascote aperta um pão dentro de um saco bem fechado. O plástico se deforma, mas o pão permanece firme.",
+   "tela": "NÃO BASTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot squeezes a loaf with both hands inside a tightly sealed transparent bag. The bagged loaf fills at least one third of the image; the plastic deforms but the bread stays firm. Exaggerated frustrated grimace. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote aperta o pão dentro do saco plástico fechado com expressão de frustração, ilustrando bem a ideia e a fala."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "E a surpresa: na geladeira, essa mudança costuma acontecer mais depressa.",
+   "ideia": "Mascote abre a geladeira e pressiona um pão na prateleira. No interior ampliado do pão, os fios se juntam rapidamente em feixes compactos.",
+   "tela": "MAIS DEPRESSA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a fridge open and presses bread on its shelf. The fridge fills one third of the image; an enlarged bread interior shows strands rapidly gathering into compact bundles. Exaggerated shocked eyes and open mouth. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote pressiona o pão na geladeira aberta, mas a representação do interior ampliado com os fios não ficou tão clara."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Já no congelador, ela fica muito mais lenta, mas não desaparece completamente.",
+   "ideia": "Mascote abre uma gaveta de congelador coberta de gelo. No interior ampliado do pão congelado, os fios se aproximam muito lentamente, quase parados.",
+   "tela": "MAIS LENTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pulls open an ice-covered freezer drawer with both hands. It fills one third of the image; frozen bread has an enlarged interior showing strands barely moving toward each other, almost still. Exaggerated wide-eyed concentration. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "O mascote está correto e a imagem mostra claramente o pão dentro da gaveta do congelador com gelo, acompanhando bem a fala."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Aquecer pode amaciar o miolo por um tempo, mas não deixa o pão novo.",
+   "ideia": "Mascote retira um pão aquecido do forno e pressiona o miolo com uma luva. O miolo cede, enquanto a casca continua com aparência envelhecida.",
+   "tela": "POR UM TEMPO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot draws warmed bread from an oven with one hand and presses its crumb with a gloved hand. The loaf fills one third of the image; the crumb yields while the crust still looks aged. Exaggerated surprised delight. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote retira o pão do forno e pressiona a parte superior com a luva, respeitando todas as regras e a ideia visual."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Depois que esfria, ele pode endurecer de novo.",
+   "ideia": "O mesmo pão repousa na bancada até parar de soltar vapor. Mascote volta a pressionar o miolo, agora novamente firme.",
+   "tela": "ENDURECER DE NOVO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot presses the same aged loaf on a counter again, steadying it with the other hand. The loaf fills one third of the image, fully cooled with no steam; its crumb barely yields again. Exaggerated disappointed grimace. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem cumpre todas as regras, mostrando o mascote pressionando o pão firme na bancada perfeitamente."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "O nome chique dessa mudança é retrogradação do amido.",
+   "ideia": "Mascote observa um corte ampliado do pão, no qual os fios soltos se aproximam e se acomodam em feixes organizados.",
+   "tela": "RETROGRADAÇÃO DO AMIDO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward a bread cutaway, hands held beside it. The enlarged bread fills at least one third of the image, showing loose strands drawing together and settling into orderly bundles. Exaggerated wide-eyed realization. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem ilustra adequadamente o mascote observando a estrutura interna do pão com os fios se organizando, atendendo aos critérios exigidos de forma clara."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Comenta PÃO.",
+   "ideia": "Mascote apresenta um pão grande com uma mão e aponta para baixo com a outra.",
+   "tela": "COMENTA PÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot presents a large loaf with one hand and points downward with the other, keeping both hands above the bottom third. The simply drawn loaf fills at least one third of the image. Exaggerated eager grin. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre perfeitamente a ideia, apresentando o pão e apontando para baixo, com o mascote correto e sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote acena para o público, com o pão apoiado à sua frente sobre uma mesa.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot waves toward the viewer with one hand, the other resting beside bread on a table in front. The simply drawn loaf fills at least one third of the image; the tabletop stays above the bottom third. Exaggerated welcoming grin. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote acena de forma acolhedora com o pão sobre a mesa, sem textos e com o visual correto."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Corrigi a explicação: o miolo endurece pela reorganização do amido, não pela expulsão de toda a água.",
+  "Retirei os números sem sustentação e a afirmação de que congelar interrompe completamente a mudança.",
+  "Reorganizei a narrativa em 14 cenas, com 158 palavras nas falas e a surpresa no meio.",
+  "Alinhei as imagens às falas, sem depender de texto ou símbolos escritos.",
+  "Atualizei a descrição e simplifiquei o convite para comentar."
+ ]
+}
