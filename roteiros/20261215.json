@@ -1,0 +1,268 @@
+{
+ "titulo": "Por que você não consegue fazer cócegas em si mesmo?",
+ "descricao": "Descubra por que o cérebro costuma reduzir a sensação de cócegas quando você tenta fazer em si mesmo. Uma explicação simples sobre como o cérebro prevê nossos próprios movimentos.",
+ "hashtags": [
+  "cocegas",
+  "cerebro",
+  "curiosidades",
+  "ciencia",
+  "corpohumano",
+  "mundoreal"
+ ],
+ "fontes": [
+  {
+   "nome": "Revista Ciência Hoje das Crianças - O segredo das cócegas",
+   "url": "https://chc.org.br/artigo/o-segredo-das-cocegas/"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que você não consegue fazer cócegas em si mesmo?",
+   "ideia": "Mascote sentado esfrega os dedos na própria sola do pé e continua sério, olhando para o pé.",
+   "tela": "CÓCEGAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. Seated, the mascot rubs its fingers against its own sole, staring at it with an exaggeratedly serious face. The raised foot fills at least one third of the image. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem retrata fielmente a ideia do mascote tocando a sola do próprio pé com expressão séria e cumpre todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Quando alguém faz cócegas no seu pé, você pode cair na risada.",
+   "ideia": "Uma mão entra pela lateral e faz cócegas na sola do mascote, que encolhe a perna rindo.",
+   "tela": "RISADA",
+   "prompt": "Vertical 9:16 composition, exactly one character. A hand enters from the side and tickles the mascot's sole; the mascot pulls its leg inward, laughing with mouth wide open. The foot fills at least one third of the image. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a ideia: uma mão entra pela lateral e faz cócegas na sola do pé do mascote, que está rindo."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que repetir o toque com sua mão geralmente não funciona.",
+   "ideia": "Na mesma posição, o mascote passa os próprios dedos pela sola do pé, agora sem rir.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. Seated with its leg drawn inward, the mascot slides its own fingers across its sole, wearing an exaggeratedly flat, unsmiling expression. The foot fills at least one third of the image. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 6,
+    "motivo": "O mascote segue as regras e está sem rir, mas o gesto no pé não fica totalmente claro."
+   },
+   "notas": {
+    "a": 4,
+    "b": 3,
+    "c": 6
+   }
+  },
+  {
+   "fala": "Antes desse movimento, seu cérebro já prevê o que vai sentir.",
+   "ideia": "Mascote prepara a mão para tocar o pé. Dentro da cabeça mostrada em corte, aparece uma pequena antecipação visual desse toque.",
+   "tela": "PREVÊ",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot poises its hand above its foot, eyes intensely focused. Its large cutaway head fills one third of the image, revealing a small preview of fingers touching the sole. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 7,
+    "motivo": "O mascote está prestes a tocar o pé e há um corte na cabeça mostrando a antecipação do toque, atendendo à ideia descrita."
+   },
+   "notas": {
+    "a": 3,
+    "b": 7
+   }
+  },
+  {
+   "fala": "Ele antecipa o lugar e o momento do toque.",
+   "ideia": "A antecipação dentro da cabeça mostra um dedo encostando no calcanhar; logo depois, a mão real repete exatamente o movimento.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot touches its heel with one finger, eyes intensely focused. Its cutaway head fills one third of the image, showing a small finger-to-heel preview just before the real hand repeats that exact touch. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 6,
+    "motivo": "Mostra a antecipação mental no topo e a repetição abaixo, mas usou o corpo inteiro do mascote em vez de focar no dedo e calcanhar."
+   },
+   "notas": {
+    "a": 3,
+    "b": 3,
+    "c": 6
+   }
+  },
+  {
+   "fala": "E aí diminui essa sensação, sem apagar tudo.",
+   "ideia": "Mascote toca o próprio pé e reage com uma leve contração dos dedos, sem gargalhar.",
+   "tela": "DIMINUI",
+   "prompt": "Vertical 9:16 composition, exactly one character. Seated, the mascot touches its own sole with its fingers; its toes curl slightly while its mouth stays firmly shut, not laughing. The foot fills at least one third of the image. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 7,
+    "motivo": "O mascote cumpre o visual exigido e toca o pé com expressão neutra, representando a ideia de forma adequada."
+   },
+   "notas": {
+    "a": 5,
+    "b": 3,
+    "c": 7
+   }
+  },
+  {
+   "fala": "Você sente a mão, mas costuma sentir menos cócegas.",
+   "ideia": "Mascote mantém os dedos sobre a sola do pé e olha para o contato, tranquilo e sem rir.",
+   "tela": "MENOS CÓCEGAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. Seated, the mascot keeps its fingers pressed against its sole, gazing at the contact with conspicuously relaxed eyes and a closed mouth. The foot fills at least one third of the image. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "O mascote aparece tocando a sola do pé de forma tranquila, olhando para o contato e sem rir, conforme a ideia."
+   },
+   "notas": {
+    "a": 3,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Só que, em experimentos, atrasar esse toque pode mudar o resultado.",
+   "ideia": "Mascote aciona uma alavanca ligada a uma máquina de fazer cócegas. A ponta permanece parada por um instante antes de tocar seu pé.",
+   "tela": "ATRASAR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pulls a lever attached to a large, simply drawn tickling machine filling one third of the image. Its tip pauses just short of the raised sole. The mascot watches with exaggerated anticipation. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "A imagem cumpre todas as regras do mascote e ilustra bem o acionamento da máquina de cócegas no pé."
+   },
+   "notas": {
+    "a": 6,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Você controla uma máquina que toca seu pé um pouquinho depois.",
+   "ideia": "Em perfil, mascote abaixa a alavanca e termina o movimento; somente depois, a ponta macia da máquina encosta na sola.",
+   "tela": "DEPOIS",
+   "prompt": "Vertical 9:16 composition, exactly one character. In profile, the mascot holds a lever fully lowered, its hand already still as the machine's soft tip only now meets its sole. The simple machine fills one third of the image. Eyes widen expectantly. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 2,
+    "motivo": "A imagem não mostra a alavanca nem a máquina acionada tocando a sola do pé."
+   },
+   "notas": {
+    "a": 2,
+    "b": 3,
+    "c": 2
+   }
+  },
+  {
+   "fala": "Com esse atraso, você pode conseguir fazer cócegas em si mesmo.",
+   "ideia": "Ainda segurando a alavanca, mascote começa a rir quando a ponta da máquina finalmente toca seu pé.",
+   "tela": "ATRASO",
+   "prompt": "Vertical 9:16 composition, exactly one character. Still gripping the lowered lever, the mascot curls its leg and bursts into wide-mouthed laughter as the machine's tip finally touches its sole. The simple machine fills one third of the image. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 6,
+    "motivo": "Mascote aparece rindo e segurando a alavanca, mas a máquina não toca claramente o seu pé."
+   },
+   "notas": {
+    "a": 6,
+    "b": 3,
+    "c": 6
+   }
+  },
+  {
+   "fala": "O toque chega num momento diferente do que o cérebro esperava.",
+   "ideia": "Dentro da cabeça em corte, a antecipação do toque termina antes de a ponta real da máquina encostar no pé.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds its foot toward a large simple tickling machine, eyes wide. Inside its cutaway head, a fading touch preview has already ended while the real machine tip has yet to reach the sole. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem não mostra a cabeça em corte nem a representação do cérebro antecipando o toque."
+   },
+   "notas": {
+    "a": 5,
+    "b": 3,
+    "c": 3
+   }
+  },
+  {
+   "fala": "Já o toque de outra pessoa costuma ser menos previsível.",
+   "ideia": "Mascote acompanha uma mão perto do calcanhar, mas ela muda de direção e toca seus dedos, provocando uma reação surpresa.",
+   "tela": "MENOS PREVISÍVEL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot watches an incoming hand veer from its heel to touch its toes, then jerks its leg with bulging eyes and a gaping mouth. A curved motion trail shows the change of direction. The foot fills one third of the image. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem retrata o mascote com reação de surpresa enquanto uma mão toca seus dedos do pé de forma imprevisível, atendendo bem à ideia e regras."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Então, além de quem toca, o momento do toque também importa.",
+   "ideia": "Em duas ações sucessivas, o mascote controla a mesma máquina: com toque imediato fica sério; com toque atrasado, ri.",
+   "tela": "MOMENTO DO TOQUE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot works the same simple tickling machine lever in two actions: immediate contact leaves it stern; delayed contact makes it laugh. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot works the same large simple tickling machine's lever in two successive actions: immediate sole contact leaves it stern; delayed contact makes it laugh. Overlaid hand motion conveys the sequence without duplicating the mascot. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Faltava a assinatura do estilo visual 'Crude MS Paint drawing' para manter o padrão das ilustrações do canal.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "A imagem mostra as duas ações do mascote controlando a máquina, uma séria e outra rindo, embora o conceito de tempo/atraso no toque fique um pouco sutil."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "O nome chique dessa redução é atenuação sensorial.",
+   "ideia": "Mascote volta a tocar a própria sola do pé e apresenta apenas uma reação discreta, sem gargalhar.",
+   "tela": "ATENUAÇÃO SENSORIAL",
+   "prompt": "Vertical 9:16 composition, exactly one character. Seated, the mascot returns its fingers to its own sole, showing only a tiny flinch, with lips emphatically pressed shut rather than laughing. The raised foot fills at least one third of the image. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra perfeitamente o mascote tocando a sola do próprio pé com uma reação séria/discreta, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Comenta CÓCEGAS.",
+   "ideia": "Mascote aponta para baixo com as duas mãos, olhando diretamente para o público.",
+   "tela": "COMENTA CÓCEGAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward and points downward with both hands, keeping both fingertips above the empty bottom third, staring directly at the viewer with exaggeratedly eager eyes. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está olhando para o público e apontando para baixo com as duas mãos, representando perfeitamente a ideia solicitada para indicar a seção de comentários."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote sorri e acena para o público, em fundo branco.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises one hand and waves toward the viewer, beaming with an exaggeratedly broad, welcoming smile and looking directly at the audience. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre perfeitamente todas as regras do mascote, a ideia de acenar/sorrir e representa bem o cumprimento."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Retirei intensidades inventadas e a afirmação de que a sensação desaparece completamente.",
+  "Corrigi a explicação sobre previsão do toque e usei o termo atenuação sensorial apenas no fim.",
+  "Coloquei a descoberta sobre o atraso do toque no meio da história.",
+  "Ajustei as falas para 16 cenas e 161 palavras, com abertura curta e convite para comentar uma palavra.",
+  "Alinhei imagens e falas sem depender de texto dentro das ilustrações."
+ ]
+}

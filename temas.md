@@ -50,7 +50,7 @@ automação só pega `fila`). Trabalho (rescisão) fica como 1 teste. Reavaliar 
 | 35 | Ciência | Por que a gente soluça? | o diafragma dá um "tranco" e a garganta fecha na hora: o "hic" | Divulgação científica (fisiologia) | feito 10/12 |
 | 32 | Ciência | Por que o pão amanhece duro? | o amido "cristaliza" de novo e expulsa a água | Divulgação científica de química de alimentos | feito 13/12 |
 | 29 | Dinheiro | Ligaram do "seu banco" pedindo código: é golpe? | o banco nunca pede senha nem código por telefone | Banco Central, Febraban | feito 13/12 |
-| 33 | Ciência | Por que você não consegue fazer cócegas em si mesmo? | o cérebro prevê o próprio toque e "desliga" a surpresa | Divulgação científica de neurociência | fila |
+| 33 | Ciência | Por que você não consegue fazer cócegas em si mesmo? | o cérebro prevê o próprio toque e "desliga" a surpresa | Divulgação científica de neurociência | feito 15/12 |
 | 37 | Ciência | Por que o arco-íris é curvo? | cada gota de chuva funciona como um prisma redondo | Material didático de física | fila |
 | 28 | Direitos | Plano de saúde: em quanto tempo tem que te atender? | prazos máximos por tipo de consulta | ANS | fila |
 | 34 | Ciência | Por que o celular esquenta? | bateria e processador perdem parte da energia como calor | Material didático de física | fila |
