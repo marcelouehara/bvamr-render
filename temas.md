@@ -6,7 +6,7 @@ Para tirar: apagar a linha. Para priorizar: subir a linha. O número (#) é o id
 tema novo ganha número novo. Regras: `FLUXO.md`, seções 3 e 4._
 
 Critério: **1 conceito por vídeo**, uma pergunta que a pessoa pesquisaria, com analogia boa e exemplo de
-cabeça. Nunca 3 da mesma área seguidos.
+cabeça. Nunca 2 Direitos seguidos; dentro de Ciência, alternar corpo, cozinha, natureza e bichos.
 
 **Linha do canal (23/11): "coisas do dia a dia que ninguém te explicou".** Nos 7 primeiros vídeos, deu view
 (700 a 1.200) o que é **situação que a pessoa vive** (devolver compra, defeito) ou **curiosidade com resposta
@@ -20,6 +20,14 @@ gelo, cebola: 950 a 1.200); direito do consumidor em compra fez 600 a 1.150 (dev
 dinheiro ficou em 13 a 250 em todos os formatos, até como situação (rotativo 95, 13º 198, Selic 103).
 Nova mistura: **cerca de 2 curiosidades para 1 direito do consumidor**, dinheiro pausado (status `pausado`: a
 automação só pega `fila`). Trabalho (rescisão) fica como 1 teste. Reavaliar em 14/12.
+
+**Revisão de 15/12/2026 (28 vídeos):** curiosidade "Por que...?" segue como carro-chefe: 11 de 13 ficaram entre
+930 e 1.200 views (bocejo, cebola, céu, pimenta, soluço, pão duro, cócegas, mar salgado, micro-ondas, gelo, trovão).
+Ganha o que **a pessoa sente ou faz todo dia** (corpo, cozinha) ou a **pergunta clássica de criança** (céu, mar).
+Melhor retenção: mar salgado 54%, cebola 48%, céu 45%. Direitos caiu (prateleira 383, nome sujo 247, loja física 146),
+mas golpe do falso banco fez 692 em 2 dias. Nova mistura: **4 curiosidades para 1 situação de bolso** (golpe ou direito
+vivido no bar, na loja, no estacionamento), nunca definição. Entraram continuações dos campeões (pôr do sol depois do
+céu azul, hortelã depois da pimenta). Rescisão pausada (trabalho rende igual dinheiro). Reavaliar em 05/01/2027.
 
 | # | Área | Título (pergunta) | Analogia / exemplo | Fonte principal | Status |
 |---|---|---|---|---|---|
@@ -51,20 +59,41 @@ automação só pega `fila`). Trabalho (rescisão) fica como 1 teste. Reavaliar 
 | 32 | Ciência | Por que o pão amanhece duro? | o amido "cristaliza" de novo e expulsa a água | Divulgação científica de química de alimentos | feito 13/12 |
 | 29 | Dinheiro | Ligaram do "seu banco" pedindo código: é golpe? | o banco nunca pede senha nem código por telefone | Banco Central, Febraban | feito 13/12 |
 | 33 | Ciência | Por que você não consegue fazer cócegas em si mesmo? | o cérebro prevê o próprio toque e "desliga" a surpresa | Divulgação científica de neurociência | feito 15/12 |
+| 51 | Ciência | Por que o pôr do sol é laranja? | continuação do céu azul: no fim do dia a luz atravessa muito mais ar e o azul se perde no caminho | Material didático de física | fila |
+| 52 | Ciência | Por que a hortelã parece gelada? | o mentol engana o sensor de frio da boca, igual a pimenta engana o de calor | Divulgação científica de química | fila |
+| 53 | Ciência | Por que o leite derrama quando ferve e a água não? | a nata faz uma 'tampa' na superfície e o vapor empurra tudo para fora | Divulgação científica de química de alimentos | fila |
+| 54 | Ciência | Por que o gato sempre cai de pé? | ele gira a frente e depois a traseira do corpo no ar, como uma bailarina | Divulgação científica (veterinária e física) | fila |
+| 55 | Direitos | Perdeu a comanda: o bar pode cobrar multa? | controlar o consumo é obrigação do bar; multa por comanda perdida é abusiva | CDC, art. 39 e 51; Procon | fila |
+| 56 | Ciência | Por que a barriga ronca? | o intestino espreme ar e líquido o tempo todo; com a barriga vazia o som fica mais alto | Divulgação científica (fisiologia) | fila |
+| 57 | Ciência | Por que o pé formiga quando fica dormente? | o nervo apertado para de mandar sinal e, quando solta, volta 'aos trancos' | Divulgação científica (neurologia) | fila |
+| 58 | Ciência | Por que tomar sorvete rápido dá dor de cabeça? | o frio no céu da boca faz os vasos fecharem e abrirem de repente | Divulgação científica (medicina) | fila |
+| 59 | Ciência | Por que o espelho inverte esquerda e direita, mas não cima e baixo? | ele não inverte lado nenhum: inverte frente e trás | Material didático de física | fila |
+| 60 | Direitos | Os 10% do garçom são obrigatórios? | a taxa de serviço é opcional: você pode pedir para tirar da conta | Lei 13.419/2017; Procon | fila |
+| 61 | Ciência | Por que a sua voz gravada parece estranha? | você ouve a própria voz também por dentro do crânio, que deixa o som mais grave | Divulgação científica (acústica) | fila |
+| 62 | Ciência | Por que a maçã escurece depois de cortada? | uma enzima da fruta reage com o oxigênio do ar, como uma 'ferrugem' | Divulgação científica de química de alimentos | fila |
 | 37 | Ciência | Por que o arco-íris é curvo? | cada gota de chuva funciona como um prisma redondo | Material didático de física | fila |
-| 28 | Direitos | Plano de saúde: em quanto tempo tem que te atender? | prazos máximos por tipo de consulta | ANS | fila |
-| 34 | Ciência | Por que o celular esquenta? | bateria e processador perdem parte da energia como calor | Material didático de física | fila |
+| 63 | Ciência | Por que a gente toma choque ao encostar em alguém? | o corpo junta eletricidade estática no atrito e descarrega no primeiro toque | Material didático de física | fila |
+| 64 | Dinheiro | Mandou Pix para a pessoa errada: dá para pegar de volta? | o banco não estorna sozinho: o caminho é pedir a devolução e, se for golpe, o MED | Banco Central (Pix e MED) | fila |
 | 39 | Ciência | Por que tem gente que espirra quando olha pro sol? | reflexo fótico: o nervo da luz "esbarra" no do nariz | Divulgação científica (medicina) | fila |
-| 50 | Direitos | Garantia estendida vale a pena? | a garantia legal já cobre 90 dias, além da garantia do fabricante | CDC, art. 26 e 50; Procon | fila |
-| 40 | Ciência | Por que o avião não cai? | a asa empurra o ar para baixo e o ar empurra a asa para cima | Material didático de física | fila |
-| 41 | Ciência | Por que a gente sonha? | o cérebro arruma as memórias do dia enquanto você dorme | Divulgação científica (medicina do sono) | fila |
-| 48 | Direitos | A loja pode exigir valor mínimo no cartão? | o Procon considera prática abusiva | CDC, art. 39; Procon | fila |
+| 65 | Ciência | Por que a pipoca estoura? | a água dentro do grão vira vapor e a casca não aguenta a pressão | Divulgação científica de química de alimentos | fila |
+| 66 | Ciência | Por que o cheiro de chuva é tão bom? | a chuva solta no ar óleos e substâncias da terra seca: o petricor | Divulgação científica de química | fila |
+| 67 | Ciência | Por que a gente fica vermelho de vergonha? | a adrenalina abre os vasos do rosto e o sangue sobe | Divulgação científica (fisiologia) | fila |
+| 68 | Direitos | Estacionamento 'não se responsabiliza': vale? | a placa não tira a responsabilidade: se sumiu no estacionamento, ele responde | STJ, Súmula 130; CDC, art. 14 e 25 | fila |
 | 42 | Ciência | Por que o gato ronrona? | a garganta vibra mais de 25 vezes por segundo | Divulgação científica (veterinária) | fila |
-| 43 | Ciência | Por que a Lua muda de forma? | metade dela está sempre iluminada; a gente vê de ângulos diferentes | Material didático de astronomia | fila |
-| 25 | Direitos | O que entra na rescisão quando você é demitido? | saldo, aviso, férias, 13º e a multa de 40% do FGTS | CLT, gov.br | fila |
-| 44 | Ciência | Por que a lata de refrigerante estoura no congelador? | a água "estica" ao congelar e o gás fica sem espaço | Material didático de química | fila |
 | 45 | Ciência | Por que a gente fica arrepiado? | herança dos pelos que eriçavam para esquentar ou assustar | Divulgação científica (biologia) | fila |
 | 46 | Ciência | Por que a gema do ovo cozido fica verde? | o ferro da gema encontra o enxofre da clara quando cozinha demais | Divulgação científica de química | fila |
+| 69 | Ciência | Por que as nuvens não caem? | as gotinhas são tão pequenas que o ar quente que sobe segura elas | Material didático de geografia e física | fila |
+| 70 | Direitos | Couvert que você não pediu: tem que pagar? | só paga se avisaram antes; colocar na mesa sem perguntar não obriga | CDC, art. 39; Procon | fila |
+| 44 | Ciência | Por que a lata de refrigerante estoura no congelador? | a água "estica" ao congelar e o gás fica sem espaço | Material didático de química | fila |
+| 34 | Ciência | Por que o celular esquenta? | bateria e processador perdem parte da energia como calor | Material didático de física | fila |
+| 40 | Ciência | Por que o avião não cai? | a asa empurra o ar para baixo e o ar empurra a asa para cima | Material didático de física | fila |
+| 43 | Ciência | Por que a Lua muda de forma? | metade dela está sempre iluminada; a gente vê de ângulos diferentes | Material didático de astronomia | fila |
+| 71 | Direitos | Comprou pela internet e não chegou: o que fazer? | a loja tem que cumprir o prazo; se não cumprir, você escolhe entre entrega, outro produto ou dinheiro de volta | CDC, art. 35; Procon | fila |
+| 41 | Ciência | Por que a gente sonha? | o cérebro arruma as memórias do dia enquanto você dorme | Divulgação científica (medicina do sono) | fila |
+| 48 | Direitos | A loja pode exigir valor mínimo no cartão? | o Procon considera prática abusiva | CDC, art. 39; Procon | fila |
+| 28 | Direitos | Plano de saúde: em quanto tempo tem que te atender? | prazos máximos por tipo de consulta | ANS | fila |
+| 50 | Direitos | Garantia estendida vale a pena? | a garantia legal já cobre 90 dias, além da garantia do fabricante | CDC, art. 26 e 50; Procon | fila |
+| 25 | Direitos | O que entra na rescisão quando você é demitido? | saldo, aviso, férias, 13º e a multa de 40% do FGTS | CLT, gov.br | pausado (trabalho, 15/12) |
 | 22 | Dinheiro | Por que comprar em dólar no cartão sai mais caro? | além do dólar do dia, entra o IOF e o spread do banco | Receita Federal (IOF), Banco Central | pausado (dinheiro, 30/11) |
 | 10 | Dinheiro | Por que seu score não sobe? | a "nota de bom pagador" e o que realmente faz subir | Banco Central (cadastro positivo) | pausado (dinheiro, 30/11) |
 | 17 | Direitos | Como funcionam as férias de quem é CLT? | 30 dias, mais 1/3 no bolso, e dá para dividir em 3 | CLT, arts. 129 a 145 | pausado (dinheiro, 30/11) |
