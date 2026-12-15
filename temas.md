@@ -91,9 +91,9 @@ céu azul, hortelã depois da pimenta). Rescisão pausada (trabalho rende igual 
 | 71 | Direitos | Comprou pela internet e não chegou: o que fazer? | a loja tem que cumprir o prazo; se não cumprir, você escolhe entre entrega, outro produto ou dinheiro de volta | CDC, art. 35; Procon | fila |
 | 41 | Ciência | Por que a gente sonha? | o cérebro arruma as memórias do dia enquanto você dorme | Divulgação científica (medicina do sono) | fila |
 | 48 | Direitos | A loja pode exigir valor mínimo no cartão? | o Procon considera prática abusiva | CDC, art. 39; Procon | fila |
-| 28 | Direitos | Plano de saúde: em quanto tempo tem que te atender? | prazos máximos por tipo de consulta | ANS | fila |
-| 50 | Direitos | Garantia estendida vale a pena? | a garantia legal já cobre 90 dias, além da garantia do fabricante | CDC, art. 26 e 50; Procon | fila |
 | 25 | Direitos | O que entra na rescisão quando você é demitido? | saldo, aviso, férias, 13º e a multa de 40% do FGTS | CLT, gov.br | pausado (trabalho, 15/12) |
+| 28 | Direitos | Plano de saúde: em quanto tempo tem que te atender? | prazos máximos por tipo de consulta | ANS | pausado (baixo potencial, 15/12) |
+| 50 | Direitos | Garantia estendida vale a pena? | a garantia legal já cobre 90 dias, além da garantia do fabricante | CDC, art. 26 e 50; Procon | pausado (baixo potencial, 15/12) |
 | 22 | Dinheiro | Por que comprar em dólar no cartão sai mais caro? | além do dólar do dia, entra o IOF e o spread do banco | Receita Federal (IOF), Banco Central | pausado (dinheiro, 30/11) |
 | 10 | Dinheiro | Por que seu score não sobe? | a "nota de bom pagador" e o que realmente faz subir | Banco Central (cadastro positivo) | pausado (dinheiro, 30/11) |
 | 17 | Direitos | Como funcionam as férias de quem é CLT? | 30 dias, mais 1/3 no bolso, e dá para dividir em 3 | CLT, arts. 129 a 145 | pausado (dinheiro, 30/11) |
