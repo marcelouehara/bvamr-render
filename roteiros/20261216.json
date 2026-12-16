@@ -1,228 +1,228 @@
 {
- "titulo": "Por que o pôr do sol é laranja?",
- "descricao": "Descubra por que o céu muda de cor no fim do dia usando uma explicação simples de entender. A física por trás do pôr do sol mostrada de um jeito direto.",
+ "titulo": "Por que a hortelã parece gelada?",
+ "descricao": "Descubra por que a hortelã deixa a boca refrescante sem precisar reduzir sua temperatura. Entenda como o mentol ativa os sensores de frio que enviam sinais ao cérebro.",
  "hashtags": [
-  "pordosol",
-  "ciência",
-  "física",
+  "hortela",
+  "mentol",
+  "quimica",
   "curiosidades",
-  "mundo real",
-  "aprendizado"
+  "bemvindoaomundoreal",
+  "ciencia"
  ],
  "fontes": [
   {
-   "nome": "Brasil Escola - Física (UOL)",
-   "url": "https://brasilescola.uol.com.br/fisica/por-que-ceu-azul.htm"
+   "nome": "Brasil Escola - UOL (Menta que refresca)",
+   "url": "https://brasilescola.uol.com.br/quimica/menta-que-refresca.htm"
   }
  ],
  "cenas": [
   {
-   "fala": "Por que o sol fica laranja no fim da tarde?",
-   "ideia": "Mascote observa uma paisagem com o sol grande e alaranjado junto ao horizonte.",
-   "tela": "LARANJA",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, hands shading its eyes, watching a huge orange sun touching a simple flat horizon. Exaggerated curious eyes and open mouth. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "fala": "Por que a hortelã parece gelada mesmo sem sair da geladeira?",
+   "ideia": "Mascote mastiga uma folha de hortelã recém-colhida de um vaso e reage à sensação de frio.",
+   "tela": "HORTELÃ",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot chews a freshly picked mint leaf, one hand near its mouth and the other beside a large mint pot filling a third of the image. Eyes bulge and lips tremble from the cold sensation. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
    "checagem": {
-    "escolha": "B",
-    "nota": 10,
-    "motivo": "A imagem mostra claramente o mascote observando um grande sol alaranjado no horizonte, atendendo a todas as regras."
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote come a folha de hortelã do vaso e reage com a boca trêmula indicando frio."
    },
    "notas": {
-    "a": 4,
-    "b": 10
+    "a": 9
    }
   },
   {
-   "fala": "A luz do sol mistura várias cores, mesmo quando parece branca.",
-   "ideia": "Mascote aponta para um feixe branco, com um trecho aberto em corte ilustrativo revelando várias faixas coloridas misturadas.",
-   "tela": "VÁRIAS CORES",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises one arm to point at a huge white light beam with an illustrative cutaway exposing several mixed colored bands. Exaggerated wide-eyed fascination. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "fala": "Pra entender, imagina pequenos alarmes de frio espalhados por dentro da sua boca.",
+   "ideia": "Mascote abre a boca; uma ampliação da língua revela pequenos sinos, representando os alarmes.",
+   "tela": "ALARMES",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot opens its mouth wide and points inside. An enlarged view of its tongue fills a third of the image, revealing tiny bells. Its eyes widen with exaggerated curiosity. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote segue o padrão exigido e a imagem ilustra claramente os sinos na língua, representando bem a fala."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Eles ajudam seu corpo a perceber quando alguma coisa está fria.",
+   "ideia": "Mascote encosta a língua numa colher fria, e os sinos imaginários começam a balançar.",
+   "tela": "FRIA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large cold spoon to its outstretched tongue. An enlarged tongue view fills a third of the image, with imaginary bells swinging. Its eyes squeeze shut in an exaggerated cold grimace. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote ilustra a fala ao segurar colheres geladas com a língua para fora e sinos balançando ao redor."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Quando um gelo encosta na língua, esses alarmes entram em ação.",
+   "ideia": "Um cubo de gelo toca a língua ampliada do mascote, fazendo os sinos balançarem.",
+   "tela": "GELO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot extends its tongue and holds an ice cube against it. The enlarged tongue fills a third of the image, with tiny bells swinging at contact. Its eyes bulge in cold shock. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem ilustra adequadamente o cubo de gelo tocando a língua do mascote e os pequenos sinos em movimento, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "E aí mandam um aviso para o cérebro: chegou alguma coisa fria.",
+   "ideia": "No perfil do mascote, um pulso luminoso percorre um caminho da língua até o cérebro.",
+   "tela": "CÉREBRO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot turns in profile, tongue extended and hands raised in surprise. Its enlarged head fills a third of the image; a glowing pulse travels along a visible path from tongue to brain. Its eye opens wide. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem mostra o mascote em perfil com o pulso luminoso conectando a língua à região do cérebro, seguindo a ideia e as regras."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Então você sente aquele gelado na língua.",
+   "ideia": "Mascote mantém o gelo sobre a língua e faz uma expressão de surpresa com o frio.",
+   "tela": "GELADO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds an ice cube on its extended tongue, elbows lifted. An enlarged view of the tongue and ice fills a third of the image. Its eyes bulge and eyebrows shoot upward in exaggerated cold surprise. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
    "checagem": {
     "escolha": "A",
     "nota": 10,
-    "motivo": "A imagem retrata com precisão o mascote apontando para o feixe branco em corte ilustrativo, revelando as cores internas."
+    "motivo": "A imagem mostra claramente o mascote com o cubo de gelo sobre a língua e uma expressão de surpresa, atendendo a todas as regras."
    },
    "notas": {
     "a": 10
    }
   },
   {
-   "fala": "Antes de chegar aos nossos olhos, essa luz precisa atravessar o ar.",
-   "ideia": "Um feixe sai do sol e atravessa a atmosfera translúcida da Terra até alcançar o mascote na superfície.",
-   "tela": "AR",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot crouches on Earth's surface, hands on knees, watching a beam travel from the sun through Earth's huge translucent atmosphere to its eyes. Exaggerated amazed expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
-   "checagem": {
-    "escolha": "A",
-    "nota": 9,
-    "motivo": "A imagem mostra claramente o feixe de luz vindo do sol e atingindo os olhos do mascote na superfície."
-   },
-   "notas": {
-    "a": 9
-   }
-  },
-  {
-   "fala": "E o ar tem partículas minúsculas, pequenas demais para enxergarmos sem ajuda.",
-   "ideia": "Mascote observa o ar aparentemente vazio; um recorte de ampliação ilustrativa revela pequenas partículas muito separadas.",
-   "tela": "PARTÍCULAS MINÚSCULAS",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward apparently empty air, one hand above its eyes. A huge illustrative magnified inset reveals tiny, widely separated particles. Exaggerated puzzled squint. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
-   "checagem": {
-    "escolha": "A",
-    "nota": 9,
-    "motivo": "O mascote aponta para a bolha de ampliação que ilustra as partículas minúsculas no ar, representando muito bem a ideia e a fala."
-   },
-   "notas": {
-    "a": 9
-   }
-  },
-  {
-   "fala": "Quando a luz encontra essas partículas, uma parte se espalha para outras direções.",
-   "ideia": "Em visão ampliada ilustrativa, um feixe encontra uma partícula e parte da luz sai para os lados.",
-   "tela": "SE ESPALHA",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward and points at a huge illustrative close-up: a light beam hits one particle, with some light scattering sideways. Exaggerated startled eyes and open mouth. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "fala": "Só que esses mesmos alarmes também podem ser ativados de outro jeito.",
+   "ideia": "Na língua ampliada, os mesmos sinos voltam a balançar, agora sem nenhum gelo.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot sticks out its tongue and raises both open hands in puzzlement. An enlarged tongue view fills a third of the image; the same tiny bells swing with no ice present. Its eyebrows arch dramatically. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
    "checagem": {
     "escolha": "A",
     "nota": 10,
-    "motivo": "A imagem mostra claramente o feixe de luz atingindo uma partícula e se espalhando em várias direções, respeitando todas as regras."
+    "motivo": "A imagem cumpre todas as regras do mascote, exibe a língua ampliada e os sinos balançando sem gelo, retratando perfeitamente a ideia solicitada."
    },
    "notas": {
     "a": 10
    }
   },
   {
-   "fala": "Só que as cores não se espalham todas do mesmo jeito.",
-   "ideia": "Mascote acompanha faixas de luz coloridas atravessando o mesmo espaço, com quantidades diferentes desviando para os lados.",
-   "tela": "CORES",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot turns its head and traces with one hand huge colored light bands crossing the same space, with different amounts scattering sideways. Exaggerated concentrated squint. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "fala": "A surpresa é que a hortelã consegue acioná-los sem precisar esfriar sua boca.",
+   "ideia": "Uma folha de hortelã encosta na língua ampliada, e os sinos começam a balançar.",
+   "tela": "HORTELÃ",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot presses a mint leaf against its extended tongue. An enlarged tongue view fills a third of the image, showing tiny bells beginning to swing at contact. Its eyes widen in exaggerated amazement. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
    "checagem": {
-    "escolha": "B",
+    "escolha": "A",
     "nota": 9,
-    "motivo": "O mascote é representado corretamente e interage com as faixas coloridas, mostrando a variação no desvio das cores conforme a ideia."
+    "motivo": "A imagem mostra o mascote colocando a folha de hortelã na boca e a língua ampliada com os sinos balançando."
    },
    "notas": {
-    "a": 3,
-    "b": 9
+    "a": 9
    }
   },
   {
-   "fala": "O azul se espalha mais facilmente do que o laranja e o vermelho.",
-   "ideia": "Em um feixe colorido, muitos raios azuis saem para os lados enquanto mais raios laranjas e vermelhos seguem adiante.",
-   "tela": "AZUL",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans in and points at a huge colored beam: many blue rays scatter sideways while more orange and red rays continue straight. Exaggerated astonished eyes and dropped jaw. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "fala": "Quem faz isso é uma substância presente na planta, chamada mentol.",
+   "ideia": "Mascote examina uma folha de hortelã com uma lupa, revelando uma pequena gota de óleo.",
+   "tela": "MENTOL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, holding a mint leaf in one hand and a large magnifying glass in the other. The lens fills a third of the image, revealing a small oil droplet on the leaf. Its eyes widen with discovery. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
    "checagem": {
     "escolha": "A",
     "nota": 10,
-    "motivo": "A imagem mostra claramente os raios azuis se espalhando para os lados enquanto o feixe laranja e vermelho segue adiante, respeitando todas as regras."
+    "motivo": "A imagem segue perfeitamente todas as regras do mascote, mostrando ele examinando a folha com uma lupa e destacando a gota de óleo."
    },
    "notas": {
     "a": 10
    }
   },
   {
-   "fala": "E aí vem a surpresa: esse azul espalhado é justamente o céu azul que você vê.",
-   "ideia": "Mascote olha para o céu enquanto raios azuis espalhados pelo ar chegam aos seus olhos de diferentes direções.",
-   "tela": "CÉU AZUL",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tilts its head skyward, arms lifted, as large blue rays scattered through the air reach its eyes from different directions. Exaggerated delighted surprise. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "fala": "Ele aciona os alarmes do frio, mesmo sem gelo por perto.",
+   "ideia": "A gota encosta em um dos sinos da língua ampliada e o coloca em movimento.",
+   "tela": "FRIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot extends its tongue and points toward it. An enlarged tongue view fills a third of the image; a small oil droplet touches one tiny bell, setting it swinging. Its eyebrows rise in exaggerated realization. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a gota tocando o sino na ponta da língua ampliada do mascote, colocando-o em movimento e respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Por isso, sentir frescor não significa que a temperatura realmente caiu.",
+   "ideia": "Mascote mastiga hortelã enquanto um termômetro sem marcações mantém a coluna de líquido na mesma altura.",
+   "tela": "FRESCOR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot chews mint with one hand at its mouth, pointing at a large unmarked thermometer filling a third of the image. Its liquid column remains at a fixed height. The mascot looks dramatically puzzled. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
    "checagem": {
     "escolha": "A",
     "nota": 9,
-    "motivo": "O mascote está correto e a imagem retrata claramente os raios azuis vindo de várias direções até seus olhos."
+    "motivo": "A imagem mostra o mascote mastigando hortelã e o termômetro sem marcações com a coluna de líquido claramente visível."
    },
    "notas": {
     "a": 9
    }
   },
   {
-   "fala": "Já no fim da tarde, o sol aparece bem perto do horizonte.",
-   "ideia": "Mascote acompanha o sol descendo até ficar próximo da linha distante do mar.",
-   "tela": "HORIZONTE",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward a huge sun descending close to a distant, flat sea horizon, following it with an outstretched hand. Exaggerated attentive eyes and rounded mouth. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "fala": "É diferente de colocar gelo na boca: nesse caso, existe resfriamento de verdade.",
+   "ideia": "Mascote coloca gelo na boca; ao lado, a coluna de um termômetro sem marcações desce.",
+   "tela": "RESFRIAMENTO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot puts ice into its open mouth with one hand. Beside it, a large unmarked thermometer fills a third of the image, its liquid column visibly falling. Its eyes squeeze shut in an exaggerated cold grimace. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
    "checagem": {
     "escolha": "A",
-    "nota": 7,
-    "motivo": "A imagem ilustra o mascote junto ao sol na linha do horizonte, embora a cena seja abstrata."
+    "nota": 10,
+    "motivo": "A imagem atende perfeitamente a todos os requisitos: o mascote coloca gelo na boca e a coluna do termômetro sem marcações indica queda."
    },
    "notas": {
-    "a": 7
+    "a": 10
    }
   },
   {
-   "fala": "Nessa posição, a luz percorre um caminho maior dentro do ar.",
-   "ideia": "Terra em corte lateral com atmosfera translúcida; um feixe vindo do sol baixo percorre um longo trecho até o mascote.",
-   "tela": "CAMINHO MAIOR",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot crouches on a huge side-cutaway Earth, pointing along a long beam from a low sun through the translucent atmosphere to itself. Exaggerated wide-eyed realization. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "fala": "O nome chique desses alarmes é receptores de frio.",
+   "ideia": "Na ampliação da língua, os sinos se transformam em pequenas terminações nervosas ligadas a um nervo.",
+   "tela": "RECEPTORES DE FRIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot extends its tongue and points inside its mouth. An enlarged tongue view fills a third of the image; tiny bells morph into small nerve endings connected to a nerve. Its eyes widen in revelation. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
    "checagem": {
-    "escolha": "A",
-    "nota": 7,
-    "motivo": "A imagem ilustra adequadamente o feixe solar percorrendo a atmosfera até o mascote, cumprindo as regras visuais requeridas."
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem não mostra a ampliação da língua nem a transformação clara dos sinos em terminações nervosas."
    },
    "notas": {
-    "a": 7
+    "a": 2,
+    "b": 3,
+    "c": 3
    }
   },
   {
-   "fala": "Então, mais azul sai do caminho direto entre o sol e seus olhos.",
-   "ideia": "Ao longo do feixe entre o sol baixo e o mascote, raios azuis se espalham para fora do trajeto.",
-   "tela": "AZUL",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, one hand tracing a huge beam between a low sun and its eyes, as blue rays scatter out of the direct path along its length. Exaggerated focused stare. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "fala": "Comenta HORTELÃ para lembrar dessa sensação de frescor.",
+   "ideia": "Mascote segura uma folha de hortelã e aponta para baixo com a mão livre.",
+   "tela": "COMENTA HORTELÃ",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large mint leaf filling a third of the image and points downward with its free hand, keeping both hands above the bottom third. It beams with an exaggerated enthusiastic grin. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
    "checagem": {
     "escolha": "A",
-    "nota": 7,
-    "motivo": "A imagem ilustra os raios azuis se espalhando para fora do feixe principal entre o sol e o mascote, respeitando as regras estabelecidas."
+    "nota": 10,
+    "motivo": "O mascote segura uma folha verde e aponta para baixo com a mão livre, ilustrando perfeitamente a fala e a ideia."
    },
    "notas": {
-    "a": 7
-   }
-  },
-  {
-   "fala": "Assim, o laranja e o vermelho ganham destaque na luz que chega.",
-   "ideia": "Um feixe predominantemente laranja e vermelho chega ao mascote, diante do sol alaranjado no horizonte.",
-   "tela": "LARANJA E VERMELHO",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lifts both hands toward a huge predominantly orange and red beam reaching its eyes from an orange sun on a flat horizon. Exaggerated awestruck eyes and open mouth. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
-   "checagem": {
-    "escolha": "A",
-    "nota": 7,
-    "motivo": "Ilustra perfeitamente o feixe vermelho e laranja atingindo o mascote com o sol no horizonte, seguindo todas as regras."
-   },
-   "notas": {
-    "a": 7
-   }
-  },
-  {
-   "fala": "O nome chique disso é espalhamento de Rayleigh.",
-   "ideia": "Mascote aponta para uma ampliação ilustrativa em que a luz encontra partículas do ar e o azul se espalha.",
-   "tela": "ESPALHAMENTO DE RAYLEIGH",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stretches one arm to point at a huge illustrative magnified view of light hitting air particles, with blue rays scattering sideways. Exaggerated triumphant grin. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
-   "checagem": {
-    "escolha": "A",
-    "nota": 9,
-    "motivo": "O mascote está correto e aponta para a ilustração do espalhamento de luz azul ao colidir com partículas, sem texto."
-   },
-   "notas": {
-    "a": 9
-   }
-  },
-  {
-   "fala": "Comenta LARANJA para marcar essa descoberta.",
-   "ideia": "Mascote aponta para baixo enquanto segura uma grande esfera alaranjada semelhante ao sol.",
-   "tela": "COMENTA LARANJA",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points downward with one hand while holding a huge orange sphere resembling the sun with the other arm. Exaggerated excited grin and raised eyebrows. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
-   "checagem": {
-    "escolha": "A",
-    "nota": 7,
-    "motivo": "O mascote segue o padrão, segura a esfera alaranjada e aponta para baixo, relacionando a imagem à fala."
-   },
-   "notas": {
-    "a": 7
+    "a": 10
    }
   },
   {
    "fala": "Seja bem-vindo ao mundo real.",
    "ideia": "Mascote sorri e abre os braços em um gesto de boas-vindas.",
    "tela": "",
-   "prompt": "Vertical 9:16 composition, exactly one character. The mascot spreads both arms wide in a welcoming gesture, palms open, leaning warmly forward. Exaggerated joyful smile and delighted eyes. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot opens both arms wide in a welcoming gesture, its upper body and outstretched hands filling the upper two thirds. It smiles with exaggerated warmth and enthusiasm. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
    "checagem": {
     "escolha": "A",
     "nota": 10,
-    "motivo": "A imagem cumpre todas as regras, mostrando o mascote sorrindo e com os braços abertos em gesto de boas-vindas."
+    "motivo": "O mascote atende a todas as regras visuais, sorri e abre os braços em um perfeito gesto de boas-vindas."
    },
    "notas": {
     "a": 10
@@ -230,10 +230,10 @@
   }
  ],
  "ajustes": [
-  "Retirei quantidades inventadas e a comparação incorreta com uma peneira.",
-  "Expliquei o espalhamento sem afirmar que todo o azul desaparece.",
-  "Liguei o céu azul ao pôr do sol, com a surpresa no meio.",
-  "Ajustei para 15 cenas e 165 palavras nas falas.",
-  "Troquei imagens abstratas por ações e representações visuais sem texto."
+  "Corrigi a afirmação absoluta sobre temperatura: o mentol pode provocar frescor sem resfriar a boca.",
+  "Organizei a explicação como uma conversa, com a surpresa no meio e o termo técnico no fim.",
+  "Mantive 15 cenas e ajustei as falas para o limite de palavras.",
+  "Troquei imagens dependentes de símbolos por ações e objetos sem texto.",
+  "Preservei título, hashtags e fonte; corrigi a descrição e mantive o convite para comentar uma única palavra."
  ]
 }
