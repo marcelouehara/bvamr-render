@@ -1,0 +1,150 @@
+name: longo
+
+# Video longo do Bem-vindo ao Mundo Real (16:9, ~8 min, sem o boneco), disparado pelo n8n seg/qua/sex. Detalhes no longo.py.
+# O motor de cenas vem do repo publico do Dux Mundi (duxmundi-render), com MARCA=bvamr.
+on:
+  repository_dispatch:
+    types: [longo]
+
+permissions:
+  contents: write
+
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    concurrency:
+      group: longo
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: marcelouehara/duxmundi-render
+          path: motor
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Dependencias
+        timeout-minutes: 15
+        run: |
+          if ! command -v ffmpeg; then
+            for i in 1 2 3; do
+              curl -sfL --retry 3 --max-time 240 -o /tmp/ff.tar.xz \
+                https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz && break
+              echo "download do ffmpeg falhou (tentativa $i)"; sleep 10
+            done
+            if [ -s /tmp/ff.tar.xz ]; then
+              mkdir -p /tmp/ff && tar -xf /tmp/ff.tar.xz -C /tmp/ff --strip-components=1
+              echo "/tmp/ff/bin" >> "$GITHUB_PATH"; export PATH="/tmp/ff/bin:$PATH"
+            else
+              timeout 120 sudo apt-get update -qq || true
+              timeout 300 sudo apt-get install -y -qq ffmpeg > /dev/null
+            fi
+          fi
+          ffmpeg -version | head -1
+          for i in 1 2 3; do timeout 600 npx -y hyperframes@0.10.41 --version && break; sleep 15; done
+
+      - name: Montar e subir no YouTube
+        env:
+          JOB: ${{ toJson(github.event.client_payload.job) }}
+          MARCA: bvamr
+          FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
+          FISH_VOICE: ${{ secrets.FISH_VOICE }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          HYPERFRAMES_NO_TELEMETRY: "1"
+          DO_NOT_TRACK: "1"
+          HYPERFRAMES_NO_UPDATE_CHECK: "1"
+        run: python3 longo.py
+
+      - name: Guardar resultado
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultado
+          path: |
+            out/longo.json
+            out/thumb.jpg
+          if-no-files-found: ignore
+
+      - name: Guardar video de teste
+        if: github.event.client_payload.job.teste == true
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out/longo.mp4
+          retention-days: 7
+
+  avisar:
+    needs: montar
+    if: always()
+    runs-on: ubuntu-latest
+    concurrency:
+      group: short-diario
+      cancel-in-progress: false
+    steps:
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: resultado
+          path: res
+
+      - name: Historico, capa e Slack
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JOB: ${{ toJson(github.event.client_payload.job) }}
+          SLACK_TOKEN: ${{ secrets.SLACK_DATADUX_BOT_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import csv, datetime, json, os, shutil, subprocess, urllib.request
+          job = json.loads(os.environ["JOB"])
+          ok = os.path.exists("res/longo.json")
+          r = json.load(open("res/longo.json")) if ok else {}
+          pub = "https://marcelouehara.github.io/bvamr-render/"
+          subido = bool(r.get("video_id"))
+          previa = bool(r.get("previa"))
+          if subido or (ok and r.get("teste")):
+              os.makedirs("/tmp/pub", exist_ok=True)
+              sh = lambda c: subprocess.run(c, shell=True, check=True)
+              if subprocess.run("git init -q /tmp/pub && cd /tmp/pub && git fetch -q https://github.com/${GITHUB_REPOSITORY}.git videos", shell=True).returncode == 0:
+                  sh("cd /tmp/pub && git archive FETCH_HEAD | tar -x -C /tmp/pub && rm -rf .git")
+              else:
+                  sh("rm -rf /tmp/pub/.git")
+              if os.path.exists("res/thumb.jpg"):
+                  shutil.copy("res/thumb.jpg", f"/tmp/pub/longo-{job['id']}.jpg")
+              # previa nao entra no historico (nao foi publicada de verdade)
+              if subido and not previa:
+                  path = "/tmp/pub/longo_historico.csv"
+                  novo = not os.path.exists(path)
+                  with open(path, "a", newline="") as f:
+                      w = csv.writer(f)
+                      if novo:
+                          w.writerow(["data", "id", "pagina", "titulo", "fonte", "duracao", "video", "publicar_em"])
+                      w.writerow([datetime.date.today().isoformat(), job["id"], "; ".join(job.get("fontes") or []) or job.get("pergunta", ""),
+                                  job["title"], (job.get("fontes_url") or [""])[0], r.get("duracao"), r.get("url"), r.get("publicar_em") or ""])
+              sh(" && ".join(["cd /tmp/pub", "git init -q -b videos", "git config user.name bvamr-render",
+                              "git config user.email actions@github.com", "git add -A",
+                              "git commit -q -m \"longo $(date -u +%FT%TZ)\"",
+                              "git push -q -f https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git videos"]))
+          dd = lambda s: f"{(s or 0) // 60}:{(s or 0) % 60:02d}"
+          if subido and previa:
+              txt = (f":books: *Bem-vindo ao Mundo Real* PREVIA do video longo (nao listado, so com o link): {r['title']} ({dd(r.get('duracao'))} min)\n"
+                     f"Video: {r['url']}\nCapa: {pub}longo-{job['id']}.jpg | cenas: {r.get('tipos')}")
+          elif subido:
+              txt = (f":books: *Bem-vindo ao Mundo Real* video longo agendado ({r.get('publicar_em') or 'agora'} UTC): {r['title']} ({dd(r.get('duracao'))} min)\n"
+                     f"Video: {r['url']}\nCapa: {pub}longo-{job['id']}.jpg | capa: {r.get('capa')}")
+          elif ok and r.get("teste"):
+              txt = f":test_tube: *Bem-vindo ao Mundo Real* longo de TESTE pronto: {r['title']} ({dd(r.get('duracao'))} min). mp4 nos artefatos: {os.environ['RUN_URL']}"
+          else:
+              txt = f":rotating_light: *Bem-vindo ao Mundo Real* longo FALHOU: {job.get('title')}\nLog: {os.environ['RUN_URL']}"
+          req = urllib.request.Request("https://slack.com/api/chat.postMessage",
+              json.dumps({"channel": "C0CEWMUD90S", "text": txt}).encode(),
+              {"Authorization": "Bearer " + os.environ["SLACK_TOKEN"], "Content-Type": "application/json; charset=utf-8"})
+          print("slack:", json.load(urllib.request.urlopen(req, timeout=30)).get("ok"))
+          PY
