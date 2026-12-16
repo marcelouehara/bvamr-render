@@ -53,6 +53,8 @@ jobs:
           JOB: ${{ toJson(github.event.client_payload.job) }}
           MARCA: bvamr
           FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
+          KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
+          WAVESPEED_API_KEY: ${{ secrets.WAVESPEED_API_KEY }}
           FISH_VOICE: ${{ secrets.FISH_VOICE }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

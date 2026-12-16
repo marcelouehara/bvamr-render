@@ -19,6 +19,7 @@ os.environ.setdefault("MARCA", "bvamr")
 sys.path.insert(0, os.path.abspath("motor"))
 import comum as cm  # noqa: E402
 import geo_hf as g  # noqa: E402
+import capa_ia  # noqa: E402
 
 MAX_CENAS = 56
 VOZ = os.environ["FISH_VOICE"]  # voz clonada do Marcelo ("Marcelo Educativo")
@@ -53,7 +54,9 @@ res["capitulos"] = marcas
 # capa: folha de caderno, texto grande e o icone do tema
 CAPA = os.path.abspath("work/capa")
 os.makedirs(CAPA, exist_ok=True)
-open(f"{CAPA}/index.html", "w").write(g.capa_html(job.get("thumb_text") or job["title"], [], icone=job.get("thumb_icone")))
+# capa com o boneco desenhado para o tema (kie); se a IA falhar, a capa antiga de caderno
+if not capa_ia.gerar("bvamr", job, CAPA):
+    open(f"{CAPA}/index.html", "w").write(g.capa_html(job.get("thumb_text") or job["title"], [], icone=job.get("thumb_icone")))
 shutil.copy(f"{PROJ}/hyperframes.json", f"{CAPA}/hyperframes.json")
 cm.run(*cm.HF, "snapshot", CAPA, "--at", "0.5", "--no-end", "-o", os.path.abspath("work/capa_snap"), quiet=False)
 png = next(os.path.join(dp, f) for dp, _, fs in os.walk("work/capa_snap") for f in fs if f.endswith(".png"))
