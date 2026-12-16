@@ -64,7 +64,8 @@ cm.run("ffmpeg", "-y", "-i", png, "-vf", "scale=1280:720", "-q:v", "2", "out/thu
 
 tags = [h.replace("#", "").strip() for h in job.get("hashtags") or [] if h.strip()]
 fontes = " | ".join(f"{t} {u}" for t, u in zip(job.get("fontes") or [], job.get("fontes_url") or []))
-descricao = (job["youtube_description"] + "\n\n" + "\n".join(marcas) + "\n\n" + AVISO_DESC
+CTA_EBOOK = "🎬 Quer criar vídeos com IA no automático? Guia completo + robô grátis: https://datadux.com.br/ebook/guia-ia-videos-automaticos"
+descricao = (CTA_EBOOK + "\n\n" + job["youtube_description"] + "\n\n" + "\n".join(marcas) + "\n\n" + AVISO_DESC
              + ("\n\nFontes: Wikipedia (" + fontes + ")" if fontes else "") + "\n\n" + " ".join("#" + x.replace(" ", "") for x in tags[:5]))
 res["descricao"] = descricao
 
