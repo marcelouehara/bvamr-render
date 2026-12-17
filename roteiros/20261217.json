@@ -1,0 +1,259 @@
+{
+ "titulo": "Por que o leite transborda mais facilmente que a água?",
+ "descricao": "Entenda por que as bolhas duram mais no leite e formam uma espuma que pode transbordar da panela. Uma explicação simples de química dos alimentos para o seu dia a dia.",
+ "hashtags": [
+  "leite",
+  "ciencia",
+  "quimica",
+  "curiosidades",
+  "cozinha",
+  "mundo real"
+ ],
+ "fontes": [
+  {
+   "nome": "Brasil Escola - UOL (Leite derramado)",
+   "url": "https://educador.brasilescola.uol.com.br/estrategias-ensino/leite-derramado.htm"
+  },
+  {
+   "nome": "MilkPoint (Por que o leite transborda ao ser fervido?)",
+   "url": "https://www.milkpoint.com.br/artigos/espaco-aberto/por-que-o-leite-transborda-ao-ser-fervido-232938/"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que o leite transborda tão fácil quando esquenta?",
+   "ideia": "Mascote recuando diante de uma panela com espuma branca escorrendo pela borda.",
+   "tela": "LEITE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot recoils with both hands raised before a huge pot filling at least one third of the image, white foam spilling over its rim. Exaggerated alarm. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote recuando assustado diante da panela com espuma branca transbordando."
+   },
+   "notas": {
+    "a": 3,
+    "b": 10
+   }
+  },
+  {
+   "fala": "Na água pura, as bolhas de vapor sobem e estouram na superfície.",
+   "ideia": "Mascote observa uma panela em corte lateral, com bolhas subindo pela água e se rompendo no alto.",
+   "tela": "VAPOR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, hands on knees, watching a huge side-cutaway pot filling at least one third of the image, bubbles rising through water and bursting at the surface. Exaggerated curiosity. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 10,
+    "motivo": "A imagem mostra perfeitamente o mascote observando a panela em corte com a água e as bolhas subindo."
+   },
+   "notas": {
+    "a": 6,
+    "b": 2,
+    "c": 10
+   }
+  },
+  {
+   "fala": "Assim, o vapor escapa sem formar uma espuma duradoura.",
+   "ideia": "Mascote acompanha o vapor saindo de uma panela com a superfície da água praticamente livre de espuma.",
+   "tela": "VAPOR ESCAPA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tilts its head upward and raises one hand, following steam escaping a huge pot filling at least one third of the image, its water surface almost foam-free. Exaggerated fascination. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote está correto, aponta para o vapor saindo da panela e a superfície da água está limpa e sem espuma."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que o leite tem outros ingredientes misturados na água.",
+   "ideia": "Mascote examina uma gota ampliada de leite contendo pequenas esferas de gordura e fios dobrados dispersos.",
+   "tela": "MISTURADOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bends forward with hands near its face, examining a giant milk drop filling at least one third of the image, containing scattered small fat spheres and folded strands. Exaggerated curiosity. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote examinando a gota de leite ampliada com as esferas de gordura e fios, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Alguns parecem fios dobradinhos, pequenos demais para enxergar sem ajuda.",
+   "ideia": "Mascote olha por um microscópio; uma ampliação circular mostra um pequeno fio todo dobrado.",
+   "tela": "FIOS DOBRADINHOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bends over a microscope, hands holding it, peering through its eyepiece. A circular magnified view filling at least one third of the image shows a small tightly folded strand. Exaggerated concentration. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote olhando pelo microscópio e a ampliação circular exibe um pequeno fio dobrado, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Com calor, esses fios se desenrolam e se juntam.",
+   "ideia": "Mascote observa uma panela aquecida em corte ampliado, onde fios se abrem e se encostam.",
+   "tela": "CALOR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans in with hands raised, watching a huge heated pot in magnified cutaway filling at least one third of the image, strands unfolding and touching each other inside. Exaggerated amazement. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote correto observa a panela aquecida contendo os fios, ilustrando bem a ideia e a fala de forma clara."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Eles ajudam a formar aquela pele na superfície, junto com a gordura.",
+   "ideia": "Mascote aponta para a superfície ampliada do leite, onde fios e gotinhas de gordura formam uma camada fina.",
+   "tela": "PELE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward and points at a magnified milk surface filling at least one third of the image, where strands and tiny fat droplets form a thin layer. Exaggerated fascination. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote aparece corretamente e aponta para a superfície ampliada com fios e gotinhas amarelas de gordura, ilustrando perfeitamente a ideia."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que eles também envolvem as bolhas, impedindo que estourem rapidamente.",
+   "ideia": "Mascote observa uma bolha ampliada cercada por fios, permanecendo inteira enquanto outra bolha sem fios se rompe.",
+   "tela": "BOLHAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans in, hands spread, watching a giant intact bubble wrapped in strands, filling at least one third of the image, beside a bursting bubble without strands. Exaggerated surprise. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a bolha envolvida em fios intacta e a outra sem fios se rompendo, com o mascote observando."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Assim, as bolhas duram mais e vão formando uma espuma.",
+   "ideia": "Mascote acompanha várias bolhas revestidas se agrupando numa camada de espuma sobre o leite.",
+   "tela": "ESPUMA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, one hand following several strand-coated bubbles clustering into foam above milk. The magnified milk and bubbles fill at least one third of the image. Exaggerated fascination. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote segue todas as regras e a imagem ilustra claramente as bolhas revestidas se agrupando em uma camada de espuma sobre a tigela de leite."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Enquanto isso, mais vapor aparece e faz essa espuma crescer.",
+   "ideia": "Mascote observa uma panela em corte lateral, com novas bolhas chegando por baixo e aumentando a espuma.",
+   "tela": "ESPUMA CRESCER",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward a huge side-cutaway pot, hands raised, watching new bubbles rise from below and enlarge the foam. The pot fills at least one third of the image. Exaggerated apprehension. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem mostra claramente a panela em corte lateral com a água, bolhas, a espuma crescendo no topo e o mascote observando."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Então ela sobe, levanta a pele e pode escapar pela borda.",
+   "ideia": "Mascote recua enquanto a espuma ergue a camada fina do leite e escorre pela borda da panela.",
+   "tela": "SOBE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot recoils with outstretched hands as foam lifts a thin milk skin and spills over the rim of a huge pot filling at least one third of the image. Exaggerated panic. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "O mascote recua ao lado da panela enquanto a espuma do leite sobe pela borda, ilustrando bem a ideia."
+   },
+   "notas": {
+    "a": 3,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Não existe tampa vedada: o vapor fica preso nas bolhas.",
+   "ideia": "Mascote examina uma bolha ampliada na espuma de uma panela aberta, mostrando o vapor contido dentro dela.",
+   "tela": "NAS BOLHAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bends close, pointing at a magnified bubble in an open pot's foam. The bubble fills at least one third of the image, with wisps of trapped steam visible inside. Exaggerated scrutiny. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem mostra o mascote examinando a bolha ampliada na panela com vapor preso dentro dela, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Mesmo sem a gordura, o leite ainda pode formar espuma e derramar.",
+   "ideia": "Mascote retira com uma colher as gotinhas amarelas de gordura de uma panela em corte ampliado; a espuma continua subindo.",
+   "tela": "SEM GORDURA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans over a huge magnified cutaway pot, lifting yellow fat droplets out with a spoon while foam keeps rising. The pot fills at least one third of the image. Exaggerated bewilderment. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote está com os atributos corretos e segura uma colher sobre a panela com espuma e gotinhas amarelas de gordura."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Esses fios são proteínas. Sua transformação pelo calor tem nome chique: desnaturação.",
+   "ideia": "Mascote observa uma proteína ampliada passando da forma dobrada para a forma aberta acima de uma panela aquecida.",
+   "tela": "DESNATURAÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans in, hands spread, watching a magnified protein strand unfolding above a heated pot. The strand and pot fill at least one third of the image. Exaggerated amazement. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem cumpre todas as regras do mascote, mostra a panela aquecida com fogo e o fio de proteína ampliado acima dela de forma clara."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Se já viu essa espuma fugir da panela, comenta LEITE.",
+   "ideia": "Mascote aponta para uma panela com espuma branca transbordando e faz um gesto de conversa com a outra mão.",
+   "tela": "COMENTA LEITE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points at a huge pot spilling white foam, gesturing conversationally with the other hand. The pot fills at least one third of the image. Exaggerated knowing grin and open mouth. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote possui os traços corretos, aponta para a panela com espuma branca transbordando e não há texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote acena para o público ao lado da panela, agora fora do fogo.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot waves toward the viewer beside a huge pot, now off the heat with no flame beneath it, filling at least one third of the image. Exaggerated welcoming smile. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote acena ao lado da panela fora do fogo e não há textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Retirei quantidades incorretas e a temperatura sem contexto.",
+  "Corrigi a explicação: as proteínas ajudam a estabilizar a espuma, sem criar uma vedação completa.",
+  "Troquei a abertura absoluta por uma comparação mais precisa com a água.",
+  "Mantive 16 cenas e falas dentro dos limites pedidos.",
+  "Levei os nomes técnicos para o fim e alinhei as imagens às falas."
+ ]
+}
