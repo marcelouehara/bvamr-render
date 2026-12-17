@@ -1,10 +1,11 @@
 name: short-diario
 
-# Todo dia às 5h de Brasília (8:00 UTC) gera o Short e agenda no Buffer para 11h.
-# O cron do GitHub pode atrasar (já atrasou mais de 5h); com 6h de folga, o vídeo fica pronto antes do horário.
+# Todo dia às 5h de Brasília gera o Short e agenda no Buffer para 11h.
+# Quem dispara é o n8n ("Bem-vindo ao Mundo Real | aviso do Short diario", nó "Todo dia 5h") via repository_dispatch,
+# porque o cron do GitHub atrasava demais (6h45 em 17/12/2026).
 on:
-  schedule:
-    - cron: "0 8 * * *"
+  repository_dispatch:
+    types: [short-diario]
   workflow_dispatch:
     inputs:
       publicar:
@@ -85,11 +86,11 @@ jobs:
           echo "Pages nao publicou o video em 10 min"; exit 1
 
       - name: Agendar no Buffer (YouTube e TikTok, 11h)
-        if: github.event_name == 'schedule' || inputs.publicar == 'true'
+        if: github.event_name == 'repository_dispatch' || inputs.publicar == 'true'
         run: python3 publicar.py out "${{ steps.pub.outputs.url }}" | tee out/buffer.json
 
       - name: Guardar roteiro, fila e historico
-        if: github.event_name == 'schedule' || inputs.publicar == 'true'
+        if: github.event_name == 'repository_dispatch' || inputs.publicar == 'true'
         run: |
           mkdir -p roteiros
           cp out/roteiro.json "roteiros/$(TZ=America/Sao_Paulo date +%Y%m%d).json"
@@ -115,7 +116,7 @@ jobs:
           STATUS: ${{ job.status }}
           VIDEO: ${{ steps.pub.outputs.url }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          PUBLICAR: ${{ github.event_name == 'schedule' || inputs.publicar == 'true' }}
+          PUBLICAR: ${{ github.event_name == 'repository_dispatch' || inputs.publicar == 'true' }}
         run: |
           python3 - <<'PY'
           import json, os, urllib.request
