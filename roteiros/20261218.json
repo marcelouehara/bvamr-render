@@ -1,0 +1,289 @@
+{
+ "titulo": "Por que o gato costuma cair de pé?",
+ "descricao": "Entenda como os gatos usam o equilíbrio e os movimentos do corpo para se virar durante uma queda. Descubra por que essa habilidade não torna nenhuma queda segura.",
+ "hashtags": [
+  "gatos curiosidades fisica animais ciencia pet felinos"
+ ],
+ "fontes": [
+  {
+   "nome": "CNN Brasil - Divulgação Científica",
+   "url": "https://www.cnnbrasil.com.br/tecnologia/por-que-os-gatos-sempre-caem-de-pe-descubra-o-motivo-cientifico-que-explica-essa-incrivel-habilidade-dos-felinos/"
+  },
+  {
+   "nome": "Petz / Ciência Veterinária",
+   "url": "https://www.petz.com.br/blog/curiosidades/por-que-os-gatos-caem-em-pe/"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Gato nem sempre cai de pé. Como ele consegue virar?",
+   "ideia": "Mascote gato suspenso de barriga para cima, começando a virar o corpo para colocar as patas para baixo.",
+   "tela": "NEM SEMPRE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot hangs belly-up in midair, twisting its torso to turn its paws downward. Its suspended body fills over a third of the image. Exaggerated wide-eyed concentration. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 1,
+    "motivo": "A imagem mostra o mascote em pé normalmente, sem estar suspenso, de barriga para cima ou tentando virar o corpo."
+   },
+   "notas": {
+    "a": 1,
+    "b": 0,
+    "c": 1
+   }
+  },
+  {
+   "fala": "Ao cair, ele percebe que está de cabeça para baixo.",
+   "ideia": "Mascote gato invertido no ar, com olhos abertos e cabeça voltada para o chão próximo.",
+   "tela": "CABEÇA PARA BAIXO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot hangs upside down, paws raised and head aimed toward a nearby ground strip above the bottom third. Its body fills over a third of the image. Eyes exaggeratedly wide with alarm. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra perfeitamente o mascote de cabeça para baixo, com os olhos abertos e respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Um sensor de equilíbrio dentro do ouvido ajuda nessa tarefa.",
+   "ideia": "Mascote gato aponta para a própria orelha; ao lado, um ouvido ampliado mostra pequenos canais curvos com líquido no interior.",
+   "tela": "EQUILÍBRIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points one paw at its ear. Beside it, a simple enlarged ear cutaway fills a third of the image, showing small curved channels containing liquid. Exaggerated curious expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 7,
+    "motivo": "O mascote indica a região da orelha e o elemento ao lado representa os canais internos do ouvido de forma clara."
+   },
+   "notas": {
+    "a": 6,
+    "b": 6,
+    "c": 7
+   }
+  },
+  {
+   "fala": "Então ele vira a cabeça, e o corpo começa a acompanhar.",
+   "ideia": "Mascote gato no ar com a cabeça já orientada para baixo e os ombros começando a acompanhar o movimento.",
+   "tela": "CABEÇA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot twists in midair with its head already turned downward, shoulders beginning to follow and paws moving with the torso. Its body fills over a third of the image. Exaggerated focused expression. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem mostra o mascote em pé com um bastão, sem retratar a rotação do corpo no ar."
+   },
+   "notas": {
+    "a": 3,
+    "b": 2,
+    "c": 3
+   }
+  },
+  {
+   "fala": "A coluna flexível permite torcer a frente e a traseira separadamente.",
+   "ideia": "Mascote gato com o corpo curvado, peito e quadril voltados para lados diferentes; a coluna aparece destacada sob a pele translúcida.",
+   "tela": "COLUNA FLEXÍVEL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bends its body, chest and hips facing different directions, paws following each section. A highlighted spine shows through translucent skin, with the torso filling over a third of the image. Exaggerated strained concentration. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 2,
+    "motivo": "A imagem mostra o próprio mascote humanoide em vez do mascote gato com a coluna destacada conforme pedido na ideia."
+   },
+   "notas": {
+    "a": 3,
+    "b": 3,
+    "c": 2
+   }
+  },
+  {
+   "fala": "Ele recolhe as patas dianteiras e estica as traseiras.",
+   "ideia": "Mascote gato no ar, com as patas dianteiras junto ao peito e as traseiras bem afastadas do corpo.",
+   "tela": "PATAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot floats in midair, front paws tucked tightly against its chest and hind legs stretched far away from its body. The pose fills over a third of the image. Exaggerated determined expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote ilustra perfeitamente a cena no ar com os braços recolhidos junto ao peito e as pernas bem abertas."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Assim, a frente gira mais, e a traseira gira menos, no sentido contrário.",
+   "ideia": "Mascote gato visto ao longo do corpo; posições anteriores translúcidas mostram o peito girando bastante e o quadril girando pouco para o lado contrário.",
+   "tela": "SENTIDO CONTRÁRIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. Viewed along its body, the mascot twists its chest far one way and hips slightly the opposite way, paws following. Translucent earlier positions overlap the same body, filling over a third of the image. Exaggerated concentration. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem apresenta o mascote humano em vez do mascote gato e não ilustra a torção oposta do peito e quadril descrita na ideia."
+   },
+   "notas": {
+    "a": 2,
+    "b": 2,
+    "c": 3
+   }
+  },
+  {
+   "fala": "Só que ele faz isso sem empurrar nada!",
+   "ideia": "Mascote gato girando no centro de um espaço vazio, com todas as patas longe de qualquer superfície.",
+   "tela": "SEM EMPURRAR NADA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot rotates at the center of empty space, all paws held far from any surface. Its twisting body fills over a third of the image. Exaggerated astonishment with wide eyes and open mouth. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 2,
+    "motivo": "A imagem mostra apenas o mascote principal surpreso, sem o mascote gato girando no espaço como pedido na ideia."
+   },
+   "notas": {
+    "a": 2,
+    "b": 2,
+    "c": 2
+   }
+  },
+  {
+   "fala": "Depois, troca a posição das patas para trazer a traseira junto.",
+   "ideia": "Mascote gato estica as patas dianteiras e recolhe as traseiras, enquanto o quadril gira para se alinhar ao peito.",
+   "tela": "TROCA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stretches its front legs outward and tucks its hind legs in, rotating its hips to align with its chest. Its body fills over a third of the image. Exaggerated determined concentration. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 0,
+    "motivo": "A imagem mostra o mascote parado em pé e não ilustra os movimentos descritos na ideia."
+   },
+   "notas": {
+    "a": 0,
+    "b": 0,
+    "c": 0
+   }
+  },
+  {
+   "fala": "Com o corpo alinhado, ele estende as patas para tentar pousar.",
+   "ideia": "Mascote gato com peito e quadril alinhados, estendendo as quatro patas em direção ao chão.",
+   "tela": "PATAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot aligns its chest and hips in midair, extending all four paws toward a simple ground strip above the bottom third. Its body fills over a third of the image. Exaggerated tense anticipation. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 1,
+    "motivo": "A imagem mostra apenas o mascote humano em pé, sem representar um gato estendendo as quatro patas para pousar."
+   },
+   "notas": {
+    "a": 3,
+    "b": 0,
+    "c": 1
+   }
+  },
+  {
+   "fala": "Só que, numa queda baixa, pode faltar tempo para completar esse movimento.",
+   "ideia": "Mascote gato muito próximo do chão após escorregar de uma banqueta baixa, ainda com o corpo parcialmente virado.",
+   "tela": "FALTAR TEMPO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot slips off a large low stool filling a third of the image, body still partly twisted and paws scrambling just above a ground strip above the bottom third. Exaggerated panic. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 8,
+    "motivo": "O mascote está escorregando de uma banqueta baixa, ilustrando adequadamente a ideia de uma queda baixa."
+   },
+   "notas": {
+    "a": 3,
+    "b": 8
+   }
+  },
+  {
+   "fala": "Isso não torna quedas maiores seguras: elas também podem causar ferimentos graves.",
+   "ideia": "Mascote gato imobilizado numa maca veterinária, abaixo de uma janela alta visível ao fundo, sem sangue.",
+   "tela": "FERIMENTOS GRAVES",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lies immobilized on a simple veterinary stretcher filling a third of the image, paws held still, beneath a high window shown flat in the background. Exaggerated pain and distress. No blood. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote imobilizado na maca, sem sangue, com a janela ao fundo, transmitindo perfeitamente a ideia de ferimento grave."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Mesmo caindo de pé, o gato pode se machucar.",
+   "ideia": "Mascote gato acaba de tocar o chão com as patas, mas mantém uma delas recolhida e faz expressão de dor.",
+   "tela": "SE MACHUCAR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot has just landed on a ground strip above the bottom third, supporting itself on three paws while holding one paw tucked up. Its body fills over a third of the image. Exaggerated pained grimace and tightly shut eyes. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem mostra o mascote sentindo dor, mas não traz elementos de gato nem contextualiza a queda ou o pouso no chão."
+   },
+   "notas": {
+    "a": 3,
+    "b": 2,
+    "c": 3
+   }
+  },
+  {
+   "fala": "Por isso, telas de proteção ajudam a impedir quedas de janelas.",
+   "ideia": "Mascote gato permanece dentro de casa, separado da abertura da janela por uma tela de proteção bem presa.",
+   "tela": "TELAS DE PROTEÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot stays indoors, paws planted safely behind a firmly secured protective mesh covering a large flat window opening that fills a third of the image. Exaggerated relieved smile. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem mostra claramente o mascote em segurança atrás da tela de proteção da janela, transmitindo bem a ideia."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "O nome chique desse movimento é reflexo de endireitamento.",
+   "ideia": "Mascote gato completa a virada no ar e fica com as quatro patas voltadas para o chão; uma posição anterior translúcida mostra o início invertido.",
+   "tela": "REFLEXO DE ENDIREITAMENTO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot completes its turn in midair, all four paws pointing down. A translucent earlier upside-down pose overlaps the same body, filling over a third of the image. Exaggerated triumphant relief. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 6,
+    "motivo": "A imagem ilustra claramente o movimento de virada no ar com a figura translúcida invertida, facilitando o entendimento da fala."
+   },
+   "notas": {
+    "a": 3,
+    "b": 3,
+    "c": 6
+   }
+  },
+  {
+   "fala": "Comenta GATO.",
+   "ideia": "Mascote gato olha para o público e aponta uma pata para a parte inferior da imagem.",
+   "tela": "COMENTA GATO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot looks directly at the audience and points one paw toward the lower part of the image, keeping the paw above the empty bottom third. Its body fills over a third of the image. Exaggerated eager grin. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem não mostra um mascot gato nem o gesto de apontar para baixo."
+   },
+   "notas": {
+    "a": 2,
+    "b": 0,
+    "c": 3
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote gato acena com uma pata, apoiado com segurança no chão.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot waves one paw at the audience, remaining securely supported on the ground above the bottom third. Its body fills over a third of the image. Exaggerated warm, welcoming smile. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 2,
+    "motivo": "A imagem mostra o mascote humano habitual acenando, e não um mascote gato como solicitado na ideia."
+   },
+   "notas": {
+    "a": 2,
+    "b": 3,
+    "c": 2
+   }
+  }
+ ],
+ "ajustes": [
+  "Corrigi a ideia de que gatos sempre caem de pé e ajustei título e descrição.",
+  "Retirei os ângulos incorretos e expliquei o giro com movimentos das patas e do corpo.",
+  "Levei a surpresa para o meio e deixei o termo técnico para o fim.",
+  "Reforcei que cair de pé não impede ferimentos e incluí proteção nas janelas.",
+  "Ajustei as falas para 166 palavras em 17 cenas e alinhei as imagens sem texto."
+ ]
+}

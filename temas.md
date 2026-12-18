@@ -62,7 +62,7 @@ céu azul, hortelã depois da pimenta). Rescisão pausada (trabalho rende igual 
 | 51 | Ciência | Por que o pôr do sol é laranja? | continuação do céu azul: no fim do dia a luz atravessa muito mais ar e o azul se perde no caminho | Material didático de física | feito 16/12 |
 | 52 | Ciência | Por que a hortelã parece gelada? | o mentol engana o sensor de frio da boca, igual a pimenta engana o de calor | Divulgação científica de química | feito 16/12 |
 | 53 | Ciência | Por que o leite derrama quando ferve e a água não? | a nata faz uma 'tampa' na superfície e o vapor empurra tudo para fora | Divulgação científica de química de alimentos | feito 17/12 |
-| 54 | Ciência | Por que o gato sempre cai de pé? | ele gira a frente e depois a traseira do corpo no ar, como uma bailarina | Divulgação científica (veterinária e física) | fila |
+| 54 | Ciência | Por que o gato sempre cai de pé? | ele gira a frente e depois a traseira do corpo no ar, como uma bailarina | Divulgação científica (veterinária e física) | feito 18/12 |
 | 55 | Direitos | Perdeu a comanda: o bar pode cobrar multa? | controlar o consumo é obrigação do bar; multa por comanda perdida é abusiva | CDC, art. 39 e 51; Procon | fila |
 | 56 | Ciência | Por que a barriga ronca? | o intestino espreme ar e líquido o tempo todo; com a barriga vazia o som fica mais alto | Divulgação científica (fisiologia) | fila |
 | 57 | Ciência | Por que o pé formiga quando fica dormente? | o nervo apertado para de mandar sinal e, quando solta, volta 'aos trancos' | Divulgação científica (neurologia) | fila |

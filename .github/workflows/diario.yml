@@ -103,7 +103,8 @@ jobs:
           git config user.name "bvamr-render"
           git config user.email "actions@github.com"
           git add temas.md historico.csv roteiros
-          git commit -q -m "short $(TZ=America/Sao_Paulo date +%d/%m)" && git push -q
+          git commit -q -m "short $(TZ=America/Sao_Paulo date +%d/%m)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
 
       - name: Guardar arquivos do dia (para conferir)
         if: always()
