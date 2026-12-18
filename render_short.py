@@ -35,7 +35,16 @@ def tempos_palavras(mp3, texto):
     import numpy as np
     from faster_whisper import WhisperModel
     if _whisper is None:
-        _whisper = WhisperModel("base", device="cpu", compute_type="int8")
+        import time
+        for tent in range(5):
+            try:
+                _whisper = WhisperModel("base", device="cpu", compute_type="int8")
+                break
+            except Exception as e:
+                if tent == 4:
+                    raise
+                print(f"modelo de legenda indisponivel ({e.__class__.__name__}), nova tentativa em {30 * (tent + 1)}s")
+                time.sleep(30 * (tent + 1))
     pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"],
                          check=True, capture_output=True).stdout
     segs, _ = _whisper.transcribe(np.frombuffer(pcm, np.float32), language="pt", word_timestamps=True,
