@@ -91,12 +91,16 @@ jobs:
           done
           echo "Pages nao publicou o video em 10 min"; exit 1
 
-      - name: Agendar no Buffer (YouTube e TikTok, 11h)
+      - name: Agendar (YouTube pela API, TikTok no Buffer, 11h)
         if: github.event_name == 'repository_dispatch' || inputs.publicar == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python3 publicar.py out "${{ steps.pub.outputs.url }}" | tee out/buffer.json
 
       - name: Guardar roteiro, fila e historico
-        if: github.event_name == 'repository_dispatch' || inputs.publicar == 'true'
+        if: always() && hashFiles('out/buffer.json') != '' && (github.event_name == 'repository_dispatch' || inputs.publicar == 'true')
         run: |
           mkdir -p roteiros
           cp out/roteiro.json "roteiros/$(TZ=America/Sao_Paulo date +%Y%m%d).json"
