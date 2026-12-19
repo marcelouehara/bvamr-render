@@ -1,0 +1,229 @@
+{
+ "titulo": "Perdeu a comanda: o bar pode cobrar multa?",
+ "descricao": "Descubra se o bar tem o direito de te cobrar uma taxa extra quando você perde o cartão de consumo. Entenda o que a lei diz sobre o controle de gastos e evite pagar cobranças indevidas.",
+ "hashtags": [
+  "comanda",
+  "bar",
+  "multa",
+  "direitodoconsumidor",
+  "cdc",
+  "procon"
+ ],
+ "fontes": [
+  {
+   "nome": "Código de Defesa do Consumidor (CDC), Artigo 39, Inciso V e Artigo 51, Inciso IV",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  },
+  {
+   "nome": "Procon - Orientação sobre cobrança por perda de comanda em estabelecimentos",
+   "url": "https://www.procon.sp.gov.br"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Perdeu a comanda e o bar quer cobrar multa?",
+   "ideia": "Mascote careca com curativo na testa e gravata vermelha vira os bolsos vazios enquanto um atendente estende a mão pedindo dinheiro. Sem elementos escritos.",
+   "tela": "MULTA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot turns both pockets inside out as the stick figure attendant extends a hand demanding money. The oversized empty pocket linings fill at least one third of the image. Exaggerated alarm. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende perfeitamente à ideia: mascote com curativo e gravata vermelha mostrando os bolsos vazios enquanto o boneco-palito estende a mão, sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Você pediu um lanche e uma bebida, e a conta deu trinta reais.",
+   "ideia": "Mascote recebe uma bandeja com um lanche grande e um copo de bebida, sorrindo diante do balcão. Sem elementos escritos.",
+   "tela": "R$ 30",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot receives a huge tray with a large sandwich and a cup of drink, holding it with both hands before a simple counter. The tray fills at least one third of the image. Exaggerated delighted smile. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra perfeitamente o mascote sorrindo no balcão com a bandeja contendo o lanche e a bebida, sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que, na hora de pagar, o papelzinho sumiu do seu bolso.",
+   "ideia": "Mascote apalpa um bolso e puxa seu forro vazio, olhando para dentro com preocupação. Sem elementos escritos.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot feels a pocket with one hand and pulls out its empty lining with the other, peering inside. The oversized lining fills at least one third of the image. Exaggerated worried eyes and trembling mouth. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "O mascote aparece preocupado puxando o forro do bolso vazio, transmitindo perfeitamente a ideia da fala sem conter texto."
+   },
+   "notas": {
+    "a": 3,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Aí o atendente quer mais cem reais só porque você perdeu a comanda.",
+   "ideia": "Atendente empurra uma pilha grande de moedas lisas na direção do mascote e estende a mão para exigir o pagamento. Sem elementos escritos.",
+   "tela": "MAIS R$ 100",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The attendant pushes a huge pile of smooth gold coins toward the mascot and extends a demanding hand. The mascot recoils with raised hands, eyes bulging in shock. Coins fill at least one third of the image. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a ideia solicitada, mostrando o atendente boneco-palito, a pilha de moedas e o mascote de acordo com todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Somando tudo, ele está cobrando cento e trinta reais por aquele mesmo consumo.",
+   "ideia": "Diante do mascote assustado, o atendente junta uma pequena pilha de moedas lisas à pilha grande. Sem elementos escritos.",
+   "tela": "R$ 130",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The attendant joins a small pile of smooth gold coins to a huge pile before the mascot. The mascot throws both hands up, mouth wide in terror. The combined piles fill at least one third of the image. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem ilustra o mascote assustado e o atendente adicionando moedas à grande pilha, sem texto e respeitando as regras."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Mas o lanche e a bebida continuam os mesmos, sem nenhum pedido extra.",
+   "ideia": "Mascote abre as mãos diante da mesma bandeja, contendo apenas o lanche e o copo de bebida. Sem elementos escritos.",
+   "tela": "MESMO CONSUMO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot spreads both open hands before the same huge tray containing only a sandwich and a cup of drink. The tray fills at least one third of the image. Exaggerated disbelief, raised eyebrows and open mouth. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote está correto, sem textos, abrindo as mãos diante da bandeja com apenas o lanche e o copo de bebida."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que perder esse papel não transforma você em responsável pelo controle das vendas.",
+   "ideia": "Atendente tenta entregar ao mascote um grande fichário aberto com desenhos de pratos consumidos; o mascote devolve o fichário. Sem elementos escritos.",
+   "tela": "CONTROLE DAS VENDAS",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The attendant offers a huge open binder showing simple drawings of consumed dishes. The mascot pushes it back with both hands, scowling in exaggerated refusal. The binder fills at least one third of the image. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre perfeitamente a ideia: mostra o atendente palito e o mascote com o fichário aberto contendo pratos ilustrados, sem nenhum texto escrito."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Quem precisa manter esse controle é o próprio bar, mesmo quando entrega uma comanda.",
+   "ideia": "Atendente guarda uma cópia ilustrada do pedido em seu fichário enquanto entrega um pequeno cartão liso ao mascote. Sem letras, números ou símbolos escritos.",
+   "tela": "O PRÓPRIO BAR",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The attendant files an illustrated order copy in a huge binder while handing a small blank card to the mascot. The mascot reaches for it, smiling with exaggerated relief. The binder fills one third of the image. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem ilustra muito bem a ideia: o atendente de palito guarda a cópia no fichário enquanto entrega o cartão liso ao mascote, sem conter texto legível."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Por isso, o bar não pode cobrar essa multa pela perda.",
+   "ideia": "Mascote afasta a pilha extra de moedas lisas que o atendente havia colocado diante dele. Sem elementos escritos.",
+   "tela": "SEM MULTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward and pushes away the extra huge pile of smooth gold coins with both palms. The pile fills at least one third of the image. Exaggerated firm scowl and tightly pursed lips. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "O mascote está correto, sem textos, e demonstra irritação/recusa diante de uma grande pilha de moedas, transmitindo a ideia de rejeitar a multa cobrada."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Isso não apaga o que você consumiu: os trinta reais continuam sendo devidos.",
+   "ideia": "Mascote entrega ao atendente a pequena pilha de moedas lisas correspondente ao lanche e à bebida. Sem elementos escritos.",
+   "tela": "R$ 30",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot leans forward, handing the attendant a small pile of smooth gold coins with both hands. A close view makes the payment fill one third of the image. Exaggerated confident smile. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote aparece entregando uma pilha de moedas ao atendente boneco-palito, sem elementos escritos."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "O que não entra nessa conta são os cem reais de multa.",
+   "ideia": "Atendente recolhe a pilha extra de moedas lisas, afastando-a do pagamento feito pelo mascote. Sem elementos escritos.",
+   "tela": "SEM R$ 100",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The attendant gathers the huge extra pile of smooth gold coins away from the mascot's small payment pile. The mascot holds both palms out, smiling with exaggerated relief. The extra pile fills one third of the image. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "A imagem segue todas as regras dos personagens (mascote correto e atendente boneco-palito sem rosto), não possui texto e retrata a atendente manipulando moedas."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "O nome chique dessa cobrança é prática abusiva.",
+   "ideia": "Atendente tenta novamente arrancar uma pilha extra de moedas das mãos do mascote, que protege o dinheiro junto ao corpo. Sem elementos escritos.",
+   "tela": "PRÁTICA ABUSIVA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The attendant tries again to snatch an extra pile of smooth gold coins from the mascot's hands. The mascot hugs the coins to the body, twisting away with an exaggerated angry glare. Coins fill one third of the image. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra com clareza o atendente tentando pegar as moedas enquanto o mascote as protege junto ao corpo, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Para lembrar dessa cobrança, comenta MULTA aqui embaixo.",
+   "ideia": "Mascote aponta para baixo e movimenta a outra mão como quem digita um comentário. Fundo simples, sem elementos escritos.",
+   "tela": "COMENTA MULTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points downward with one hand and wiggles the fingers of the other as if typing a comment, keeping both hands above the empty bottom third. Exaggerated inviting grin and raised eyebrows. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote segue o estilo exigido, apontando para baixo e gesticulando como quem digita, transmitindo bem a ideia proposta."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote careca com curativo na testa e gravata vermelha acena para o público, com fundo branco e sem elementos escritos.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward the audience and waves one raised hand enthusiastically. Exaggerated welcoming smile and joyful eyes. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre perfeitamente todas as regras e a ideia descrita, mostrando o mascote acenando com curativo, gravata vermelha e fundo branco."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Mantive 14 cenas, com 164 palavras nas falas e até 20 palavras por fala.",
+  "Encurtei a abertura e levei a explicação principal para o meio.",
+  "Conferi a soma de R$ 30 com R$ 100 e distingui consumo devido de multa abusiva.",
+  "Retirei a comparação inadequada com o mercado e a exigência de pagamento para sair.",
+  "Troquei imagens abstratas por ações concretas e alinhei os textos de tela.",
+  "Mantive o termo jurídico no fim e o convite para comentar uma única palavra."
+ ]
+}
