@@ -1,0 +1,255 @@
+{
+ "titulo": "Por que a barriga ronca?",
+ "descricao": "Descubra o motivo real do barulho que a sua barriga faz quando está sem comida. Entenda como o seu intestino funciona por dentro de um jeito simples e divertido.",
+ "hashtags": [
+  "barriga",
+  "corpohumano",
+  "saude",
+  "curiosidades",
+  "fisiologia",
+  "digestao"
+ ],
+ "fontes": [
+  {
+   "nome": "Hospital Alemão Oswaldo Cruz - Gastroenterologia",
+   "url": "https://www.hospitaloswaldocruz.org.br/prevenção-e-saude/artigos/por-que-a-barriga-ronca/"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Sua barriga ronca, mas será que é sempre fome?",
+   "ideia": "Mascote adulto careca, com curativo na testa e gravata vermelha, encosta a mão na barriga e olha surpreso para ela.",
+   "tela": "FOME",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot presses one hand against its belly and looks down at it. The belly fills at least one third of the frame. Exaggerated wide-eyed surprise. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem apresenta o mascote com curativo, gravata vermelha e mão na barriga surpreso, embora o olhar esteja direcionado para frente."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "O estômago e o intestino se apertam para empurrar o que passa.",
+   "ideia": "Mascote observa um modelo grande de estômago ligado ao intestino, com um trecho contraído empurrando uma porção de comida.",
+   "tela": "EMPURRAR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward a large stomach model connected to an intestine, filling one third of the frame; a contracted section pushes a lump of food. Exaggerated fascinated expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote está correto e observa o estômago ligado ao intestino com a comida em movimento, ilustrando perfeitamente a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Junto da comida, também viajam líquidos e gases por esse caminho.",
+   "ideia": "Mascote acompanha com o dedo um tubo transparente contendo pequenos pedaços de comida mergulhados em líquido com bolhas.",
+   "tela": "LÍQUIDOS E GASES",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot traces a large transparent tube with one finger. The tube fills one third of the frame and contains small food pieces submerged in liquid with bubbles. Exaggerated curious expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras do mascote e ilustra perfeitamente a ideia com o tubo transparente, o líquido, as bolhas e os pedaços de comida."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Quando essa mistura se mexe, pode fazer aquele barulho conhecido.",
+   "ideia": "Mascote encosta o ouvido perto do tubo transparente enquanto líquido e bolhas atravessam uma parte apertada.",
+   "tela": "BARULHO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bends its ear close to a large transparent tube filling one third of the frame. Liquid and bubbles pass through a narrow section. Exaggerated attentive expression. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a ideia: o mascote encosta o ouvido no tubo transparente estreitado com líquido e bolhas, sem violar nenhuma regra."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Pensa numa mangueira com água e bolhas passando por dentro.",
+   "ideia": "Mascote segura uma mangueira transparente grande, parcialmente preenchida por água com bolhas bem visíveis.",
+   "tela": "ÁGUA E BOLHAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large transparent hose in both hands. The hose fills one third of the frame and is partly filled with water and clearly visible bubbles. Exaggerated intrigued expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote está segurando a mangueira com água e bolhas bem visíveis no seu interior, atendendo perfeitamente às regras."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Quando você aperta a mangueira, essa mistura se desloca e pode fazer barulho.",
+   "ideia": "Mascote comprime a mangueira com as mãos, deslocando a água e as bolhas para o trecho seguinte.",
+   "tela": "APERTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot squeezes a large transparent hose with both hands, pushing water and bubbles into the next section. The hose fills one third of the frame. Exaggerated concentrated expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote aperta com as mãos a mangueira com água e bolhas, representando a ação da fala com clareza."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Na barriga, os músculos fazem esse trabalho de apertar e empurrar.",
+   "ideia": "Mascote aponta para um modelo ampliado de intestino, cuja parede muscular está contraída atrás de uma porção de líquido.",
+   "tela": "MÚSCULOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points at an enlarged intestine model filling one third of the frame. Its muscular wall contracts directly behind a portion of liquid. Exaggerated focused expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote correto aponta para o modelo de intestino com a parede contraída empurrando o líquido, ilustrando perfeitamente a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que o ronco também pode aparecer depois de comer.",
+   "ideia": "Mascote acaba de levar a última colherada à boca e encosta a outra mão na barriga, surpreso.",
+   "tela": "DEPOIS DE COMER",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a spoon at its mouth after the last bite and presses its other hand against its belly. The spoon is oversized, filling one third of the frame. Exaggerated wide-eyed surprise. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote cumpre os requisitos visuais, levando a colher à boca e tocando a barriga com expressão adequada."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Ou seja, barriga barulhenta não é uma prova de fome.",
+   "ideia": "Mascote satisfeito após a refeição afasta o prato e olha para a barriga, que volta a chamar sua atenção.",
+   "tela": "FOME",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pushes away a large plate filling one third of the frame and looks down at its belly. Its satisfied smile shifts into exaggerated surprise as the belly catches its attention. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "O mascote afasta o prato e olha surpreso para a barriga, ilustrando bem a ideia."
+   },
+   "notas": {
+    "a": 2,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Quando você fica sem comer, aparecem movimentos que ajudam a empurrar restos pelo caminho.",
+   "ideia": "Mascote observa um intestino transparente quase vazio, com uma contração empurrando pequenos restos de comida adiante.",
+   "tela": "EMPURRAR RESTOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward to inspect a large transparent intestine filling one third of the frame. It is almost empty, with a contraction pushing tiny food remnants onward. Exaggerated curious expression. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote observa a estrutura intestinal com uma contração empurrando resíduos, respeitando as regras e ilustrando a ideia."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "E, com menos comida ali dentro, esses sons podem ficar mais perceptíveis.",
+   "ideia": "Mascote leva a mão ao ouvido enquanto observa seu abdômen em corte, mostrando pouco alimento entre líquidos e bolhas.",
+   "tela": "MAIS PERCEPTÍVEIS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot cups one hand behind its ear and looks at its abdomen. A large abdominal cutaway fills one third of the frame, showing little food among liquid and bubbles. Exaggerated attentive expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem atende às regras do mascote, retratando a mão no ouvido e o abdômen em corte com líquidos e bolhas adequadamente."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Geralmente, esses barulhos fazem parte do funcionamento normal da digestão.",
+   "ideia": "Mascote caminha tranquilamente enquanto um recorte do abdômen mostra o intestino movimentando seu conteúdo.",
+   "tela": "NORMAL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot walks calmly with relaxed, swinging arms. A large abdominal cutaway fills one third of the frame, showing the intestine squeezing its contents forward. Exaggerated serene smile. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem cumpre todas as regras: apresenta o mascote correto caminhando tranquilamente com o recorte do intestino visível no abdômen e sem textos."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Mas, com dor forte ou vômitos, o barulho merece avaliação médica.",
+   "ideia": "Mascote curvado, apertando a barriga com expressão de dor, é examinado por uma médica.",
+   "tela": "AVALIAÇÃO MÉDICA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot bends over, clutching its belly with both hands, with an exaggerated grimace of pain. A simple faceless stick figure representing a doctor examines its abdomen. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote com dor na barriga sendo examinado com um estetoscópio pelo boneco-palito."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O nome chique desse ronco é borborigmo.",
+   "ideia": "Mascote escuta a própria barriga com um estetoscópio, mantendo a outra mão apoiada no abdômen.",
+   "tela": "BORBORIGMO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot listens to its belly with a large stethoscope while resting its other hand on its abdomen. The stethoscope fills one third of the frame. Exaggerated intent expression. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "O mascote atende aos requisitos visuais e a ação de escutar a barriga com estetoscópio está bem representativa."
+   },
+   "notas": {
+    "a": 2,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Se você reconhece esse som, comenta BARULHO.",
+   "ideia": "Mascote toca a barriga com uma mão e usa a outra para digitar em um celular com a tela virada para si.",
+   "tela": "COMENTA BARULHO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot touches its belly with one hand and makes typing motions with the fingers of the other hand. The belly fills one third of the frame. Exaggerated enthusiastic grin. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 2,
+    "motivo": "O celular não aparece na imagem e o mascote não está digitando nem indicando a ação descrita."
+   },
+   "notas": {
+    "a": 0,
+    "b": 2,
+    "c": 2
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote sorri e acena para o público diante de um fundo branco.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises one hand and waves toward the audience, leaning forward in a welcoming gesture. Exaggerated cheerful smile. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende a todas as regras: o mascote está sorrindo, acenando para o público em fundo branco e transmite a ideia de boas-vindas."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Simplifiquei a explicação e conectei as cenas em uma conversa.",
+  "Retirei horários arbitrários e a comparação incorreta com garrafas.",
+  "Corrigi a origem dos sons e destaquei que também acontecem depois de comer.",
+  "Evitei tratar todo ronco como fome ou limpeza e incluí sinais que merecem avaliação.",
+  "Ajustei as falas ao limite de palavras e substituí imagens abstratas por ações concretas."
+ ]
+}
