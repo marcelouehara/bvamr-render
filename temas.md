@@ -66,7 +66,7 @@ céu azul, hortelã depois da pimenta). Rescisão pausada (trabalho rende igual 
 | 55 | Direitos | Perdeu a comanda: o bar pode cobrar multa? | controlar o consumo é obrigação do bar; multa por comanda perdida é abusiva | CDC, art. 39 e 51; Procon | feito 19/12 |
 | 56 | Ciência | Por que a barriga ronca? | o intestino espreme ar e líquido o tempo todo; com a barriga vazia o som fica mais alto | Divulgação científica (fisiologia) | feito 20/12 |
 | 57 | Ciência | Por que o pé formiga quando fica dormente? | o nervo apertado para de mandar sinal e, quando solta, volta 'aos trancos' | Divulgação científica (neurologia) | feito 21/12 |
-| 58 | Ciência | Por que tomar sorvete rápido dá dor de cabeça? | o frio no céu da boca faz os vasos fecharem e abrirem de repente | Divulgação científica (medicina) | fila |
+| 58 | Ciência | Por que tomar sorvete rápido dá dor de cabeça? | o frio no céu da boca faz os vasos fecharem e abrirem de repente | Divulgação científica (medicina) | feito 22/12 |
 | 59 | Ciência | Por que o espelho inverte esquerda e direita, mas não cima e baixo? | ele não inverte lado nenhum: inverte frente e trás | Material didático de física | fila |
 | 60 | Direitos | Os 10% do garçom são obrigatórios? | a taxa de serviço é opcional: você pode pedir para tirar da conta | Lei 13.419/2017; Procon | fila |
 | 61 | Ciência | Por que a sua voz gravada parece estranha? | você ouve a própria voz também por dentro do crânio, que deixa o som mais grave | Divulgação científica (acústica) | fila |

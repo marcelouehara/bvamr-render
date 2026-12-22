@@ -1,0 +1,242 @@
+{
+ "titulo": "Por que tomar sorvete rápido dá dor de cabeça?",
+ "descricao": "Descubra o motivo real daquela dor súbita na testa quando você toma sorvete rápido demais. Entenda como o seu corpo reage ao gelado no céu da boca de forma simples e direta.",
+ "hashtags": [
+  "sorvete",
+  "dordecabeca",
+  "corpohumano",
+  "curiosidades",
+  "ciencia",
+  "saude"
+ ],
+ "fontes": [
+  {
+   "nome": "Hospital Geral de Fortaleza - Secretaria da Saúde do Ceará (Estímulo frio pode gerar crises de enxaqueca)",
+   "url": "https://www.hgf.ce.gov.br/2010/01/26/estimulo-frio-pode-gerar-crises-de-enxaqueca/"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que o sorvete às vezes dá aquela pontada na testa?",
+   "ideia": "Mascote segura uma casquinha e aperta a testa com expressão de dor.",
+   "tela": "PONTADA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large ice cream cone filling a third of the image and presses the other hand to its forehead, grimacing in exaggerated pain. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem atende a todos os requisitos: o mascote segura o sorvete e expressa dor na testa, transmitindo a mensagem claramente."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Tudo começa quando uma colherada bem gelada encosta no céu da boca.",
+   "ideia": "Close lateral da boca aberta do mascote, com uma colher de sorvete encostando na parte de cima.",
+   "tela": "CÉU DA BOCA",
+   "prompt": "Vertical 9:16 composition, exactly one character. Side close-up: the mascot opens its mouth wide as its hand guides a large spoonful of ice cream against the roof of its mouth. Mouth and spoon fill over a third of the image. Exaggerated startled expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "Ilustra bem a colher de sorvete na boca do mascote, mas o enquadramento é frontal e não um close lateral como pedido."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Se várias colheradas chegam depressa, essa região esfria de repente.",
+   "ideia": "Mascote leva colheradas rápidas à boca; em corte lateral, a região superior fica azulada para representar o resfriamento.",
+   "tela": "DEPRESSA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot rapidly brings a spoon of ice cream to its open mouth. A large side cutaway fills a third of the image, showing the roof of the mouth turning blue. Exaggerated wide-eyed reaction. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente o mascote comendo sorvete com a colher e o corte lateral com a região azulada representando o resfriamento."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "E esse frio pode ativar os nervos, que carregam recados pelo corpo.",
+   "ideia": "Em corte lateral da cabeça do mascote, um nervo ligado ao céu da boca se ilumina após o contato com sorvete.",
+   "tela": "NERVOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds ice cream against the roof of its open mouth. A large side head cutaway fills over a third of the image, showing a connected nerve lighting up. Exaggerated startled expression. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "O mascote aparece comendo sorvete e a região do cérebro/nervo se ilumina, transmitindo a ideia, apesar de não ser um corte lateral completo."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Pensa nesses nervos como fios levando o aviso de frio da boca para o cérebro.",
+   "ideia": "No perfil transparente do mascote, um pulso luminoso percorre um fio da boca até o cérebro, como comparação visual.",
+   "tela": "AVISO DE FRIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tilts its head in transparent profile, mouth open. The enlarged head fills over a third of the image; a glowing pulse travels along a simple wire from mouth to brain. Exaggerated wide-eyed surprise. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote cumpre todas as regras visuais, mostrando o cérebro visível e o fio com pulso elétrico na boca, ilustrando bem a fala."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Esses caminhos também carregam informações de outras partes do rosto, incluindo a testa.",
+   "ideia": "No perfil transparente do mascote, ramificações vindas da boca e da testa se unem em um caminho até o cérebro.",
+   "tela": "TESTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tilts its head in transparent profile, mouth open. The enlarged head fills over a third of the image, showing branches from mouth and forehead joining one path to the brain. Exaggerated puzzled expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem não mostra o perfil transparente nem as ramificações conectando a boca e a testa ao cérebro."
+   },
+   "notas": {
+    "a": 4,
+    "b": 2,
+    "c": 3
+   }
+  },
+  {
+   "fala": "E aí o cérebro pode interpretar que o incômodo está vindo de lá.",
+   "ideia": "Mascote com a cabeça em corte simplificado; o cérebro recebe um pulso luminoso enquanto ele leva a mão à testa.",
+   "tela": "INCÔMODO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises a hand to its forehead. A simplified head cutaway fills over a third of the image, showing the brain receiving a glowing pulse. Exaggerated wince with tightly squeezed eyes. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote tem a cabeça em corte mostrando o cérebro, um pulso luminoso amarelo no cérebro, leva a mão à testa com expressão de dor e mantém todos os elementos visuais corretos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "A surpresa é essa: a testa dói, mas o cérebro não está congelando.",
+   "ideia": "Mascote aperta a testa dolorida; no corte da cabeça, o cérebro aparece com aparência normal, sem gelo.",
+   "tela": "NÃO ESTÁ CONGELANDO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot presses its aching forehead with one hand, face twisted in exaggerated pain. A large head cutaway fills over a third of the image, revealing a normal brain with no ice. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote segurando a testa dolorida e a visão interna do cérebro rosa e sem gelo."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O frio na boca pode acabar sendo sentido como dor em outro lugar.",
+   "ideia": "Em perfil, o sorvete toca o céu da boca do mascote enquanto sua mão pressiona a testa.",
+   "tela": "OUTRO LUGAR",
+   "prompt": "Vertical 9:16 composition, exactly one character. In profile, the mascot holds ice cream against the roof of its open mouth while pressing its forehead with the other hand. The enlarged mouth and ice cream fill a third of the image. Exaggerated painful grimace. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote aparece em perfil com a mão na testa e o sorvete na boca, ilustrando bem a fala."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Quando a boca esquenta novamente, essa dor costuma passar sozinha.",
+   "ideia": "Mascote afasta a colher; o tom azulado da boca desaparece e ele relaxa a mão que apertava a testa.",
+   "tela": "COSTUMA PASSAR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pulls a large spoon away from its mouth and loosens the hand against its forehead. An enlarged side mouth cutaway fills a third of the image, its blue tint fading away. Exaggerated relief. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "O mascote afasta a colher, está relaxado e a ilustração abaixo mostra a boca esquentando (vermelho voltando), alinhado com a fala."
+   },
+   "notas": {
+    "a": 0,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Geralmente, ela é breve e desaparece em poucos minutos.",
+   "ideia": "Ao lado de uma pequena ampulheta sem marcações, o mascote passa de uma expressão dolorida para uma expressão tranquila.",
+   "tela": "POUCOS MINUTOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lowers its shoulders and relaxes its hands beside a small unmarked hourglass. Its enlarged face fills a third of the image, shifting from a tight painful grimace to an exaggerated peaceful smile. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "Mostra o mascote tranquilo ao lado da ampulheta, mas falta a transição a partir da expressão de dor."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Mas nem todo mundo sente isso quando come alguma coisa gelada.",
+   "ideia": "Dois mascotes comem sorvete lado a lado; um toca a testa e o outro continua comendo tranquilamente.",
+   "tela": "NEM TODO MUNDO",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. Side by side, both eat large ice cream cones filling a third of the image. The mascot touches its forehead with an exaggerated grimace; the stick figure keeps eating with a relaxed posture. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "Ilustra perfeitamente a ideia: o mascote sente a dor de cabeça ao comer sorvete enquanto o amigo palito continua comendo normalmente."
+   },
+   "notas": {
+    "a": 5,
+    "b": 10
+   }
+  },
+  {
+   "fala": "O nome chique dessa dor é cefaleia por estímulo frio.",
+   "ideia": "Mascote segura uma colher de sorvete perto da boca e toca a testa com expressão de uma pontada leve.",
+   "tela": "ESTÍMULO FRIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large spoonful of ice cream near its mouth and touches its forehead with the other hand. The spoonful fills a third of the image. An exaggerated one-eyed wince conveys a mild stab of pain. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote está com o sorvete perto da boca, toca a cabeça e faz expressão de dor de congelamento labial/cefaleia por frio."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Se essa pontada parece familiar, comenta SORVETE.",
+   "ideia": "Mascote apresenta uma casquinha grande ao público com expressão de reconhecimento.",
+   "tela": "COMENTA SORVETE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot extends a large ice cream cone toward the viewer, presenting it with both hands. The cone fills at least a third of the image. Exaggerated knowing smile and raised eyebrows convey recognition. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende perfeitamente a todas as regras: o mascote está correto, segurando uma casquinha grande e com expressão de reconhecimento."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote sorri e acena para o público em fundo branco.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward the viewer, raises one hand and waves enthusiastically, wearing an exaggerated welcoming smile. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote cumpre todas as regras visuais, está sorrindo, acenando em fundo branco e transmite a mensagem de boas-vindas."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Retirei temperaturas e prazos exatos sem sustentação.",
+  "Substituí a explicação categórica sobre vasos por uma descrição cautelosa dos sinais nervosos.",
+  "Mantive 15 cenas e ajustei as falas para 165 palavras.",
+  "Coloquei a surpresa no meio e preservei o convite para comentar uma palavra.",
+  "Alinhei imagens e falas sem depender de textos ou símbolos escritos.",
+  "Corrigi o nome da fonte para corresponder ao título indicado pelo endereço."
+ ]
+}
