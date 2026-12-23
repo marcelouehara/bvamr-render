@@ -1,0 +1,261 @@
+{
+ "titulo": "Por que o espelho parece inverter esquerda e direita, mas não cima e baixo?",
+ "descricao": "Entenda por que o espelho parece trocar esquerda e direita e o que ele realmente inverte. Uma explicação simples sobre a física do dia a dia.",
+ "hashtags": [
+  "ciencia",
+  "fisica",
+  "espelho",
+  "curiosidades",
+  "mundo real",
+  "educacao"
+ ],
+ "fontes": [
+  {
+   "nome": "Brasil Escola - Espelhos Planos (UOL)",
+   "url": "https://brasilescola.uol.com.br/fisica/espelhos-planos.htm"
+  },
+  {
+   "nome": "CREF - UFRGS - Reflexo no espelho troca direita pela esquerda?",
+   "url": "https://cref.if.ufrgs.br"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que sua mão parece trocar de lado no espelho?",
+   "ideia": "Mascote de gravata vermelha e curativo na testa observa confuso sua mão direita levantada e o reflexo correspondente em um espelho sem inscrições.",
+   "tela": "ESPELHO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises its right hand and studies its matching reflection in a large, blank mirror filling a third of the image. Exaggerated confusion. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem retrata com precisão o mascote com curativo e gravata vermelha levantando a mão e observando o reflexo no espelho, sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Vamos testar diante de um espelho plano.",
+   "ideia": "Mascote se posiciona de frente para um espelho grande, reto e sem inscrições.",
+   "tela": "ESPELHO PLANO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot plants its feet facing a large, straight, blank flat mirror filling a third of the image, arms relaxed. Exaggerated concentration. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "O mascote é representado de frente para um espelho plano grande e sem textos, perfeitamente compreensível."
+   },
+   "notas": {
+    "a": 4,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Levante uma mão: a mão refletida também sobe.",
+   "ideia": "Mascote levanta uma mão acima da cabeça enquanto o reflexo reproduz exatamente o movimento.",
+   "tela": "SOBE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises one hand above its head; its reflection exactly matches the pose in a large mirror filling a third of the image. Exaggerated alert curiosity. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem ilustra o mascote e seu reflexo levantando a mão perfeitamente."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Mova essa mão para a janela: o reflexo acompanha.",
+   "ideia": "Com uma janela visível à esquerda do enquadramento, mascote desloca a mão para esse lado; a mão refletida se desloca para o mesmo lado do enquadramento.",
+   "tela": "ACOMPANHA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot reaches toward a window at frame left; its reflected hand reaches toward the same frame-left side in a large mirror filling a third of the image. Exaggerated concentration. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "A imagem mostra o mascote movendo a mão em direção ao painel/espelho à esquerda com seu reflexo acompanhando, ilustrando bem a fala."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Nada trocou de lado nem ficou de cabeça para baixo.",
+   "ideia": "Mascote permanece em pé com uma mão levantada lateralmente; no espelho, cabeça e mão continuam nas posições correspondentes.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds one hand raised sideways; its upright head and hand occupy matching positions in a large mirror filling a third of the image. Exaggerated reassuring confidence. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente o mascote em pé e seu reflexo no espelho com a cabeça e mão mantendo as posições, sem estar invertido."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Agora, aponte o dedo para o espelho.",
+   "ideia": "Visto de perfil, mascote estica o indicador em direção à superfície de um espelho vertical.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. In profile, the mascot extends an arm and points its index finger toward a vertical mirror filling a third of the image. Exaggerated focused curiosity. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente o mascote de perfil apontando o dedo para um espelho vertical, alinhando-se perfeitamente com a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seu dedo aponta para o vidro, mas o dedo refletido aponta de volta.",
+   "ideia": "Em vista lateral esquemática, o dedo real e o dedo da imagem atrás do espelho ficam apontados um para o outro, sem setas ou inscrições.",
+   "tela": "DE VOLTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. In schematic side view, the mascot points at a large mirror filling a third of the image; its finger and the reflected finger behind the mirror point toward each other. Exaggerated surprise. No arrows. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra com precisão a fala e a ideia, mostrando o mascote apontando o dedo para o vidro e o reflexo apontando de volta, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Essa é a surpresa: o espelho inverte frente e trás, não esquerda e direita.",
+   "ideia": "Vista de cima do mascote diante do espelho: seu nariz aponta para a superfície, e o nariz da imagem aponta no sentido contrário; as mãos permanecem alinhadas lateralmente.",
+   "tela": "FRENTE E TRÁS",
+   "prompt": "Vertical 9:16 composition, exactly one character. Top-down view: the mascot holds its hands out before a large mirror filling a third of the image. Its nose and reflected nose point oppositely toward the surface; hands stay laterally aligned. Exaggerated surprise. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 6,
+    "motivo": "Mostra a vista superior do mascote refletido no espelho com as mãos alinhadas, embora faltem narizes definidos."
+   },
+   "notas": {
+    "a": 3,
+    "b": 6,
+    "c": 6
+   }
+  },
+  {
+   "fala": "Seu nariz também aponta no sentido contrário ao nariz da imagem.",
+   "ideia": "Close lateral do rosto do mascote e de sua imagem atrás do espelho, destacando os dois narizes voltados um para o outro.",
+   "tela": "SENTIDO CONTRÁRIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. Side close-up: the mascot leans toward a large mirror filling a third of the image, hands lowered. Its face and reflected face behind the surface have noses pointing toward each other. Exaggerated astonishment. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "C",
+    "nota": 7,
+    "motivo": "A imagem ilustra perfeitamente a fala e a ideia, mostrando o close lateral do mascote e do reflexo com os narizes frente a frente, respeitando todas as regras do personagem."
+   },
+   "notas": {
+    "a": 4,
+    "b": 2,
+    "c": 7
+   }
+  },
+  {
+   "fala": "A confusão aparece quando imaginamos uma pessoa girando para ficar de frente para nós.",
+   "ideia": "Mascote observa um boneco inicialmente de costas, que gira sobre os próprios pés até ficar de frente para ele.",
+   "tela": "GIRANDO",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot leans forward, hands open, watching a simple faceless stick figure pivot on its feet from back-facing to facing it. The figure fills a third of the image. Exaggerated puzzlement. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "O mascote observa o boneco em movimento de rotação, ilustrando a ideia proposta e seguindo as regras."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Nesse giro, a mão direita dela fica do lado da nossa esquerda.",
+   "ideia": "Vista de cima de dois mascotes frente a frente, ambos com uma pulseira vermelha no pulso direito; as pulseiras ficam em lados opostos do enquadramento.",
+   "tela": "DIREITA E ESQUERDA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. Top-down: the mascot faces a simple faceless stick figure filling a third of the image, both holding out their right wrists with red bracelets on opposite frame sides. Exaggerated realization. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 7,
+    "motivo": "Representa os dois mascotes com pulseiras vermelhas em lados opostos, ilustrando a ideia, embora o ângulo não seja totalmente de cima."
+   },
+   "notas": {
+    "a": 3,
+    "b": 7
+   }
+  },
+  {
+   "fala": "Só que o reflexo não girou: ele apenas acompanhou você.",
+   "ideia": "Mascote diante do espelho movimenta uma mão para cima; sua imagem acompanha sem executar um giro independente.",
+   "tela": "ACOMPANHOU",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot lifts one hand before a large mirror filling a third of the image; its reflection matches the raised hand without any independent turn. Exaggerated confident understanding. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra claramente o mascote diante do espelho levantando a mão e o reflexo acompanhando o mesmo movimento."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Por isso, comparar o reflexo com alguém que se virou cria essa impressão.",
+   "ideia": "Mascote segura um boneco de frente para si e aproxima a mão direita dele da própria mão esquerda, encenando a comparação.",
+   "tela": "COMPARAR",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot holds a simple faceless stick figure doll facing itself, bringing the doll's right hand near its own left hand. The doll fills a third of the image. Exaggerated thoughtful concentration. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote segura um pequeno boneco de frente para si e aproxima a mão encenando a comparação perfeitamente."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Então, lembre: o espelho troca frente e trás, sem precisar girar ninguém.",
+   "ideia": "Vista lateral do mascote imóvel diante do espelho, com um braço apontado para a superfície e o braço refletido apontando no sentido contrário.",
+   "tela": "FRENTE E TRÁS",
+   "prompt": "Vertical 9:16 composition, exactly one character. In side view, the mascot holds still with one arm pointing toward a large mirror filling a third of the image; the reflected arm points oppositely toward the surface. Exaggerated assured understanding. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem mostra claramente o mascote apontando para o espelho com seu reflexo apontando na direção contrária, ilustrando a ideia perfeitamente."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Para guardar essa diferença, comenta ESPELHO.",
+   "ideia": "Mascote segura um pequeno espelho sem inscrições e aponta para baixo com a mão livre.",
+   "tela": "COMENTA ESPELHO",
+   "prompt": "Vertical 9:16 composition, exactly one character. Close framing: the mascot holds a small blank handheld mirror near the viewer, occupying a third of the image, and points downward with its free hand. Exaggerated inviting enthusiasm. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote segura o espelho de mão e gesticula para baixo como pedido."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote sorri e acena com uma mão diante de um fundo branco.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot waves one hand enthusiastically, its other arm relaxed. Exaggerated warm smile. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende a todas as regras: mascote correto, sorrindo e acenando em um fundo branco, transmitindo a ideia de boas-vindas."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Corrigi a premissa do título e a explicação sobre frente e trás.",
+  "Retirei distâncias desnecessárias, o percurso incorreto da luz e a analogia do carimbo.",
+  "Troquei o termo técnico por demonstrações com mão, nariz e giro do corpo.",
+  "Mantive 16 cenas, com 164 palavras nas falas e a surpresa no meio.",
+  "Alinhei as imagens às falas, sem depender de texto dentro dos desenhos."
+ ]
+}
