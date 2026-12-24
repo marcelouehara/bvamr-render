@@ -68,7 +68,7 @@ céu azul, hortelã depois da pimenta). Rescisão pausada (trabalho rende igual 
 | 57 | Ciência | Por que o pé formiga quando fica dormente? | o nervo apertado para de mandar sinal e, quando solta, volta 'aos trancos' | Divulgação científica (neurologia) | feito 21/12 |
 | 58 | Ciência | Por que tomar sorvete rápido dá dor de cabeça? | o frio no céu da boca faz os vasos fecharem e abrirem de repente | Divulgação científica (medicina) | feito 22/12 |
 | 59 | Ciência | Por que o espelho inverte esquerda e direita, mas não cima e baixo? | ele não inverte lado nenhum: inverte frente e trás | Material didático de física | feito 23/12 |
-| 60 | Direitos | Os 10% do garçom são obrigatórios? | a taxa de serviço é opcional: você pode pedir para tirar da conta | Lei 13.419/2017; Procon | fila |
+| 60 | Direitos | Os 10% do garçom são obrigatórios? | a taxa de serviço é opcional: você pode pedir para tirar da conta | Lei 13.419/2017; Procon | feito 24/12 |
 | 61 | Ciência | Por que a sua voz gravada parece estranha? | você ouve a própria voz também por dentro do crânio, que deixa o som mais grave | Divulgação científica (acústica) | fila |
 | 62 | Ciência | Por que a maçã escurece depois de cortada? | uma enzima da fruta reage com o oxigênio do ar, como uma 'ferrugem' | Divulgação científica de química de alimentos | fila |
 | 37 | Ciência | Por que o arco-íris é curvo? | cada gota de chuva funciona como um prisma redondo | Material didático de física | fila |

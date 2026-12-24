@@ -1,0 +1,261 @@
+{
+ "titulo": "Os 10% do garçom são obrigatórios?",
+ "descricao": "Descubra se você é mesmo obrigado a pagar a taxa de 10% no restaurante. Entenda o que diz a lei brasileira de forma simples e direta.",
+ "hashtags": [
+  "direitodoconsumidor",
+  "restaurante",
+  "garcom",
+  "educacaofinanceira",
+  "bemvindoaomundoreal",
+  "dicas"
+ ],
+ "fontes": [
+  {
+   "nome": "Lei nº 13.419/2017, Lei da Gorjeta - Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13419.htm"
+  },
+  {
+   "nome": "Código de Defesa do Consumidor, Lei nº 8.078/1990 - Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Os 10% do garçom são obrigatórios?",
+   "ideia": "Mascote adulto careca, com curativo na testa e gravata vermelha, hesita ao oferecer uma moeda lisa ao garçom.",
+   "tela": "10%",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot hesitantly extends a large smooth gold coin toward the waiter, a simple faceless stick figure. The coin fills at least one third of the image. Exaggerated uncertainty. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote com gravata e curativo hesita ao entregar uma grande moeda lisa ao garçom (boneco-palito sem rosto), sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Você termina o almoço e pede a conta ao garçom.",
+   "ideia": "Mascote diante de um prato vazio levanta a mão para chamar o garçom.",
+   "tela": "CONTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises one hand to call the waiter, leaning over a large empty plate filling at least one third of the image. Exaggerated expectant expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem mostra o mascote com suas características corretas diante de um prato vazio e levantando a mão para chamar o garçom, ilustrando bem a ideia."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "A comida custou 100 reais, mas o total veio com 110.",
+   "ideia": "Mascote observa o garçom acrescentar uma moeda lisa a um monte de moedas ao lado do prato vazio.",
+   "tela": "100 → 110",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot leans forward, watching the waiter, a simple faceless stick figure, add a smooth gold coin to a huge pile of gold coins beside an empty plate. Exaggerated puzzled expression. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mostra o mascote observando o garçom (boneco palito) acrescentar a moeda ao monte ao lado do prato vazio, sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Esses 10 reais a mais são uma sugestão de gorjeta.",
+   "ideia": "Garçom separa do monte a moeda acrescentada e a oferece na palma aberta, sem pegar dinheiro do mascote.",
+   "tela": "10 REAIS",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The waiter, a simple faceless stick figure, separates one gold coin from a huge coin pile and offers it on an open palm, taking nothing from the mascot. The mascot holds both hands back, eyebrows raised high. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem ilustra adequadamente o garçom destacando a moeda do monte sem pegar dinheiro do mascote, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Só que aparecer na conta não torna esse pagamento obrigatório.",
+   "ideia": "Mascote recusa a moeda extra com um gesto tranquilo, e o garçom a afasta do monte.",
+   "tela": "NÃO OBRIGATÓRIO",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot calmly raises an open palm to refuse the extra gold coin. The waiter, a simple faceless stick figure, moves it away from a huge gold coin pile. Exaggerated serene smile. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7.5,
+    "motivo": "Respeita as regras do mascote e não tem texto, mas o gesto de recusa e a ação de afastar a moeda poderiam ser mais evidentes."
+   },
+   "notas": {
+    "a": 7.5
+   }
+  },
+  {
+   "fala": "Mesmo com aviso antecipado, você pode escolher não pagar a gorjeta.",
+   "ideia": "Garçom mostra uma moeda na palma antes de servir um prato; o mascote recusa com a mão aberta.",
+   "tela": "PODE ESCOLHER",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The waiter, a simple faceless stick figure, displays a gold coin on one palm before serving a huge plate held in the other hand. The mascot refuses with an open hand and an exaggerated firm expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote recusando com a mão aberta a moeda mostrada pelo garçom ao lado do prato."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "E não precisa explicar o motivo para pedir a retirada.",
+   "ideia": "Mascote de boca fechada indica a moeda extra; o garçom a retira sem discussão.",
+   "tela": "SEM EXPLICAR",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot points at an extra gold coin beside a huge coin pile, lips firmly closed and eyebrows emphatically raised. The waiter, a simple faceless stick figure, quietly removes that coin. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: o mascote de boca fechada aponta para a moeda extra e o garçom a retira, sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Agora, uma surpresa: essa gorjeta não vai necessariamente toda para quem atendeu você.",
+   "ideia": "Mascote arregala os olhos ao ver o garçom repartir moedas com uma cozinheira.",
+   "tela": "NÃO VAI TODA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus two faceless stick figures. The mascot throws both hands up, eyes exaggeratedly wide, watching a waiter divide a huge pile of gold coins with a cook. Both workers are simple faceless stick figures. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "Mostra dois funcionários com avental dividindo pilhas de moedas, ilustrando bem o rateio da gorjeta."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "O valor pode ser dividido entre os trabalhadores do restaurante, conforme as regras aplicáveis.",
+   "ideia": "Garçom distribui moedas de uma bandeja entre uma cozinheira e outro trabalhador de avental.",
+   "tela": "DIVIDIDO",
+   "prompt": "Vertical 9:16 composition, exactly three faceless stick figures. A waiter reaches across a huge tray of gold coins, distributing them between a cook and another worker wearing an apron. All are simple faceless stick figures, with emphatically outstretched receiving hands. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 7,
+    "motivo": "Mostra o mascote dividindo moedas com um trabalhador de avental, mas faltou a cozinheira para completar os dois funcionários da ideia."
+   },
+   "notas": {
+    "a": 3,
+    "b": 7
+   }
+  },
+  {
+   "fala": "Mas essa divisão não muda nada: para o cliente, pagar continua sendo opcional.",
+   "ideia": "Enquanto os trabalhadores repartem moedas ao fundo, o mascote decide manter outra moeda na própria mão.",
+   "tela": "OPCIONAL",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus three faceless stick figures. The mascot firmly curls one hand around a huge gold coin, smiling with exaggerated resolve. In the background, three simple faceless stick figures divide gold coins. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one mascot plus three faceless stick figures. The mascot firmly curls one hand around a huge gold coin, smiling with exaggerated resolve. Behind, a waiter, cook and apron-wearing worker divide gold coins, arranged flat without perspective. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "O prompt original ultrapassou o limite de 420 caracteres.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem representa perfeitamente a ideia descrita, mostrando os trabalhadores ao fundo com moedas e o mascote segurando uma moeda na mão, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Então, retirando a gorjeta, a conta deste exemplo volta para 100 reais.",
+   "ideia": "Garçom afasta a moeda extra e deixa diante do mascote apenas o monte original.",
+   "tela": "100 REAIS",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The waiter, a simple faceless stick figure, moves the extra gold coin aside, leaving only the huge original coin pile before the mascot. The mascot spreads both hands with an exaggerated relieved smile. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "A imagem ilustra com clareza o boneco garçom retirando uma moeda do monte diante do mascote, sem texto e cumprindo todas as regras."
+   },
+   "notas": {
+    "a": 6,
+    "b": 10
+   }
+  },
+  {
+   "fala": "A comida consumida continua sendo devida, mesmo sem a gorjeta.",
+   "ideia": "Mascote entrega o monte original de moedas ao garçom, com o prato vazio à sua frente.",
+   "tela": "COMIDA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot extends both hands to give the huge original pile of gold coins to the waiter, a simple faceless stick figure. An empty plate sits directly before the mascot. Exaggerated confident smile. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre exatamente a ideia: o mascote entrega o monte de moedas para a silhueta do garçom com o prato vazio à frente, sem descumprir nenhuma regra."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O nome dessa cobrança é taxa de serviço, mas ela continua sendo opcional.",
+   "ideia": "Mascote segura uma moeda entre a própria carteira e a mão aberta do garçom, ainda escolhendo onde colocá-la.",
+   "tela": "TAXA DE SERVIÇO",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot holds a huge smooth gold coin midway between its own wallet and the open hand of the waiter, a simple faceless stick figure. Exaggerated thoughtful squint, hand paused in midair. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "A imagem ilustra com clareza o mascote indeciso entre guardar a moeda na carteira ou entregar ao garçom (boneco-palito), representando perfeitamente a ideia de ser opcional."
+   },
+   "notas": {
+    "a": 6,
+    "b": 10
+   }
+  },
+  {
+   "fala": "Ou seja: a comida você paga; a gorjeta você escolhe.",
+   "ideia": "Mascote entrega o pagamento da refeição com uma mão e mantém uma moeda extra na outra.",
+   "tela": "VOCÊ ESCOLHE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot extends one hand with a huge pile of gold coins as payment for the meal, keeping a separate extra gold coin in the other hand close to its body. Exaggerated decisive smile. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras: mascote correto, sem texto, com um monte de moedas em uma mão e uma moeda extra na outra."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Para guardar essa diferença, comenta GORJETA.",
+   "ideia": "Mascote segura uma moeda lisa em uma mão e aponta para baixo com a outra.",
+   "tela": "COMENTA GORJETA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a huge smooth gold coin in one hand and points downward with the other, keeping both hands above the bottom third. Exaggerated encouraging grin. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote segura uma moeda lisa e aponta para baixo, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote acena para o público, com expressão acolhedora e fundo branco.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot waves toward the viewer with one raised hand, leaning forward in a welcoming gesture. Exaggerated warm smile. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras, mostrando o mascote correto acenando de forma acolhedora em fundo branco."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Reorganizei o roteiro em 16 cenas, com 165 palavras nas falas.",
+  "Mantive a conta correta: 100 reais mais 10 reais de gorjeta totalizam 110 reais.",
+  "Esclareci que a gorjeta permanece opcional mesmo com aviso antecipado.",
+  "Levei a surpresa sobre a divisão da gorjeta para o meio da história.",
+  "Substituí imagens abstratas por ações concretas, sem escrita dentro das ilustrações.",
+  "Ajustei a chamada para comentar uma única palavra e preservei o encerramento exigido."
+ ]
+}
