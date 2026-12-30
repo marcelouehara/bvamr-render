@@ -15,6 +15,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -222,13 +223,22 @@ def escolhe(pasta, cena, i, versoes):
 
 def voz(pasta, i, fala):
     out = os.path.join(pasta, "audio", f"{i:02d}.mp3")
-    body = {"text": fala, "reference_id": os.environ["FISH_VOICE"], "format": "mp3", "prosody": {"speed": VELOCIDADE}}
+    # 30/12/2026: o s2.1-pro-free parou de aceitar prosody.speed (400 desde 25/12). Pede na velocidade normal
+    # e desacelera depois com o ffmpeg (atempo), mantendo o ritmo de antes sem trocar para modelo pago.
+    body = {"text": fala, "reference_id": os.environ["FISH_VOICE"], "format": "mp3"}
     for t in range(3):
         try:
             req = urllib.request.Request("https://api.fish.audio/v1/tts", json.dumps(body).encode(), {
                 "Authorization": "Bearer " + os.environ["FISH_API_KEY"], "Content-Type": "application/json",
                 "model": "s2.1-pro-free"})
-            open(out, "wb").write(urllib.request.urlopen(req, timeout=180).read())
+            bruto = out + ".bruto.mp3"
+            open(bruto, "wb").write(urllib.request.urlopen(req, timeout=180).read())
+            r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", bruto, "-filter:a", f"atempo={VELOCIDADE}",
+                                "-c:a", "libmp3lame", "-q:a", "2", out])
+            if r.returncode != 0:
+                os.replace(bruto, out)  # sem ffmpeg: fica na velocidade normal, mas nao perde o video
+            else:
+                os.remove(bruto)
             return
         except Exception as e:  # noqa: BLE001
             print("voz tentativa", i, t, e)
