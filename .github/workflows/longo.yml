@@ -1,7 +1,7 @@
 name: longo
 
 # Video longo do Bem-vindo ao Mundo Real (16:9, ~8 min, sem o boneco), disparado pelo n8n seg/qua/sex. Detalhes no longo.py.
-# O motor de cenas vem do repo publico do Dux Mundi (duxmundi-render), com MARCA=bvamr.
+# O motor de cenas vem do repo publico do Dux Mundi (duxmundi-render, branch ritmo desde 31/12/2026), com MARCA=bvamr.
 on:
   repository_dispatch:
     types: [longo]
@@ -22,6 +22,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: marcelouehara/duxmundi-render
+          ref: ${{ github.event.client_payload.motor_ref || 'ritmo' }}
           path: motor
 
       - uses: actions/setup-node@v4
@@ -56,6 +57,9 @@ jobs:
           KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
           WAVESPEED_API_KEY: ${{ secrets.WAVESPEED_API_KEY }}
           FISH_VOICE: ${{ secrets.FISH_VOICE }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

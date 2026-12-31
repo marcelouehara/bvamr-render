@@ -8,6 +8,8 @@ JOB (env, JSON = client_payload.job): {"id", "title", "youtube_description", "th
 teste: 6 cenas, nao sobe. previa: video inteiro, sobe NAO LISTADO (so com o link) para o Marcelo aprovar.
 Voz: a do Marcelo (secret FISH_VOICE) no modelo gratis s2.1-pro-free; nunca cai para o s1 pago.
 Saida: out/longo.json, out/thumb.jpg, out/longo.mp4.
+Motor novo (31/12/2026, aprovado pelo Marcelo): ritmo/lousa do duxmundi-render (branch ritmo). As falas viram telas de ~4 s
+(beats.py, gpt-6.1-sol) no caderno com Rough.js e objetos 3D; sem legenda na tela (o YouTube gera). O campo "cena" do roteiro e ignorado.
 """
 import json
 import os
@@ -20,6 +22,8 @@ sys.path.insert(0, os.path.abspath("motor"))
 import comum as cm  # noqa: E402
 import geo_hf as g  # noqa: E402
 import capa_ia  # noqa: E402
+import ritmo  # noqa: E402
+import beats  # noqa: E402
 
 MAX_CENAS = 56
 VOZ = os.environ["FISH_VOICE"]  # voz clonada do Marcelo ("Marcelo Educativo")
@@ -38,14 +42,20 @@ cenas = job["scenes"][:MAX_CENAS]
 capitulos = {max(0, int(c["first_scene"]) - 1): (k + 1, c["title"]) for k, c in enumerate(job.get("chapters") or [])}
 capitulos = {k: v for k, v in capitulos.items() if k < len(cenas)}
 
+falas = beats.gerar([c["narration"] for c in cenas])
 with ThreadPoolExecutor(3) as ex:
     list(ex.map(lambda ic: cm.fish(ic[1]["narration"], f"{PROJ}/assets/audio/f{ic[0]:02d}.mp3", VOZ), enumerate(cenas)))
 duracoes = [round(cm.dur(f"{PROJ}/assets/audio/f{i:02d}.mp3"), 2) for i in range(len(cenas))]
 print("voz ok", round(sum(duracoes)), "s", flush=True)
 
-total, marcas, tipos = g.montar_projeto(PROJ, cenas, duracoes, capitulos)
+total, tipos, ncortes = ritmo.montar(PROJ, falas, duracoes, fontes=[])
 res["tipos"] = {t: tipos.count(t) for t in sorted(set(tipos))}
-print("projeto ok", total, "s", res["tipos"], flush=True)
+res["cortes"] = ncortes + 1
+mmss = lambda t: f"{int(t) // 60}:{int(t) % 60:02d}"
+marcas = ["0:00 Introdução"] if 0 not in capitulos else []
+for i in sorted(capitulos):
+    marcas.append(f"{mmss(0 if not marcas else ritmo.INI_FALA.get(i, 0))} {capitulos[i][1]}")
+print("projeto ok", round(total), "s", ncortes + 1, "cortes", res["tipos"], flush=True)
 cm.run(*cm.HF, "render", PROJ, "-o", os.path.abspath("work/anim.mp4"), "--crf", "20", "--quiet", quiet=False)
 cm.mixar("work/anim.mp4", "out/longo.mp4", total, musica=os.path.abspath("assets/trilha.mp3"), vol=0.08)
 res["duracao"] = round(cm.dur("out/longo.mp4"))
