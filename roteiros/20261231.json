@@ -1,0 +1,271 @@
+{
+ "titulo": "Por que a sua voz gravada parece estranha?",
+ "descricao": "Descubra por que a sua voz soa tão diferente em áudios gravados e como o seu próprio crânio muda o som que você escuta. Entenda a física e a fisiologia da audição de forma simples e rápida.",
+ "hashtags": [
+  "voz gravada",
+  "condução óssea",
+  "curiosidade",
+  "ciência do dia a dia",
+  "audição"
+ ],
+ "fontes": [
+  {
+   "nome": "G1 / Universidade de Fortaleza (Unifor)",
+   "url": "https://g1.globo.com/ce/ceara/noticia/2021/03/12/especialista-explica-por-que-nossa-voz-parece-esquisita-quando-a-ouvimos-gravada.ghtml"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Sua voz gravada parece de outra pessoa?",
+   "ideia": "Mascote careca, com gravata vermelha e curativo na testa, escuta um celular sem inscrições e aponta para si, confuso.",
+   "tela": "VOZ GRAVADA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large blank phone to one ear and points at its own chest, eyes wide and brows wildly uneven in confusion. The phone fills at least one third of the image. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem cumpre os requisitos visuais do mascote, mostrando-o escutando o celular e apontando para si."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Você grava um áudio e estranha quando escuta depois.",
+   "ideia": "Mascote aparece em dois momentos consecutivos: primeiro falando perto do celular, depois ouvindo o aparelho com a sobrancelha levantada. Tela do aparelho sem conteúdo.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot speaks close to a large blank phone, then tilts it toward one ear, raising one eyebrow dramatically; show consecutive actions without duplicating the mascot. Phone fills one third of the image. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem exibe três mascotes idênticos empilhados, sem demonstrar a sequência de falar e ouvir o áudio."
+   },
+   "notas": {
+    "a": 3,
+    "b": 2,
+    "c": 3
+   }
+  },
+  {
+   "fala": "Só que, enquanto você fala, escuta a própria voz por dois caminhos.",
+   "ideia": "Perfil do mascote falando, com cabeça parcialmente transparente. Ondulações percorrem o ar entre boca e ouvido e também o interior da cabeça, sem setas ou inscrições.",
+   "tela": "DOIS CAMINHOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot speaks in profile with hands lowered, looking intensely curious. Its large partly transparent head fills over one third of the image. Ripples travel through air from mouth to ear and inside the head, without arrows. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot speaks in profile, hands lowered, looking intensely curious. Its large, partly transparent head fills over one third of the image. Ripples travel through air from mouth to ear and through the head, without arrows. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Excede o limite maximo de 420 caracteres (421 caracteres).",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 4,
+    "motivo": "A imagem mostra o mascote falando, mas não apresenta a cabeça transparente nem as ondulações sonoras internas."
+   },
+   "notas": {
+    "a": 4,
+    "b": 5,
+    "c": 4
+   }
+  },
+  {
+   "fala": "Um é pelo ar, da sua boca até os ouvidos.",
+   "ideia": "Perfil do mascote falando, com ondulações suaves no ar entre a boca e a orelha. Interior da cabeça não aparece.",
+   "tela": "AR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward in profile, speaking with mouth exaggeratedly open and hands lowered. Its opaque head fills over one third of the image. Gentle air ripples run between mouth and ear; no head interior is visible. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote aparece de perfil falando com ondulações sonoras no ar saindo da boca, atendendo bem às regras e à ideia proposta."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "O outro passa por dentro: sua cabeça também vibra enquanto você fala.",
+   "ideia": "Mascote falando com a mão apoiada no rosto. Um recorte transparente revela pequenas vibrações no interior da cabeça.",
+   "tela": "VIBRA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot speaks with one hand pressed against its cheek, eyes exaggeratedly attentive. Its large head fills over one third of the image; a transparent cutaway reveals small vibrations inside. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 7,
+    "motivo": "O mascote cumpre as regras visuais, apresentando a mão no rosto e o recorte transparente com as vibrações internas na cabeça."
+   },
+   "notas": {
+    "a": 4,
+    "b": 7
+   }
+  },
+  {
+   "fala": "Ossos e outros tecidos levam vibrações até o interior dos ouvidos.",
+   "ideia": "Close da cabeça do mascote em corte simples. Faixas de vibração atravessam ossos e tecidos até a estrutura enrolada do ouvido interno, sem legendas.",
+   "tela": "VIBRAÇÕES",
+   "prompt": "Vertical 9:16 composition, exactly one character. Close-up of the mascot tilting its head while speaking. A simple head cutaway fills over one third of the image; vibration bands cross bones and tissues to a coiled inner ear. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. Close-up of the mascot tilting its head, mouth open in an exaggerated speaking pose, hands outside the frame. A simple head cutaway fills over one third of the image; vibration bands cross bones and tissues to a coiled inner ear. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Excede o limite maximo de 420 caracteres (422 caracteres).",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote com o corte da cabeça exibindo ossos, tecidos, linhas de vibração e o ouvido interno enrolado."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "E essa mistura costuma deixar sua voz mais grave para você.",
+   "ideia": "Perfil transparente do mascote falando. Ondulações vindas do ar e do interior da cabeça se encontram no ouvido, enquanto ele escuta tranquilamente.",
+   "tela": "MAIS GRAVE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot speaks in transparent profile with hands lowered, eyelids deeply relaxed and a peaceful smile. Its head fills over one third of the image. Air ripples and internal head ripples meet at the ear. Crude MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "O mascote não está transparente nem falando, e não mostra as ondulações do ar e do interior da cabeça se encontrando no ouvido."
+   },
+   "notas": {
+    "a": 6,
+    "b": 5,
+    "c": 3
+   }
+  },
+  {
+   "fala": "Só que o celular recebe pelo ar, sem aquele caminho interno.",
+   "ideia": "Mascote fala diante de um celular separado do rosto. Ondulações no ar chegam ao aparelho, enquanto as vibrações internas permanecem na cabeça transparente.",
+   "tela": "PELO AR",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large blank phone away from its transparent face and speaks toward it, mouth dramatically open. Air ripples reach the phone; internal vibrations stay inside the head. Phone fills one third of the image. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "Mostra o mascote falando e as ondulações de som indo pelo ar até o celular, mas faltou a cabeça transparente com as vibrações internas."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Então, no áudio, falta aquela parte que vinha por dentro da cabeça.",
+   "ideia": "Mascote escuta o celular. Ondulações saem do aparelho até sua orelha, enquanto o interior transparente da cabeça aparece sem vibrações próprias da fala.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises a large blank phone toward one ear, lips closed and eyebrows dramatically puzzled. Ripples travel from phone to ear; the transparent head has no internal speech vibrations. Phone fills one third of the image. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 4,
+    "motivo": "A imagem não mostra o interior transparente da cabeça, elemento essencial para explicar a fala sobre o som interno."
+   },
+   "notas": {
+    "a": 4,
+    "b": 4,
+    "c": 4
+   }
+  },
+  {
+   "fala": "Por isso, sua voz pode parecer mais fina ou simplesmente diferente na gravação.",
+   "ideia": "Mascote ouve o celular, toca a própria garganta e faz uma expressão de surpresa, sem demonstrar dor.",
+   "tela": "DIFERENTE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large blank phone to one ear and touches its own throat with the other hand, eyes huge and mouth open in surprise, without pain. Phone fills at least one third of the image. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote ouvindo o celular, tocando a garganta e com expressão de surpresa, sem demonstrar dor."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Ela se aproxima do que os outros ouvem, mas não perfeitamente.",
+   "ideia": "Um amigo escuta o mascote falando e depois escuta o celular. Ondulações parecidas, mas não idênticas, chegam ao ouvido nas duas situações.",
+   "tela": "SE APROXIMA",
+   "prompt": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot speaks, then holds up a large blank phone for the figure to hear. Similar but unequal ripples reach the figure's ear. Phone fills one third of the image. Crude MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one mascot plus one faceless stick figure. The mascot speaks, then holds up a large blank phone for the figure to hear, without duplicating either character. Similar but unequal ripples reach the figure's ear. Mascot looks keenly attentive. Phone fills one third. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Excede o limite maximo de 420 caracteres (422 caracteres).",
+   "checagem": {
+    "escolha": "B",
+    "nota": 7,
+    "motivo": "Representa o som alterado pelo celular (ondas vermelhas saindo da boca e verdes saindo do aparelho até o amigo), embora não mostre a comparação direta entre as duas situações."
+   },
+   "notas": {
+    "a": 3,
+    "b": 7
+   }
+  },
+  {
+   "fala": "O microfone e o ambiente também podem mudar o resultado.",
+   "ideia": "Mascote grava diante de uma parede dura. Parte das ondulações da voz rebate na parede e chega ao celular junto com o som direto.",
+   "tela": "MICROFONE E AMBIENTE",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot speaks into a large blank phone beside a flat hard wall, mouth exaggeratedly open. Some voice ripples bounce off the wall toward the phone alongside direct ripples. Phone fills one third of the image. Crude MS Paint drawing, plain light blue background, no perspective. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem representa bem o mascote gravando e as ondas sonoras indo diretamente ao celular e rebatendo na parede."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Com o tempo, ouvir gravações pode diminuir essa estranheza.",
+   "ideia": "Em dois momentos consecutivos, mascote escuta o mesmo celular: primeiro desconfiado, depois relaxado e sorrindo.",
+   "tela": "ESTRANHEZA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot listens to a large blank phone, first squinting suspiciously, then relaxing its shoulders and smiling; convey consecutive moments without duplicating the mascot. Phone fills one third of the image. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot listens to the same large blank phone, first squinting suspiciously, then relaxing its shoulders and smiling broadly; convey consecutive moments without duplicating the mascot. Phone fills one third of the image. Crude MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Excede o limite maximo de 420 caracteres (424 caracteres).",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "A imagem não mostra dois momentos consecutivos e o mascote não está escutando o celular de forma clara."
+   },
+   "notas": {
+    "a": 2,
+    "b": 3,
+    "c": 3
+   }
+  },
+  {
+   "fala": "O nome chique daquele caminho pelos ossos é condução óssea.",
+   "ideia": "Perfil transparente do mascote falando, com os ossos da cabeça em destaque e vibrações chegando ao ouvido interno.",
+   "tela": "CONDUÇÃO ÓSSEA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot speaks in transparent profile, hands lowered and mouth exaggeratedly open. Its head fills over one third of the image, with skull bones prominently visible and vibrations reaching the inner ear. Crude MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "O mascote está em perfil transparente mostrando os ossos da cabeça e as vibrações sonoras perfeitamente."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Comenta VOZ.",
+   "ideia": "Mascote olha para o público e aponta para a parte inferior da imagem, sem placas ou inscrições.",
+   "tela": "COMENTA VOZ",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward the viewer, makes direct eye contact and points downward toward the empty lower area, keeping its hand above it. An exaggerated eager grin fills its large face. Upper body fills over one third of the image. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote possui as características corretas, olha para o público e aponta claramente para a parte inferior sem textos."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote sorri e abre os braços em um gesto de boas-vindas, sobre fundo branco.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot spreads both arms wide in a welcoming gesture, palms open toward the viewer, with an exaggerated warm smile. Its upper body and outstretched arms fill over one third of the image. Crude MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem representa perfeitamente o mascote sorrindo de braços abertos em um gesto de boas-vindas, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Removida a afirmação sem fundamento de que a voz fica duas vezes mais grave.",
+  "Corrigida a explicação sobre ossos, tecidos e diferenças entre gravação e escuta presencial.",
+  "Mantidas 16 cenas, com falas dentro dos limites pedidos.",
+  "Surpresa posicionada no meio e termo técnico apresentado no fim.",
+  "Imagens alinhadas às falas, sem depender de texto escrito.",
+  "Convite final simplificado para comentar uma única palavra."
+ ]
+}
