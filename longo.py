@@ -84,7 +84,13 @@ if teste:
 elif os.environ.get("SEM_UPLOAD"):
     res["url"] = "(local: sem upload)"
 else:
-    res.update(cm.upload("out/longo.mp4", job["title"], descricao, tags, None if previa else job.get("publicar_em"),
+    pub = None if previa else job.get("publicar_em")
+    if pub:  # rodou atrasado: horario ja passou (ou quase), publica na hora
+        import datetime as dt
+        if dt.datetime.fromisoformat(pub.replace("Z", "+00:00")) < dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=10):
+            print("publicar_em ja passou, publica agora", flush=True)
+            pub = None
+    res.update(cm.upload("out/longo.mp4", job["title"], descricao, tags, pub,
                          "out/thumb.jpg", nao_listado=previa))
 with open("out/longo.json", "w") as f:
     json.dump(res, f, ensure_ascii=False, indent=1)
