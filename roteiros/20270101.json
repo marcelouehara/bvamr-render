@@ -1,0 +1,230 @@
+{
+ "titulo": "Por que a maçã escurece depois de cortada?",
+ "descricao": "Descubra por que a polpa da maçã muda de cor depois de ser cortada. Entenda o processo de oxidação e como o suco de limão ajuda a retardar esse escurecimento.",
+ "hashtags": [
+  "maçã",
+  "química",
+  "curiosidades",
+  "ciência",
+  "alimentos",
+  "dia a dia"
+ ],
+ "fontes": [
+  {
+   "nome": "Ciência Hoje - Por que a maçã fica amarronzada algum tempo depois de ser cortada?",
+   "url": "https://cienciahoje.org.br"
+  },
+  {
+   "nome": "Embrapa - Pesquisa desenvolve inovação que retarda o escurecimento de maçãs fatiadas",
+   "url": "https://www.embrapa.br"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Cortou a maçã e ela ficou marrom? Não é sujeira.",
+   "ideia": "Mascote esfrega delicadamente uma fatia de maçã com um pano branco, mas a superfície continua marrom.",
+   "tela": "MARROM",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot gently rubs an apple slice with a white cloth; its cut surface stays brown. The slice fills at least one third of the image, drawn simply and literally. Exaggerated puzzled frown. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra perfeitamente o mascote esfregando a fatia de maçã marrom com um pano branco, cumprindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Por dentro, pequenos compartimentos da maçã mantêm alguns de seus ingredientes separados.",
+   "ideia": "Mascote observa uma maçã ampliada em corte, com pequenas divisões internas separando bolinhas de cores diferentes, sem inscrições.",
+   "tela": "SEPARADOS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward a magnified cutaway apple, hands held close. The apple fills at least one third of the image, with small internal compartments separating differently colored balls. Exaggerated wide-eyed curiosity. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente o mascote junto à maçã em corte com compartimentos e bolinhas coloridas, sem textos e seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Só que a faca rompe essas divisões quando corta a fruta.",
+   "ideia": "Mascote corta a maçã ampliada com uma faca, rompendo as pequenas divisões internas no caminho da lâmina.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot grips a knife and cuts a magnified apple, breaking small internal partitions along the blade's path. The simple, literal apple fills at least one third of the image. Exaggerated focused grimace. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra perfeitamente o mascote com a faca cortando a maçã ampliada e rompendo as divisões internas, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "E aí, ingredientes antes separados se misturam na parte cortada.",
+   "ideia": "Mascote observa de perto a superfície cortada, onde bolinhas de cores diferentes se misturam entre as divisões rompidas.",
+   "tela": "SE MISTURAM",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bends close to a cut apple surface, hands drawn back. The surface fills at least one third of the image; differently colored balls mix between broken partitions. Exaggerated wide-eyed fascination. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote observando a superfície cortada com bolinhas coloridas se misturando nas divisões rompidas, seguindo todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Com o oxigênio do ar, essa mistura começa a formar substâncias marrons.",
+   "ideia": "Mascote acompanha uma ampliação da polpa: partículas vindas do ar encontram a mistura e surgem pequenos aglomerados marrons.",
+   "tela": "OXIGÊNIO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward and points at magnified apple flesh filling at least one third of the image. Airborne particles meet the mixture, forming small brown clusters. Exaggerated astonished open mouth. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote observando a polpa, com partículas caindo do ar e formando os aglomerados marrons conforme a ideia e a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Por isso, a mudança aparece primeiro na polpa que ficou exposta.",
+   "ideia": "Mascote gira uma metade de maçã, mostrando a superfície cortada ficando marrom enquanto o interior permanece claro.",
+   "tela": "POLPA EXPOSTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot rotates an apple half with both hands, revealing a browning cut surface while the interior stays pale. The simple, literal apple fills at least one third of the image. Exaggerated raised eyebrows and round mouth. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 7,
+    "motivo": "O mascote correto segura a metade da maçã expondo a polpa, mas a mudança de cor não fica totalmente clara."
+   },
+   "notas": {
+    "a": 6,
+    "b": 7
+   }
+  },
+  {
+   "fala": "Só que vem a surpresa: escurecer após o corte não significa, sozinho, que a maçã estragou.",
+   "ideia": "Mascote corta uma fatia de uma maçã firme e acompanha sua superfície ficando marrom, sem outras mudanças visíveis.",
+   "tela": "NÃO SIGNIFICA ESTRAGOU",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a firm apple and cuts off a slice with a knife, watching the slice turn brown with no other visible changes. The apple fills at least one third of the image. Exaggerated surprised expression. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "O mascote com as características corretas corta a maçã e observa a fatia com a superfície escurecida, ilustrando perfeitamente a fala."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "E dá para atrasar essa mudança espalhando suco de limão pela superfície cortada.",
+   "ideia": "Mascote espreme meio limão sobre uma metade de maçã e a inclina para espalhar o suco pela polpa.",
+   "tela": "LIMÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot squeezes half a lemon over an apple half, tilting the apple with the other hand to spread juice across its flesh. The apple fills at least one third of the image. Exaggerated eager grin. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o mascote espremendo o limão sobre a maçã cortada, respeitando todas as regras visuais e a ideia."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "A acidez do limão atrapalha a ação de uma substância da fruta que ajuda nessa transformação.",
+   "ideia": "Em ampliação da polpa molhada pelo limão, o mascote observa uma partícula ajudante trabalhar mais devagar, formando menos aglomerados marrons.",
+   "tela": "ACIDEZ",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans in and points at magnified lemon-wet apple flesh filling at least one third of the image. A simple helper particle works slowly, forming few brown clusters. Exaggerated intent, wide-eyed expression. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem cumpre todas as regras do mascote e representa bem o mascote observando a partícula ajudante e os aglomerados marrons na polpa."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Mas essa proteção é temporária: mesmo com limão, a maçã ainda pode estragar.",
+   "ideia": "Mascote observa uma fatia coberta com suco de limão que, ao longo da animação, murcha e desenvolve mofo.",
+   "tela": "TEMPORÁRIA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot bends toward a lemon-juice-coated apple slice, hands pulled back, watching it wilt and develop mold over time. The simple slice fills at least one third of the image. Exaggerated horrified grimace. Plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "O mascote segue todas as regras e a imagem mostra claramente a fatia de maçã mofada, transmitindo a ideia de que ela estragou."
+   },
+   "notas": {
+    "a": 6,
+    "b": 9
+   }
+  },
+  {
+   "fala": "O frio da geladeira também ajuda a deixar essa mudança mais lenta.",
+   "ideia": "Mascote coloca uma metade de maçã na geladeira; sua superfície escurece lentamente ao longo da animação.",
+   "tela": "MAIS LENTA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot places an apple half inside an open refrigerator, watching its cut surface slowly brown. The simple, literal refrigerator fills at least one third of the image. Exaggerated hopeful, wide-eyed expression. Plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "Ilustra perfeitamente o mascote com a maçã escurecida na geladeira, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O nome chique dessa mudança é escurecimento enzimático, que envolve uma reação de oxidação.",
+   "ideia": "Mascote acompanha uma metade de maçã em close enquanto a polpa exposta passa gradualmente de clara para marrom.",
+   "tela": "ESCURECIMENTO ENZIMÁTICO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward a close-up apple half, pointing at its exposed flesh as it gradually changes from pale to brown. The simple apple fills at least one third of the image. Exaggerated fascinated open mouth. Plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem mostra claramente o mascote acompanhando a metade da maçã com a polpa mudando de clara para marrom, sem texto e respeitando todas as regras."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Comenta MAÇÃ para lembrar dessa transformação.",
+   "ideia": "Mascote segura uma maçã grande e aponta para baixo com a mão livre.",
+   "tela": "COMENTA MAÇÃ",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot holds a large apple in one hand and points downward with the free hand, keeping both hands above the bottom third. The simple, literal apple fills at least one third of the image. Exaggerated enthusiastic grin. Plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente a ideia: o mascote segura uma maçã grande e aponta para baixo indicando a área de comentários."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote abre uma porta e acena, convidando o público a entrar.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot pulls open a door with one hand and waves invitingly with the other. The simple, literal door fills at least one third of the image, with no perspective scenery beyond it. Exaggerated welcoming grin. Plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem cumpre todas as regras e representa perfeitamente o mascote abrindo a porta e acenando."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Reorganizei a explicação como uma sequência contínua, com os termos técnicos no fim.",
+  "Corrigi o papel das divisões internas da fruta e retirei a comparação simplista com ferrugem.",
+  "Retirei o prazo fixo e a promessa de que uma gota de limão trava a reação.",
+  "Diferenciei escurecimento de deterioração e expliquei que a proteção do limão é temporária.",
+  "Ajustei para 14 cenas e 162 palavras nas falas, com surpresa no meio e convite para comentar uma palavra.",
+  "Alinhei as imagens às falas sem depender de inscrições e corrigi a descrição."
+ ]
+}
