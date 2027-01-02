@@ -1,0 +1,265 @@
+{
+ "titulo": "Por que o arco-íris é curvo?",
+ "descricao": "Descubra como a luz do sol e as gotas de água formam o arco-íris, por que geralmente vemos apenas um arco e quando o círculo completo pode aparecer.",
+ "hashtags": [
+  "arcoiris",
+  "fisica",
+  "curiosidades",
+  "ciencia",
+  "natureza",
+  "mundoreal"
+ ],
+ "fontes": [
+  {
+   "nome": "Escola Educação - A Física do Arco-íris",
+   "url": "https://escolaeducacao.com.br/por-que-o-arco-iris-tem-o-formato-de-um-arco-fisica-explica/"
+  },
+  {
+   "nome": "Seara da Ciência (UFC) - As belezas do arco-íris e seus segredos",
+   "url": "https://seara.ufc.br/pt/secao-de-fisica/as-belezas-do-arco-iris-e-seus-segredos/"
+  }
+ ],
+ "cenas": [
+  {
+   "fala": "Por que o arco-íris faz uma curva no céu?",
+   "ideia": "Mascote acompanha com o dedo a curva de um grande arco-íris no céu, sem inscrições.",
+   "tela": "ARCO-ÍRIS",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises one hand and traces the curve of a huge rainbow with one finger. The rainbow fills the upper half. Exaggerated wide-eyed curiosity. Rough MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem retrata com precisão o mascote acompanhando a curva do arco-íris com o dedo, sem textos e respeitando a caracterização do personagem."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "O sol fica atrás de você, e as gotinhas, à frente.",
+   "ideia": "Vista lateral do mascote, com um sol grande atrás dele e uma cortina de gotinhas à frente.",
+   "tela": "GOTINHAS",
+   "prompt": "Vertical 9:16 composition, exactly one character. In side view, the mascot extends both hands toward a curtain of droplets, with a huge sun behind its back. Sun and droplets fill the upper two thirds. Exaggerated attentive expression. Rough MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "Mostra o mascote de perfil com o sol atrás e gotinhas à frente, atendendo às regras e à fala."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Ao entrar na gota, a luz muda de direção, separando cores.",
+   "ideia": "Mascote observa uma gota ampliada. Um feixe branco entra nela, desvia e começa a se abrir em cores, sem setas ou inscrições.",
+   "tela": "CORES",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward a huge simple droplet, hands lifted in wonder. A white beam enters, bends, and starts spreading into colors inside. Exaggerated fascinated eyes. No arrows. Rough MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem ilustra perfeitamente o feixe de luz branca entrando na gota, mudando de direção e se dividindo em cores, com o mascote correto e sem texto."
+   },
+   "notas": {
+    "a": 10
+   }
+  },
+  {
+   "fala": "Parte dessa luz bate no fundo da gota e volta.",
+   "ideia": "Na gota ampliada, um feixe colorido alcança a parede interna do fundo e retorna pelo interior. Mascote acompanha o trajeto.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot traces a beam's path with one finger beside a huge simple droplet. Inside, a colored beam hits the far inner wall and travels back through the droplet. Exaggerated focused expression. Rough MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "A imagem mostra claramente o mascote com feixe de luz refletindo dentro da gota, seguindo a fala e as regras do mascote."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Na saída, a luz muda de direção mais uma vez.",
+   "ideia": "Mascote observa o feixe colorido atravessar a superfície de saída da gota ampliada e mudar de direção.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans forward, hands held close, watching a colored beam cross the exit surface of a huge simple droplet and bend outside it. Exaggerated wide-eyed concentration. Rough MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem mostra claramente o feixe colorido saindo da gota e mudando de direção, com o mascote presente conforme as regras."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Cada cor só chega aos seus olhos vinda de certas direções.",
+   "ideia": "Um feixe vermelho de uma cortina de gotas chega ao olho do mascote, enquanto outros feixes passam acima e abaixo dele.",
+   "tela": "DIREÇÕES",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot tilts its head toward a large curtain of droplets, hands raised. A red beam reaches its eye; other beams pass above and below its head. Exaggerated astonishment. Rough MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem ilustra os feixes vermelhos vindo da chuva em direção ao olho, com outros feixes passando ao redor."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Gotas vizinhas nessas direções vão formando a curva colorida que vemos.",
+   "ideia": "Diante do mascote, pequenos trechos coloridos aparecem lado a lado numa cortina de gotas, completando um arco.",
+   "tela": "CURVA",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot spreads its hands toward a large curtain of droplets. Small colored segments sit side by side among neighboring drops, completing a broad arc. Exaggerated delighted discovery. Rough MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 10,
+    "motivo": "O mascote está correto e cercado por gotas coloridas organizadas em arco, ilustrando perfeitamente a fala e a ideia."
+   },
+   "notas": {
+    "a": 6,
+    "b": 10
+   }
+  },
+  {
+   "fala": "Só que vem a surpresa: essa curva pode formar um círculo!",
+   "ideia": "O arco colorido continua pelas laterais até fechar um círculo inteiro diante do mascote surpreso, com o céu ao fundo.",
+   "tela": "CÍRCULO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot throws both hands up before a huge rainbow arc whose sides continue downward and join into a complete circle. Exaggerated shock, mouth wide open. Rough MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. The mascot throws both hands up before a huge rainbow arc whose sides continue downward and join into a complete circle. Exaggerated shock, mouth wide open. Rough MS Paint drawing, plain light green sky background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Removido termo 'sky' da descrição do fundo para manter cor estritamente chapada.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem ilustra perfeitamente o arco colorido formando um círculo completo com o mascote visivelmente surpreso."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "Seu centro fica na direção oposta ao sol, onde sua sombra aponta.",
+   "ideia": "Vista por trás do mascote, com o sol baixo atrás dele. Sua sombra se estende para o centro do círculo colorido adiante.",
+   "tela": "CENTRO",
+   "prompt": "Vertical 9:16 composition, exactly one character. Seen from behind, the mascot spreads its arms toward a huge colored circle ahead. A low sun behind the mascot casts its shadow toward the circle's center. Head tilted in exaggerated wonder. Flat MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "NENHUMA",
+    "nota": 3,
+    "motivo": "Não mostra a sombra se estendendo nem o círculo colorido adiante."
+   },
+   "notas": {
+    "a": 4,
+    "b": 2,
+    "c": 3
+   }
+  },
+  {
+   "fala": "O terreno costuma esconder parte dele, deixando só um arco visível.",
+   "ideia": "Um corte lateral do terreno mostra como o chão bloqueia a visão da parte inferior do círculo para o mascote.",
+   "tela": "ARCO",
+   "prompt": "Vertical 9:16 composition, exactly one character. In flat side cutaway, the mascot bends forward and points toward a huge colored circle. A simple ground cross-section blocks its view of the circle's lower part. Exaggerated puzzled expression. Rough MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "A imagem mostra de perfil o mascote e o círculo amarelo com a parte inferior bloqueada pelo chão, deixando visível apenas um arco, exatamente conforme a ideia e as regras."
+   },
+   "notas": {
+    "a": 6,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Essa parte visível varia conforme a altura do sol no céu.",
+   "ideia": "Em animação contínua, o sol sobe atrás do mascote enquanto o arco colorido à frente fica mais baixo e menor.",
+   "tela": "ALTURA DO SOL",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot turns its head and gestures between the sun rising behind it and a broad rainbow arc ahead becoming lower and smaller. Exaggerated amazement. Rough MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "prompt_original": "Vertical 9:16 composition, exactly one character. In a continuous-animation moment, the mascot turns its head and gestures between the sun rising behind it and a broad rainbow arc ahead becoming lower and smaller. Exaggerated amazement. Rough MS Paint drawing, plain light yellow background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "revisao": "Removida instrução de 'continuous-animation moment' que confunde o gerador de imagem estática.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem ilustra corretamente o mascote, o sol e o arco-íris, permitindo compreender a fala de forma simples."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "De avião, com as condições certas, pode aparecer o círculo inteiro.",
+   "ideia": "Mascote olha pela janela de um avião e vê um círculo colorido completo sobre uma camada de gotinhas iluminadas.",
+   "tela": "CÍRCULO INTEIRO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans toward a huge airplane window, hands resting on its rim. Through it, a complete colored circle appears above a layer of illuminated droplets. Exaggerated open-mouthed wonder. Rough MS Paint drawing, plain light blue background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 9,
+    "motivo": "A imagem ilustra com clareza o mascote olhando pela janela do avião e observando o círculo colorido completo sobre gotinhas iluminadas."
+   },
+   "notas": {
+    "a": 9
+   }
+  },
+  {
+   "fala": "O nome chique dessa mudança na entrada e saída é refração.",
+   "ideia": "Mascote acompanha um feixe atravessando uma gota ampliada, com os dois desvios visíveis na entrada e na saída, sem inscrições.",
+   "tela": "REFRAÇÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot traces a light beam with one finger beside a huge simple droplet. The beam visibly bends at both entry and exit as it crosses the droplet. Exaggerated focused curiosity. No arrows. Rough MS Paint drawing, plain light green background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "B",
+    "nota": 9,
+    "motivo": "Mascote correto e a imagem mostra claramente o feixe de luz sofrendo desvio ao atravessar a gota, sem texto."
+   },
+   "notas": {
+    "a": 3,
+    "b": 9
+   }
+  },
+  {
+   "fala": "Já a luz voltando dentro da gota é uma reflexão.",
+   "ideia": "Mascote observa de perto um feixe bater na parede interna de uma gota ampliada e retornar pelo interior.",
+   "tela": "REFLEXÃO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot leans close to a huge simple droplet, hands lifted beside its face. A beam hits the inner wall and returns through the droplet's interior. Exaggerated wide-eyed fascination. Rough MS Paint drawing, plain pink background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 8,
+    "motivo": "O mascote correto observa a gota ampliada com o feixe de luz refletindo no interior, transmitindo bem a ideia."
+   },
+   "notas": {
+    "a": 8
+   }
+  },
+  {
+   "fala": "Comenta ARCO se essa curva já te deixou curioso.",
+   "ideia": "Mascote aponta para baixo com uma mão e acompanha um arco colorido com a outra, sorrindo.",
+   "tela": "COMENTA ARCO",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot points downward with one hand while tracing a huge colorful arc with the other. Both hands stay above the lower third. Exaggerated joyful grin. Rough MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 7,
+    "motivo": "A imagem atende à ideia: o mascote está sorrindo, aponta para baixo com uma mão e acompanha o arco colorido com a outra, respeitando todas as regras."
+   },
+   "notas": {
+    "a": 7
+   }
+  },
+  {
+   "fala": "Seja bem-vindo ao mundo real.",
+   "ideia": "Mascote acena para o público em um fundo branco, sem objetos ou inscrições.",
+   "tela": "",
+   "prompt": "Vertical 9:16 composition, exactly one character. The mascot raises one hand and waves toward the audience, leaning forward in greeting. Exaggerated warm, welcoming smile. No objects. Rough MS Paint drawing, plain white background. Bottom third of the image empty. No text, no numbers, no letters.",
+   "checagem": {
+    "escolha": "A",
+    "nota": 10,
+    "motivo": "A imagem atende perfeitamente à ideia: o mascote com todos os detalhes corretos acena em um fundo branco limpo."
+   },
+   "notas": {
+    "a": 10
+   }
+  }
+ ],
+ "ajustes": [
+  "Corrigi o caminho da luz, distinguindo refração e reflexão.",
+  "Retirei ângulos e a afirmação de que o chão sempre esconde exatamente metade do círculo.",
+  "Condicionei a visão do círculo completo à posição do observador, do sol e das gotas.",
+  "Ajustei as falas para 167 palavras em 16 cenas, com a surpresa no meio.",
+  "Alinhei imagens e falas sem depender de texto nos desenhos.",
+  "Corrigi a identificação da universidade na fonte e a descrição."
+ ]
+}

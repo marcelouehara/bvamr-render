@@ -71,7 +71,7 @@ céu azul, hortelã depois da pimenta). Rescisão pausada (trabalho rende igual 
 | 60 | Direitos | Os 10% do garçom são obrigatórios? | a taxa de serviço é opcional: você pode pedir para tirar da conta | Lei 13.419/2017; Procon | feito 24/12 |
 | 61 | Ciência | Por que a sua voz gravada parece estranha? | você ouve a própria voz também por dentro do crânio, que deixa o som mais grave | Divulgação científica (acústica) | feito 31/12 |
 | 62 | Ciência | Por que a maçã escurece depois de cortada? | uma enzima da fruta reage com o oxigênio do ar, como uma 'ferrugem' | Divulgação científica de química de alimentos | feito 01/01 |
-| 37 | Ciência | Por que o arco-íris é curvo? | cada gota de chuva funciona como um prisma redondo | Material didático de física | fila |
+| 37 | Ciência | Por que o arco-íris é curvo? | cada gota de chuva funciona como um prisma redondo | Material didático de física | feito 02/01 |
 | 63 | Ciência | Por que a gente toma choque ao encostar em alguém? | o corpo junta eletricidade estática no atrito e descarrega no primeiro toque | Material didático de física | fila |
 | 64 | Dinheiro | Mandou Pix para a pessoa errada: dá para pegar de volta? | o banco não estorna sozinho: o caminho é pedir a devolução e, se for golpe, o MED | Banco Central (Pix e MED) | fila |
 | 39 | Ciência | Por que tem gente que espirra quando olha pro sol? | reflexo fótico: o nervo da luz "esbarra" no do nariz | Divulgação científica (medicina) | fila |
